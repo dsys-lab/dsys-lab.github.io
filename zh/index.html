@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="数据驱动型社会系统研究室（DSYS Lab）官方网站。研究领域包括系统工程、产业生态学、循环经济、资源与能源系统、可持续性评估及循证政策制定。">
+  <title>首页 | DSYS Lab</title>
+
+  <style>
+    :root {
+      --navy: #102d46;
+      --navy-dark: #092035;
+      --teal: #167e91;
+      --teal-light: #dff2f3;
+      --text: #253747;
+      --muted: #647583;
+      --border: #e1e8ec;
+      --background: #f6f9fb;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, "Microsoft YaHei", "PingFang SC",
+                   "Noto Sans CJK SC", sans-serif;
+      color: var(--text);
+      line-height: 1.8;
+      background: var(--white);
+    }
+
+    a { color: inherit; }
+
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid #4db4c7;
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: min(1140px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .site-header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 78px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      line-height: 1.25;
+      flex-shrink: 0;
+    }
+
+    .brand strong {
+      color: var(--navy);
+      font-size: 25px;
+      letter-spacing: .04em;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: .025em;
+    }
+
+    .navigation {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .navigation > a,
+    .navigation summary {
+      display: block;
+      padding: 11px 9px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--navy);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .navigation > a:hover,
+    .navigation summary:hover {
+      color: var(--teal);
+    }
+
+    .dropdown { position: relative; }
+
+    .dropdown summary { list-style: none; }
+
+    .dropdown summary::-webkit-details-marker { display: none; }
+
+    .dropdown summary::after {
+      content: " ▾";
+      font-size: 11px;
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 205px;
+      padding: 8px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 12px 28px rgba(8, 34, 53, .12);
+    }
+
+    .dropdown-menu a {
+      display: block;
+      padding: 9px 12px;
+      font-size: 13px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .dropdown-menu a:hover {
+      background: var(--teal-light);
+      color: var(--navy);
+    }
+
+    .languages {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .languages a {
+      text-decoration: none;
+      color: var(--muted);
+    }
+
+    .languages a.active {
+      color: var(--teal);
+      font-weight: 700;
+    }
+
+    .languages a:hover { color: var(--teal); }
+
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(90deg, rgba(6, 29, 49, .92),
+                              rgba(8, 42, 65, .65)),
+        url("../assets/images/landing-bg.png") center / cover;
+      color: white;
+      padding: 105px 0 115px;
+    }
+
+    .hero-content { max-width: 820px; }
+
+    .eyebrow {
+      color: #8bdce6;
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      font-size: clamp(33px, 4.2vw, 57px);
+      line-height: 1.3;
+      margin: 18px 0 22px;
+      letter-spacing: -.02em;
+    }
+
+    .hero p {
+      max-width: 690px;
+      font-size: 18px;
+      color: rgba(255,255,255,.9);
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 22px;
+      background: var(--teal);
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background .2s, transform .2s;
+    }
+
+    .button:hover {
+      background: #116476;
+      transform: translateY(-2px);
+    }
+
+    .button-outline {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,.75);
+      margin-left: 10px;
+    }
+
+    .button-outline:hover {
+      background: rgba(255,255,255,.12);
+    }
+
+    section { padding: 76px 0; }
+
+    section[id] { scroll-margin-top: 90px; }
+
+    .section-heading { margin-bottom: 30px; }
+
+    .section-heading h2 {
+      font-size: clamp(26px, 3vw, 35px);
+      color: var(--navy);
+      margin: 0 0 8px;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .intro {
+      font-size: 17px;
+      max-width: 950px;
+      margin: 0;
+    }
+
+    .soft { background: var(--background); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 26px;
+      box-shadow: 0 5px 18px rgba(20, 48, 67, .035);
+    }
+
+    .card-number {
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: .12em;
+    }
+
+    .card h3 {
+      color: var(--navy);
+      font-size: 19px;
+      line-height: 1.5;
+      margin: 13px 0;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .feature {
+      background: var(--navy);
+      color: white;
+    }
+
+    .feature h2 { color: white; }
+
+    .feature p {
+      color: rgba(255,255,255,.82);
+      max-width: 800px;
+    }
+
+    .status {
+      display: inline-block;
+      padding: 5px 12px;
+      border: 1px solid #71c5cf;
+      border-radius: 20px;
+      color: #a7edf0;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .news-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .news-list li {
+      padding: 19px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 25px;
+      align-items: baseline;
+    }
+
+    .news-list span { font-size: 15px; }
+
+    .footer {
+      background: var(--navy-dark);
+      color: rgba(255,255,255,.76);
+      padding: 38px 0;
+      font-size: 13px;
+    }
+
+    .footer strong {
+      color: white;
+      font-size: 17px;
+    }
+
+    .footer a { color: #9edfe8; }
+
+    @media (max-width: 1000px) {
+      .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 15px 0;
+        gap: 12px;
+      }
+
+      .navigation { gap: 3px; }
+
+      .navigation > a,
+      .navigation summary { padding: 8px; }
+
+      .languages { padding-bottom: 5px; }
+    }
+
+    @media (max-width: 650px) {
+      .container { width: min(100% - 32px, 1140px); }
+
+      .navigation {
+        width: 100%;
+        gap: 2px;
+      }
+
+      .navigation > a,
+      .navigation summary { font-size: 12px; }
+
+      .dropdown-menu {
+        position: static;
+        box-shadow: none;
+        min-width: 0;
+      }
+
+      .hero { padding: 75px 0 85px; }
+
+      .hero p { font-size: 16px; }
+
+      .grid { grid-template-columns: 1fr; }
+
+      section { padding: 55px 0; }
+
+      .news-list li { display: block; }
+
+      .button-outline { margin: 10px 0 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button { transition: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a class="brand" href="./" aria-label="DSYS Lab 首页">
+        <strong>DSYS Lab</strong>
+        <span>DATA-DRIVEN SOCIAL SYSTEMS LABORATORY</span>
+      </a>
+
+      <nav class="navigation" aria-label="主导航">
+        <a href="./">首页</a>
+
+        <details class="dropdown">
+          <summary>研究</summary>
+          <div class="dropdown-menu">
+            <a href="#research">研究方向</a>
+            <a href="#projects">研究项目</a>
+          </div>
+        </details>
+
+        <details class="dropdown">
+          <summary>研究室介绍</summary>
+          <div class="dropdown-menu">
+            <a href="#people">研究室成员</a>
+            <a href="#lab-life">研究室生活</a>
+          </div>
+        </details>
+
+        <details class="dropdown">
+          <summary>研究成果与资源</summary>
+          <div class="dropdown-menu">
+            <a href="#outputs">学术论文</a>
+            <a href="#outputs">数据集</a>
+            <a href="#outputs">代码与工具</a>
+          </div>
+        </details>
+
+        <a href="#virtual-lab">Virtual Lab</a>
+        <a href="#join-us">加入我们</a>
+
+        <details class="dropdown">
+          <summary>更多信息</summary>
+          <div class="dropdown-menu">
+            <a href="#news">最新动态</a>
+            <a href="#contact">联系我们</a>
+          </div>
+        </details>
+      </nav>
+
+      <nav class="languages" aria-label="语言选择">
+        <a href="../en/" lang="en">EN</a>
+        <span>|</span>
+        <a href="../ja/" lang="ja">JP</a>
+        <span>|</span>
+        <a class="active" href="../zh/" lang="zh-CN" aria-current="page">中文</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <div class="hero">
+      <div class="container hero-content">
+        <div class="eyebrow">Welcome to DSYS Lab</div>
+
+        <h1>数据驱动型<br>社会系统研究室</h1>
+
+        <p>
+          融合数据驱动分析与系统思维，
+          探索城市与区域、资源与能源系统的可持续发展路径。
+        </p>
+
+        <a class="button" href="#research">探索研究方向</a>
+        <a class="button button-outline" href="#join-us">加入我们</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>关于 DSYS Lab</h2>
+          <p>以数据与系统思维，探索可持续社会的未来。</p>
+        </div>
+
+        <p class="intro">
+          数据驱动型社会系统研究室（DSYS Lab）
+          致力于研究城市与区域发展、资源与能源系统、
+          环境与社会可持续性等领域的复杂问题。
+          通过融合系统工程、产业生态学、空间分析与数据驱动方法，
+          探索可持续社会系统的设计与评估，
+          为循证决策和政策制定提供科学依据。
+        </p>
+      </div>
+    </section>
+
+    <section class="soft" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <h2>研究方向</h2>
+          <p>面向可持续社会系统的跨学科研究</p>
+        </div>
+
+        <div class="grid">
+
+          <article class="card">
+            <div class="card-number">01 / URBAN &amp; REGIONAL</div>
+            <h3>数据驱动型城市与区域系统</h3>
+            <p>
+              空间分析、4D-GIS、建筑更新、
+              城市与区域再生，以及面向可持续社区的规划研究。
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-number">02 / CIRCULAR SYSTEMS</div>
+            <h3>产业生态学与循环经济</h3>
+            <p>
+              物质流分析、产业与城市共生、
+              资源循环，以及循环型系统的设计与评估。
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-number">03 / ENERGY &amp; SUSTAINABILITY</div>
+            <h3>资源与能源系统</h3>
+            <p>
+              资源与能源系统分析、
+              新兴技术可持续性评估，
+              以及循证政策制定与决策支持。
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <h2>研究项目</h2>
+          <p>研究项目介绍正在逐步完善。</p>
+        </div>
+
+        <p>
+          我们将在此介绍正在开展及计划开展的研究项目，
+          包括研究目标、研究方法、合作机构与主要成果。
+        </p>
+      </div>
+    </section>
+
+    <section class="soft" id="people">
+      <div class="container">
+        <div class="section-heading">
+          <h2>研究室成员与生活</h2>
+          <p>了解研究团队、研究室活动及学生指导理念。</p>
+        </div>
+
+        <p id="lab-life">
+          研究室成员介绍、日常学术活动、
+          研究室指南及学生指导方针等内容，
+          将在后续逐步公开。
+        </p>
+      </div>
+    </section>
+
+    <section id="outputs">
+      <div class="container">
+        <div class="section-heading">
+          <h2>研究成果与资源</h2>
+          <p>促进开放科学与研究成果共享</p>
+        </div>
+
+        <div class="grid">
+
+          <article class="card">
+            <h3>学术论文</h3>
+            <p>
+              期刊论文、国际会议论文及其他学术研究成果。
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>数据集</h3>
+            <p>
+              公开研究数据集、数据说明文档及使用指南。
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>代码与工具</h3>
+            <p>
+              开源程序、分析工具、模型及使用教程。
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" id="virtual-lab">
+      <div class="container">
+        <span class="status">筹建中</span>
+
+        <h2>Data-Driven Social Systems Global Virtual Lab</h2>
+
+        <p>
+          Data-Driven Social Systems Global Virtual Lab
+          是一项旨在促进跨国家、跨学科研究合作的
+          国际学术网络建设计划。
+        </p>
+
+        <p>
+          目前正在筹备中，相关信息将在后续逐步公布。
+        </p>
+      </div>
+    </section>
+
+    <section id="join-us">
+      <div class="container">
+        <div class="section-heading">
+          <h2>加入我们</h2>
+          <p>共同探索数据驱动与可持续社会系统研究。</p>
+        </div>
+
+        <p>
+          我们将在此提供面向本科生、硕士生、博士生
+          以及访问研究人员的相关信息。
+          欢迎对数据驱动型社会系统、产业生态学、
+          循环经济及可持续性研究感兴趣的同学和研究人员关注。
+        </p>
+      </div>
+    </section>
+
+    <section class="soft" id="news">
+      <div class="container">
+        <div class="section-heading">
+          <h2>最新动态</h2>
+          <p>DSYS Lab 新闻与活动</p>
+        </div>
+
+        <ul class="news-list">
+          <li>
+            <span>
+              研究室新闻、学术活动及相关通知将在此陆续发布。
+            </span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <strong>DSYS Lab</strong>
+
+      <p>数据驱动型社会系统研究室</p>
+
+      <p>
+        <a href="../">返回语言选择页面</a>
+      </p>
+
+      <p>© DSYS Lab. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
