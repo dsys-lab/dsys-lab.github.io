@@ -1,26 +1,240 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <title>XXX研究室</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official website of the Data-Driven Social Systems Laboratory (DSYS Lab).">
+  <title>DSYS Lab | Data-Driven Social Systems Laboratory</title>
+
+  <style>
+    :root {
+      --text: #ffffff;
+      --accent: #8fe3ed;
+      --navy: #071d33;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: Arial, "Noto Sans", "Hiragino Kaku Gothic ProN",
+                   "Yu Gothic", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background: var(--navy);
+    }
+
+    .landing {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 48px 20px;
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .landing::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background-image: url("assets/images/landing-bg.png");
+      background-size: cover;
+      background-position: center;
+      animation: backgroundZoom 20s ease-in-out infinite alternate;
+    }
+
+    .landing::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        180deg,
+        rgba(5, 21, 39, 0.35),
+        rgba(5, 21, 39, 0.48) 50%,
+        rgba(5, 21, 39, 0.62)
+      );
+    }
+
+    .content {
+      width: 100%;
+      max-width: 1050px;
+      animation: fadeUp 1.4s ease-out both;
+    }
+
+    .lab-short {
+      font-size: clamp(18px, 2.5vw, 28px);
+      font-weight: 600;
+      letter-spacing: 0.32em;
+      margin-bottom: 22px;
+      color: var(--accent);
+    }
+
+    h1 {
+      font-size: clamp(34px, 5.2vw, 70px);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: 0.015em;
+      margin: 0 auto 25px;
+      max-width: 1000px;
+      text-shadow: 0 3px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .subtitle {
+      font-size: clamp(15px, 1.5vw, 20px);
+      line-height: 1.8;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.88);
+      margin: 0 auto 55px;
+      max-width: 750px;
+    }
+
+    .language-label {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: rgba(255, 255, 255, 0.72);
+      margin-bottom: 20px;
+    }
+
+    .language-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .language-buttons a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 165px;
+      min-height: 54px;
+      padding: 14px 24px;
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      border-radius: 6px;
+      background: rgba(8, 32, 53, 0.35);
+      backdrop-filter: blur(6px);
+      transition: background 0.25s, transform 0.25s,
+                  border-color 0.25s;
+    }
+
+    .language-buttons a:hover {
+      background: rgba(57, 156, 179, 0.65);
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    .language-buttons a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .footer {
+      position: absolute;
+      bottom: 22px;
+      left: 15px;
+      right: 15px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.65);
+      letter-spacing: 0.04em;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes backgroundZoom {
+      from { transform: scale(1); }
+      to { transform: scale(1.07); }
+    }
+
+    @media (max-width: 600px) {
+      .landing {
+        padding: 65px 22px 85px;
+      }
+
+      .lab-short {
+        letter-spacing: 0.2em;
+      }
+
+      .subtitle {
+        margin-bottom: 38px;
+      }
+
+      .language-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .language-buttons a {
+        width: min(100%, 280px);
+      }
+
+      .footer {
+        font-size: 11px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .content,
+      .landing::before {
+        animation: none;
+      }
+
+      .language-buttons a {
+        transition: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <main class="landing">
+    <div class="content">
+      <div class="lab-short">DSYS LAB</div>
 
-<h1>XXX研究室</h1>
+      <h1>Data-Driven<br>Social Systems Laboratory</h1>
 
-<p>
-欢迎访问本研究室。
-</p>
+      <p class="subtitle">
+        Exploring Sustainable Futures through Data and Systems Thinking
+      </p>
 
-<h2>研究方向</h2>
+      <div class="language-label">Select Language</div>
 
-<ul>
-    <li>人工智能</li>
-    <li>机器学习</li>
-    <li>数据科学</li>
-</ul>
+      <nav class="language-buttons" aria-label="Select website language">
+        <a href="en/" lang="en">English</a>
+        <a href="ja/" lang="ja">日本語</a>
+        <a href="zh/" lang="zh">中文</a>
+      </nav>
+    </div>
 
+    <footer class="footer">
+      © DSYS Lab · Data-Driven Social Systems Laboratory
+    </footer>
+  </main>
 </body>
-
 </html>
