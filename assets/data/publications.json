@@ -29,7 +29,8 @@
         "Shared Economy",
         "Traffic Management",
         "Mobility",
-        "Decision Support"
+        "Decision Support",
+        "China"
       ],
       "programs": [
         "urban-regional"
@@ -64,8 +65,152 @@
       "programs": [
         "technology-policy"
       ]
-    }    
+    },    
+
+  {
+    "id": "3",
+    "type": "journal-peer-reviewed",
+    "year": 2016,
+    "title": "An empirical study on transit-oriented low-carbon urban land use planning: Exploratory Spatial Data Analysis (ESDA) on Shanghai, China",
+    "authors": [
+      "Yi Dou",
+      "Xiao Luo",
+      "Liang Dong",
+      "Chuntao Wu",
+      "Hanwei Liang",
+      "Jingzheng Ren"
+    ],
+    "venue": "Habitat International",
+    "volume": "53",
+    "issue": "",
+    "pages": "379-389",
+    "doi": "10.1016/j.habitatint.2015.12.005",
+    "url": "https://doi.org/10.1016/j.habitatint.2015.12.005",
+    "peerReviewed": true,
+    "keywords": [
+        "Mobility",
+        "Urban Planning",
+        "Public Transit",
+        "Population",
+        "Land Use",
+        "Sustainable Development",
+        "Infrastructure",
+        "China"
+    ],
+    "programs": ["urban-regional"]
+  },
     
+  {
+    "id": "4",
+    "type": "journal-peer-reviewed",
+    "year": 2016,
+    "title": "Regional disparity analysis of Chinese freight transport CO2 emissions from 1990 to 2007: Driving forces and policy challenges",
+    "authors": [
+      "Xiao Luo",
+      "Liang Dong",
+      "Yi Dou",
+      "Hanwei Liang",
+      "Jingzheng Ren",
+      "Kai Fang"
+    ],
+    "venue": "Journal of Transport Geography",
+    "volume": "56",
+    "issue": "",
+    "pages": "1-14",
+    "doi": "10.1016/j.jtrangeo.2016.08.010",
+    "url": "https://doi.org/10.1016/j.jtrangeo.2016.08.010",
+    "peerReviewed": true,
+    "keywords": [
+        "Mobility",
+        "Regional Disparity",
+        "Emissions",
+        "Driving Forces",
+        "Sustainable Development",
+        "China"
+    ],
+    "programs": ["urban-regional"]
+  },
+    
+  {
+    "id": "5",
+    "type": "journal-peer-reviewed",
+    "year": 2016,
+    "title": "Balancing regional industrial development: analysis on regional disparity of China's industrial emissions and policy implications",
+    "authors": [
+      "Hanwei Liang",
+      "Liang Dong",
+      "Xiao Luo",
+      "Jingzheng Ren",
+      "Ning Zhang",
+      "Zhiqiu Gao",
+      "Yi Dou"
+    ],
+    "venue": "Journal of Cleaner Production",
+    "volume": "126",
+    "issue": "",
+    "pages": "223-235",
+    "doi": "10.1016/j.jclepro.2016.02.145",
+    "url": "https://doi.org/10.1016/j.jclepro.2016.02.145",
+    "peerReviewed": true,
+    "keywords": [],
+    "programs": ["urban-regional"]
+  },
+  {
+    "id": "publication-004",
+    "type": "journal-peer-reviewed",
+    "year": 2016,
+    "title": "A review on eco-city evaluation methods and highlights for integration",
+    "authors": [
+      "Huijuan Dong",
+      "Tsuyoshi Fujita",
+      "Yong Geng",
+      "Liang Dong",
+      "Satoshi Ohnishi",
+      "Lu Sun",
+      "Yi Dou",
+      "Minoru Fujii"
+    ],
+    "venue": "Ecological Indicators",
+    "volume": "60",
+    "issue": "",
+    "pages": "1184-1191",
+    "doi": "10.1016/j.ecolind.2015.08.044",
+    "url": "https://doi.org/10.1016/j.ecolind.2015.08.044",
+    "peerReviewed": true,
+    "keywords": [
+      "Eco-city",
+      "Evaluation methods",
+      "Review",
+      "Sustainability",
+      "Integration"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-005",
+    "type": "journal-peer-reviewed",
+    "year": 2017,
+    "title": "Factor decomposition analysis and causal mechanism investigation on urban transport CO2 emissions: Comparative study on Shanghai and Tokyo",
+    "authors": [
+      "Xiao Luo",
+      "Liang Dong",
+      "Yi Dou",
+      "Yan Li",
+      "Kai Liu",
+      "Jingzheng Ren",
+      "Hanwei Liang",
+      "Xianmin Mai"
+    ],
+    "venue": "Energy Policy",
+    "volume": "107",
+    "issue": "",
+    "pages": "658-668",
+    "doi": "10.1016/j.enpol.2017.02.049",
+    "url": "https://doi.org/10.1016/j.enpol.2017.02.049",
+    "peerReviewed": true,
+    "keywords": [],
+    "programs": []
+  }    
     
   ]
 }
