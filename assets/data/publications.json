@@ -1117,10 +1117,213 @@
     "doi": "https://doi.org/10.21203/rs.3.rs-7959887/v1",
     "url": "https://www.researchsquare.com/article/rs-7959887/v1",
     "peerReviewed": false,
-    "keywords": ["Batteries","Supply Chain","Circular Economy","Roadmap","Sustainability"],
+    "keywords": ["Batteries","Supply Chain","Circular Economy","Japan","Sustainability"],
     "programs": ["technology-policy"]
-  }
+  },
 
+  {
+    "id": "46",
+    "type": "proceedings",
+    "year": 2015,
+    "title": "Development of a Land Use Planning Method for District Heating System Using Waste Heat: A Case Study in Fukushima, Japan",
+    "authors": ["Yi Dou","Takuya Togawa","Liang Dong","Minoru Fujii","Tsuyoshi Fujita","Satoshi Ohnishi","Hyeongwoo Kim"],
+    "venue": "Proceedings of Annual Meeting of Environmental Systems Research",
+    "volume": "43",
+    "issue": "",
+    "pages": "111-116",
+    "doi": "",
+    "url": "http://library.jsce.or.jp/jsce/syosi/i5/ID408839.html",
+    "peerReviewed": false,
+    "keywords": ["Industrial Symbiosis","District Heating","Waste Heat","Land Use","Japan"],
+    "programs": ["circular-systems"]
+  },
+    
+  {
+    "id": "47",
+    "type": "proceedings",
+    "year": 2017,
+    "title": "Newly established airlines developing processes and changing patterns of its air route in China",
+    "authors": ["Chuntao Wu","Lei Peng","Yi Dou"],
+    "venue": "Transportation Research Procedia",
+    "volume": "25",
+    "issue": "",
+    "pages": "3859-3868",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352146517305987",
+    "peerReviewed": ture,
+    "keywords": ["Aviation","Traffic Management","China"],
+    "programs": ["urban-regional"]
+  },
+    
+  {
+    "id": "48",
+    "type": "proceedings",
+    "year": 2022,
+    "title": "Application of CAPE Tools into Prospective Life Cycle Assessment: A Case Study in Recycling Systems Design of Lithium-Ion Battery",
+    "authors": ["Yasunori Kikuchi","Aya Heiho","Yi Dou","Izuru Suwa","Chiharu Tokoro"],
+    "venue": "Computer Aided Chemical Engineering",
+    "volume": "51",
+    "issue": "",
+    "pages": "1585-1590",
+    "doi": "https://doi.org/10.1016/B978-0-323-95879-0.50265-4",
+    "url": "https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/B9780323958790502654",
+    "peerReviewed": true,
+    "keywords": ["Technology Assessment","Battery","Recycling","Sustainability","Japan"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "49",
+    "type": "proceedings",
+    "year": 2017,
+    "title": "土地利用诱导によるカーシェアリング事業の導入可能性と低炭素効果の検討",
+    "authors": ["古明地 哲夫","大島 英幹","牧 誠也","藤田 壮","五味 馨","Yi Dou"],
+    "venue": "環境システム研究論文発表会講演集",
+    "volume": "45",
+    "issue": "",
+    "pages": "253-259",
+    "doi": "",
+    "url": "",
+    "peerReviewed": false,
+    "keywords": ["Sharing Economy","Land Use","Urban Transport","Urban Planning","Decarbonization","Japan"],
+    "programs": ["urban-regional","technology-policy"]
+  },
+    
+  {
+    "id": "50",
+    "type": "proceedings",
+    "year": 2018,
+    "title": "建築物更新を考慮した将来空間分布シナリオ構築手法の開発",
+    "authors": ["五味 馨","岡島 優人","藤田 壮","井上 剛","牧 誠也","奥岡 桂次郎","谷川 寛樹","Yi Dou","越智 雄輝"],
+    "venue": "環境システム研究論文発表会講演集",
+    "volume": "46",
+    "issue": "",
+    "pages": "175-183",
+    "doi": "",
+    "url": "",
+    "peerReviewed": false,
+    "keywords": ["Urban Renewal","Building Stock","Scenarios","Urban Planning","Land Use","Japan"],
+    "programs": ["urban-regional"]
+  },
+    
+  {
+    "id": "51",
+    "type": "proceedings",
+    "year": 2018,
+    "title": "木質バイオマス利活用促進に伴う上流から下流までの炭素蓄積に関するシミュレーション",
+    "authors": ["大場 真","藤井 実","戸川 卓哉","中村 省吾","根本 和宜","Yi Dou","辻 岳史"],
+    "venue": "バイオマス科学会議発表論文集",
+    "volume": "13",
+    "issue": "",
+    "pages": "15-16",
+    "doi": "",
+    "url": "",
+    "peerReviewed": false,
+    "keywords": ["Biomass","Supply Chain","Scenarios","Technology Assessment","Decarbonization","Japan"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "52",
+    "type": "proceedings",
+    "year": 2019,
+    "title": "バイオマスエネルギー利用可能性評価のための集落カルテの開発",
+    "authors": ["戸川 卓哉","竇 毅","大場 真","中村 省吾","根本 和宜","藤井 実"],
+    "venue": "バイオマス科学会議発表論文集",
+    "volume": "14",
+    "issue": "",
+    "pages": "43-44",
+    "doi": "https://doi.org/10.20550/jiebiomassronbun.14.0_43",
+    "url": "https://www.jstage.jst.go.jp/article/jiebiomassronbun/14/0/14_43/_article/-char/ja/",
+    "peerReviewed": false,
+    "keywords": ["Biomass","Energy Planning","Renewable Energy","Technology Assessment","Energy Systems","Japan"],
+    "programs": ["circular-systems"]
+  },
+    
+  {
+    "id": "53",
+    "type": "proceedings",
+    "year": 2019,
+    "title": "地域循環共生圏の原動力としての地域エネルギー拠点とその効果推定",
+    "authors": ["大場 真","戸川 卓哉","中村 省吾","根本 和宜","Yi Dou","藤井 実"],
+    "venue": "バイオマス科学会議発表論文集",
+    "volume": "14",
+    "issue": "",
+    "pages": "147-148",
+    "doi": "",
+    "url": "",
+    "peerReviewed": false,
+    "keywords": ["Circular Economy","Energy Systems","Renewable Energy","Sustainable Development","Decarbonization"],
+    "programs": ["circular-systems"]
+  },
+    
+  {
+    "id": "54",
+    "type": "proceedings",
+    "year": 2020,
+    "title": "新規電気パルス法を用いたリサイクルプロセスのライフサイクル評価",
+    "authors": ["諏訪 出","兵法 彩","竇 毅","所 千晴","菊池 康紀"],
+    "venue": "化学工学会秋季大会研究発表講演要旨集",
+    "volume": "51",
+    "issue": "",
+    "pages": "W209",
+    "doi": "",
+    "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202102228318326591",
+    "peerReviewed": false,
+    "keywords": ["Technology Assessment","Separation","Recycling","Metal Recovery","Sustainability Assessment"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "55",
+    "type": "proceedings",
+    "year": 2022,
+    "title": "産業団地の熱電エネルギー需要の推計手法の開発と福島県地域でのケーススタディ",
+    "authors": ["大西 悟","藤井 実","牧 誠也","Yi Dou","土井 麻記子","菅原 日奈","塚本 祐樹"],
+    "venue": "第50回環境システム研究論文発表会講演集",
+    "volume": "50",
+    "issue": "",
+    "pages": "127-134",
+    "doi": "",
+    "url": "",
+    "peerReviewed": false,
+    "keywords": ["Industrial Symbiosis","Heat Demand","Electricity Demand","Energy Systems","Japan"],
+    "programs": ["circular-systems"]
+  },
+    
+  {
+    "id": "56",
+    "type": "proceedings",
+    "year": 2023,
+    "title": "地理情報に基づいた産業排熱交換のための廃棄物焼却施設の立地選定",
+    "authors": ["竇 毅","大西 悟","藤井 実","菊池 康紀"],
+    "venue": "第39回エネルギーシステム・経済・環境コンファレンス講演論文集",
+    "volume": "39",
+    "issue": "",
+    "pages": "212-215",
+    "doi": "",
+    "url": "",
+    "peerReviewed": false,
+    "keywords": ["Industrial Symbiosis","Waste Management","Location","Unused Heat","Japan"],
+    "programs": ["circular-systems"]
+  },
+    
+  {
+    "id": "57",
+    "type": "proceedings",
+    "year": 2023,
+    "title": "内包エネルギーを考慮した家庭生活の脱炭素化のための資源利用効率に関する評価",
+    "authors": ["竇 毅","兵法 彩","董亮","谷川 寛樹","菊池 康紀"],
+    "venue": "第18回日本LCA学会研究発表会講演要旨集",
+    "volume": "18",
+    "issue": "",
+    "pages": "2-D1-01",
+    "doi": "",
+    "url": "",
+    "peerReviewed": false,
+    "keywords": ["Footprint","Decarbonization","Resource Efficiency","Sustainability Assessment","Sustainable Development"],
+    "programs": ["urban-regional","circular-systems","technology-policy"]
+  }
 
     
   ]
