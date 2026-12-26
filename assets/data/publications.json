@@ -512,6 +512,151 @@
     "programs": []
   }
 
+
+  {
+    "id": "publication-016",
+    "type": "journal-peer-reviewed",
+    "year": 2019,
+    "title": "Regional disparity and driving forces of CO2 emissions: Evidence from China's domestic aviation transport sector",
+    "authors": [
+      "Chuntao Wu",
+      "Xiaohe He",
+      "Yi Dou"
+    ],
+    "venue": "Journal of Transport Geography",
+    "volume": "76",
+    "issue": "",
+    "pages": "71-82",
+    "doi": "10.1016/j.jtrangeo.2019.02.009",
+    "url": "https://doi.org/10.1016/j.jtrangeo.2019.02.009",
+    "peerReviewed": true,
+    "keywords": [
+      "Aviation Transport",
+      "CO2 Emissions",
+      "Regional Disparity",
+      "Driving Forces",
+      "China"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-017",
+    "type": "journal-peer-reviewed",
+    "year": 2019,
+    "title": "How can China achieve its Intended Nationally Determined Contributions by 2030? A multi-criteria allocation of China’s carbon emission allowance",
+    "authors": [
+      "Kai Fang",
+      "Qifeng Zhang",
+      "Yin Long",
+      "Yoshikuni Yoshida",
+      "Lu Sun",
+      "Haoran Zhang",
+      "Yi Dou",
+      "Shuai Li"
+    ],
+    "venue": "Applied Energy",
+    "volume": "241",
+    "issue": "",
+    "pages": "380-389",
+    "doi": "10.1016/j.apenergy.2019.03.055",
+    "url": "https://doi.org/10.1016/j.apenergy.2019.03.055",
+    "peerReviewed": true,
+    "keywords": [
+      "Carbon Emission Allowance",
+      "Intended Nationally Determined Contributions",
+      "Multi-Criteria Allocation",
+      "Paris Agreement",
+      "Zero Sum Gains-Data Envelopment Analysis"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-018",
+    "type": "journal-peer-reviewed",
+    "year": 2020,
+    "title": "Defining Requirements on Technology Systems Assessment from Life Cycle Perspectives: Cases on Recycling of Photovoltaic and Secondary Batteries",
+    "authors": [
+      "Yasunori Kikuchi",
+      "Aya Heiho",
+      "Yi Dou",
+      "Izuru Suwa",
+      "I-Ching Chen",
+      "Yasuhiro Fukushima",
+      "Chiharu Tokoro"
+    ],
+    "venue": "International Journal of Automation Technology",
+    "volume": "14",
+    "issue": "6",
+    "pages": "890-908",
+    "doi": "10.20965/ijat.2020.p0890",
+    "url": "https://doi.org/10.20965/ijat.2020.p0890",
+    "peerReviewed": true,
+    "keywords": [
+      "Bibliometric Analysis",
+      "Requirement Definition",
+      "Life Cycle Assessment",
+      "Photovoltaic Recycling",
+      "Secondary Battery Recycling"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-019",
+    "type": "journal-peer-reviewed",
+    "year": 2020,
+    "title": "Research on urban transport network topology vulnerability identification under rainfall conditions",
+    "authors": [
+      "Weiwei Liu",
+      "Yang Tang",
+      "Fei Yang",
+      "Yi Dou",
+      "Jin Wang"
+    ],
+    "venue": "International Journal of Embedded Systems",
+    "volume": "13",
+    "issue": "3",
+    "pages": "352-359",
+    "doi": "10.1504/IJES.2020.109980",
+    "url": "https://doi.org/10.1504/IJES.2020.109980",
+    "peerReviewed": true,
+    "keywords": [
+      "Urban Transport",
+      "Topology Vulnerability",
+      "Road Network",
+      "Rainfall",
+      "Mincuts Frequency Vector"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-020",
+    "type": "journal-peer-reviewed",
+    "year": 2020,
+    "title": "A Study on Sustainable Energy Systems for Small Villages in Fukushima",
+    "authors": [
+      "Takuya Togawa",
+      "Yi Dou",
+      "Shogo Nakamura",
+      "Makoto Ooba"
+    ],
+    "venue": "Global Environmental Research",
+    "volume": "24",
+    "issue": "2",
+    "pages": "227-236",
+    "doi": "10.57466/ger.24.2_227",
+    "url": "https://doi.org/10.57466/ger.24.2_227",
+    "peerReviewed": true,
+    "keywords": [
+      "Autonomous Distributed System",
+      "Mathematical Optimization",
+      "Mixed Integer Linear Programming",
+      "Regional Revitalization",
+      "Renewable Energy"
+    ],
+    "programs": []
+  }
+
+
     
   ]
 }
