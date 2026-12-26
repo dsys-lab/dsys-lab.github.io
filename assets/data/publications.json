@@ -485,11 +485,11 @@
       "China",
       "International Trade"
     ],
-    "programs": ["urban-regional]
+    "programs": ["urban-regional"]
   },
     
   {
-    "id": "publication-015",
+    "id": "17",
     "type": "journal-peer-reviewed",
     "year": 2019,
     "title": "A Multi-Objective Decision-Making Approach for the Optimal Location of Electric Vehicle Charging Facilities",
@@ -504,20 +504,20 @@
     "volume": "60",
     "issue": "2",
     "pages": "813-834",
-    "doi": "10.32604/cmc.2019.06754",
-    "url": "https://doi.org/10.32604/cmc.2019.06754",
+    "doi": "https://doi.org/10.32604/cmc.2019.06754",
+    "url": "https://www.techscience.com/cmc/v60n2/23063",
     "peerReviewed": true,
     "keywords": [
-      "Electric Vehicle Charging Stations",
-      "Multi-Objective Decision Making",
-      "Location Optimization",
-      "Genetic Algorithm"
+      "Electric Vehicles",
+      "Decision Support",
+      "Location",
+      "Algorithm","China"
     ],
-    "programs": []
+    "programs": ["urban-regional"]
   },
 
   {
-    "id": "publication-016",
+    "id": "18",
     "type": "journal-peer-reviewed",
     "year": 2019,
     "title": "Regional disparity and driving forces of CO2 emissions: Evidence from China's domestic aviation transport sector",
@@ -530,21 +530,21 @@
     "volume": "76",
     "issue": "",
     "pages": "71-82",
-    "doi": "10.1016/j.jtrangeo.2019.02.009",
-    "url": "https://doi.org/10.1016/j.jtrangeo.2019.02.009",
+    "doi": "https://doi.org/10.1016/j.jtrangeo.2019.02.009",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0966692318300206?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
-      "Aviation Transport",
-      "CO2 Emissions",
+      "Aviation",
+      "Emissions",
       "Regional Disparity",
       "Driving Forces",
       "China"
     ],
-    "programs": []
+    "programs": ["urban-regional"]
   },
     
   {
-    "id": "publication-017",
+    "id": "19",
     "type": "journal-peer-reviewed",
     "year": 2019,
     "title": "How can China achieve its Intended Nationally Determined Contributions by 2030? A multi-criteria allocation of China’s carbon emission allowance",
@@ -562,21 +562,21 @@
     "volume": "241",
     "issue": "",
     "pages": "380-389",
-    "doi": "10.1016/j.apenergy.2019.03.055",
-    "url": "https://doi.org/10.1016/j.apenergy.2019.03.055",
+    "doi": "https://doi.org/10.1016/j.apenergy.2019.03.055",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0306261919304672?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
-      "Carbon Emission Allowance",
-      "Intended Nationally Determined Contributions",
-      "Multi-Criteria Allocation",
-      "Paris Agreement",
-      "Zero Sum Gains-Data Envelopment Analysis"
+      "Emissions",
+      "Policy Assessment",
+      "China",
+      "Decarbonization",
+      "Climate Change"
     ],
-    "programs": []
+    "programs": ["technology-policy"]
   },
     
   {
-    "id": "publication-018",
+    "id": "20",
     "type": "journal-peer-reviewed",
     "year": 2020,
     "title": "Defining Requirements on Technology Systems Assessment from Life Cycle Perspectives: Cases on Recycling of Photovoltaic and Secondary Batteries",
@@ -593,21 +593,21 @@
     "volume": "14",
     "issue": "6",
     "pages": "890-908",
-    "doi": "10.20965/ijat.2020.p0890",
-    "url": "https://doi.org/10.20965/ijat.2020.p0890",
+    "doi": "https://doi.org/10.20965/ijat.2020.p0890",
+    "url": "https://www.fujipress.jp/ijat/au/ijate001400060890/",
     "peerReviewed": true,
     "keywords": [
       "Bibliometric Analysis",
-      "Requirement Definition",
-      "Life Cycle Assessment",
-      "Photovoltaic Recycling",
-      "Secondary Battery Recycling"
+      "Review",
+      "Technology Assessment",
+      "Photovoltaic",
+      "Battery"
     ],
-    "programs": []
+    "programs": ["technology-policy"]
   },
     
   {
-    "id": "publication-019",
+    "id": "21",
     "type": "journal-peer-reviewed",
     "year": 2020,
     "title": "Research on urban transport network topology vulnerability identification under rainfall conditions",
@@ -622,21 +622,21 @@
     "volume": "13",
     "issue": "3",
     "pages": "352-359",
-    "doi": "10.1504/IJES.2020.109980",
-    "url": "https://doi.org/10.1504/IJES.2020.109980",
+    "doi": "https://doi.org/10.1504/IJES.2020.109980",
+    "url": "https://www.inderscienceonline.com/doi/abs/10.1504/IJES.2020.109980",
     "peerReviewed": true,
     "keywords": [
       "Urban Transport",
-      "Topology Vulnerability",
-      "Road Network",
-      "Rainfall",
-      "Mincuts Frequency Vector"
+      "Traffic Management",
+      "Disaster",
+      "Review",
+      "Indicator"
     ],
-    "programs": []
+    "programs": ["urban-regional"]
   },
     
   {
-    "id": "publication-020",
+    "id": "22",
     "type": "journal-peer-reviewed",
     "year": 2020,
     "title": "A Study on Sustainable Energy Systems for Small Villages in Fukushima",
@@ -650,17 +650,17 @@
     "volume": "24",
     "issue": "2",
     "pages": "227-236",
-    "doi": "10.57466/ger.24.2_227",
-    "url": "https://doi.org/10.57466/ger.24.2_227",
+    "doi": "https://doi.org/10.57466/ger.24.2_227",
+    "url": "https://www.jstage.jst.go.jp/article/ger/24/2/24_24-2_15/_article",
     "peerReviewed": true,
     "keywords": [
-      "Autonomous Distributed System",
-      "Mathematical Optimization",
-      "Mixed Integer Linear Programming",
-      "Regional Revitalization",
+      "Electricity",
+      "Optimization",
+      "Decision Support",
+      "Japan",
       "Renewable Energy"
     ],
-    "programs": []
+    "programs": ["circular-systems"]
   },
 
   {
