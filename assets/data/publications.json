@@ -361,6 +361,155 @@
       "Waste Management"
     ],
     "programs": []
+  },
+
+
+  {
+    "id": "publication-011",
+    "type": "journal-peer-reviewed",
+    "year": 2018,
+    "title": "Policy implications from revealing consumption-based carbon footprint of major economic sectors in Japan",
+    "authors": [
+      "Yin Long",
+      "Yoshikuni Yoshida",
+      "Runsen Zhang",
+      "Lu Sun",
+      "Yi Dou"
+    ],
+    "venue": "Energy Policy",
+    "volume": "119",
+    "issue": "",
+    "pages": "339-348",
+    "doi": "10.1016/j.enpol.2018.04.052",
+    "url": "https://doi.org/10.1016/j.enpol.2018.04.052",
+    "peerReviewed": true,
+    "keywords": [
+      "Carbon Footprint",
+      "Consumption-Based Emissions",
+      "Input-Output Analysis",
+      "Japan",
+      "Climate Policy"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-012",
+    "type": "journal-peer-reviewed",
+    "year": 2018,
+    "title": "Innovative planning and evaluation system for district heating using waste heat considering spatial configuration: A case in Fukushima, Japan",
+    "authors": [
+      "Yi Dou",
+      "Takuya Togawa",
+      "Liang Dong",
+      "Minoru Fujii",
+      "Satoshi Ohnishi",
+      "Hiroki Tanikawa",
+      "Tsuyoshi Fujita"
+    ],
+    "venue": "Resources, Conservation and Recycling",
+    "volume": "128",
+    "issue": "",
+    "pages": "406-416",
+    "doi": "10.1016/j.resconrec.2016.03.006",
+    "url": "https://doi.org/10.1016/j.resconrec.2016.03.006",
+    "peerReviewed": true,
+    "keywords": [
+      "District Heating",
+      "Fukushima",
+      "Industrial-Urban Symbiosis",
+      "Land Use Planning",
+      "Waste Heat"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-013",
+    "type": "journal-peer-reviewed",
+    "year": 2019,
+    "title": "Contribution to a low-carbon society from improving exergy of waste-to-energy system by upgrading utilization of waste",
+    "authors": [
+      "Minoru Fujii",
+      "Yi Dou",
+      "Lu Sun",
+      "Satoshi Ohnishi",
+      "Seiya Maki",
+      "Huijuan Dong",
+      "Liang Dong",
+      "R. Chandran"
+    ],
+    "venue": "Resources, Conservation and Recycling",
+    "volume": "149",
+    "issue": "",
+    "pages": "586-594",
+    "doi": "10.1016/j.resconrec.2019.06.038",
+    "url": "https://doi.org/10.1016/j.resconrec.2019.06.038",
+    "peerReviewed": true,
+    "keywords": [
+      "Waste-to-Energy",
+      "Exergy",
+      "Energy Recovery",
+      "Life Cycle Assessment",
+      "Low-Carbon Society"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-014",
+    "type": "journal-peer-reviewed",
+    "year": 2019,
+    "title": "Energy footprint pathways of China",
+    "authors": [
+      "Xu Tian",
+      "Bin Chen",
+      "Yong Geng",
+      "Shaozhuo Zhong",
+      "Cuixia Gao",
+      "Jeffrey Wilson",
+      "Xiaowei Cui",
+      "Yi Dou"
+    ],
+    "venue": "Energy",
+    "volume": "180",
+    "issue": "",
+    "pages": "330-340",
+    "doi": "10.1016/j.energy.2019.05.103",
+    "url": "https://doi.org/10.1016/j.energy.2019.05.103",
+    "peerReviewed": true,
+    "keywords": [
+      "Energy Footprint",
+      "Multi-Regional Input-Output Analysis",
+      "Energy Consumption",
+      "China",
+      "International Trade"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-015",
+    "type": "journal-peer-reviewed",
+    "year": 2019,
+    "title": "A Multi-Objective Decision-Making Approach for the Optimal Location of Electric Vehicle Charging Facilities",
+    "authors": [
+      "Weiwei Liu",
+      "Yang Tang",
+      "Fei Yang",
+      "Yi Dou",
+      "Jin Wang"
+    ],
+    "venue": "Computers, Materials & Continua",
+    "volume": "60",
+    "issue": "2",
+    "pages": "813-834",
+    "doi": "10.32604/cmc.2019.06754",
+    "url": "https://doi.org/10.32604/cmc.2019.06754",
+    "peerReviewed": true,
+    "keywords": [
+      "Electric Vehicle Charging Stations",
+      "Multi-Objective Decision Making",
+      "Location Optimization",
+      "Genetic Algorithm"
+    ],
+    "programs": []
   }
 
     
