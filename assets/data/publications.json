@@ -1612,10 +1612,10 @@
     "peerReviewed": false,
     "keywords": [],
     "programs": ["technology-policy"]
-  }
+  },
 
   {
-    "id": "49",
+    "id": "75",
     "type": "presentation",
     "year": 2016,
     "title": "Regional Planning and Assessment System for Heat Exchange Network between Incineration Facilities and Industries: Case of Tokyo Metropolis",
@@ -1628,10 +1628,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["circular-systems"]
   },
+    
   {
-    "id": "50",
+    "id": "76",
     "type": "presentation",
     "year": 2016,
     "title": "Regional Planning and Evaluation System for Industrial and Urban Symbiosis Considering Land Use Changes",
@@ -1644,10 +1645,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["circular-systems"]
   },
+    
   {
-    "id": "51",
+    "id": "77",
     "type": "presentation",
     "year": 2016,
     "title": "Heat Exchange Network Optimization Model Considering Land Use Change in Fukushima Recovery Process",
@@ -1660,10 +1662,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["circular-systems"]
   },
+    
   {
-    "id": "52",
+    "id": "78",
     "type": "presentation",
     "year": 2017,
     "title": "Network Planning and Assessment System for Multi-Source Waste Heat Exchange Based on Urban Symbiosis: A Case of Tokyo Metropolitan Area",
@@ -1676,10 +1679,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["circular-systems"]
   },
+    
   {
-    "id": "53",
+    "id": "79",
     "type": "presentation",
     "year": 2017,
     "title": "Deep Decarbonization in Urban Energy Supply through Urban Renewal Strategy and Symbiosis Design",
@@ -1692,10 +1696,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["urban-regional","circular-systems"]
   },
+    
   {
-    "id": "54",
+    "id": "80",
     "type": "presentation",
     "year": 2017,
     "title": "Diffusion of Low-carbon District Heating Systems Considering Urban Renewal Strategies: Case of Shinchi-Soma Region in Fukushima, Japan",
@@ -1708,10 +1713,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["urban-regional","circular-systems"]
   },
+    
   {
-    "id": "55",
+    "id": "81",
     "type": "presentation",
     "year": 2017,
     "title": "Compact City Planning and Assessment Based on Building Stocks Renewal for District Heating Systems: A Case in Fukushima, Japan",
@@ -1724,10 +1730,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["urban-regional","circular-systems"]
   },
+    
   {
-    "id": "56",
+    "id": "82",
     "type": "presentation",
     "year": 2017,
     "title": "Integrated Planning and Assessment for Low-carbon Eco-city Development through Strategic Urban Renewal and Energy Symbiosis",
@@ -1740,10 +1747,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["urban-regional","circular-systems","technology-policy"]
   },
+    
   {
-    "id": "57",
+    "id": "83",
     "type": "presentation",
     "year": 2018,
     "title": "Strategic Urban Renewal for Long-term Energy Saving in Cities: Case of Kitakyushu, Japan",
@@ -1756,10 +1764,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["urban-regional"]
   },
+    
   {
-    "id": "58",
+    "id": "84",
     "type": "presentation",
     "year": 2018,
     "title": "Strategic Built Environment Management Toward Stock-based Low Energy Cities: Case of Kitakyushu, Japan",
@@ -1772,10 +1781,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["urban-regional"]
   },
+    
   {
-    "id": "59",
+    "id": "85",
     "type": "presentation",
     "year": 2018,
     "title": "Enhanced Waste Heat Utilization through Symbiotic District Energy Systems Considering Long-term Urban Renewal: Cases in Japan",
@@ -1788,10 +1798,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["urban-regional","circular-systems"]
   },
+    
   {
-    "id": "60",
+    "id": "86",
     "type": "presentation",
     "year": 2019,
     "title": "Uncovering the Opportunities and Challenges of Waste Heat Exchange in Mega-cities: A Simulation in Tokyo Metropolitan Area",
@@ -1804,10 +1815,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["circular-systems"]
   },
+    
   {
-    "id": "61",
+    "id": "87",
     "type": "presentation",
     "year": 2021,
     "title": "Potential of Resources Recycling from Spent Li-ion Batteries in Japan: A Future Perspective",
@@ -1820,10 +1832,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["technology-policy"]
   },
+    
   {
-    "id": "62",
+    "id": "88",
     "type": "presentation",
     "year": 2021,
     "title": "Factors Influencing the Utilization of Industrial Waste Heat in Mega-cities: GIS-based Simulation of Mega-city Tokyo",
@@ -1836,10 +1849,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["circular-systems"]
   },
+    
   {
-    "id": "63",
+    "id": "89",
     "type": "presentation",
     "year": 2022,
     "title": "4d-GIS Based Simulation on Achieving Net-Zero-Energy Buildings Through Strategic Urban Renewal: Case of Kitakyushu City, Japan",
@@ -1852,10 +1866,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["urban-regional"]
   },
+    
   {
-    "id": "64",
+    "id": "90",
     "type": "presentation",
     "year": 2023,
     "title": "Impact Assessment on Direct Circulation of Positive Electrode Active Materials from Spent Lithium-ion Batteries Through Innovative Separation Technologies",
@@ -1868,14 +1883,15 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["technology-policy"]
   },
+    
   {
-    "id": "65",
+    "id": "91",
     "type": "presentation",
     "year": 2023,
     "title": "Development of an Ultimate Recycling System for Spent Lithium-ion Batteries Through Innovative Separation Technologies",
-    "authors": ["Yi Dou","Aya Heiho","Y. Cui","Yasunori Kikuchi"],
+    "authors": ["Yi Dou","Aya Heiho","Yue Cui","Yasunori Kikuchi"],
     "venue": "2023 International Conference on Resource Sustainability, Surrey",
     "volume": "",
     "issue": "",
@@ -1884,10 +1900,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["technology-policy"]
   },
+    
   {
-    "id": "66",
+    "id": "92",
     "type": "presentation",
     "year": 2024,
     "title": "Driving Supply Chain Changes for Critical Material Circularity in Automotive Lithium-ion Batteries: A Case of Japan",
@@ -1900,10 +1917,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["technology-policy"]
   },
+    
   {
-    "id": "67",
+    "id": "93",
     "type": "presentation",
     "year": 2025,
     "title": "Technology-Policy Synergy in the Circularity of Critical Materials in Automobile Lithium-Ion Batteries: Insights from a Combined MFA and LCA Approach",
@@ -1916,10 +1934,11 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["technology-policy"]
   },
+    
   {
-    "id": "68",
+    "id": "94",
     "type": "presentation",
     "year": 2026,
     "title": "Governing Critical-Mineral Circulation for Automotive Batteries Considering Technology-Policy Interactions",
@@ -1932,14 +1951,15 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["technology-policy"]
   },
+    
   {
-    "id": "69",
+    "id": "95",
     "type": "presentation",
     "year": 2023,
     "title": "地域への社会実装に向けた新興技術のプロスペクティブLCA",
-    "authors": ["窦毅","兵法 彩","兼松 祐一郎","菊池 康紀"],
+    "authors": ["竇 毅","兵法 彩","兼松 祐一郎","菊池 康紀"],
     "venue": "第18回日本LCA学会研究発表会",
     "volume": "",
     "issue": "",
@@ -1948,7 +1968,7 @@
     "url": "",
     "peerReviewed": false,
     "keywords": [],
-    "programs": []
+    "programs": ["technology-policy"]
   }
 
     
