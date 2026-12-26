@@ -210,7 +210,159 @@
     "peerReviewed": true,
     "keywords": [],
     "programs": []
-  }    
+  },
+    
+  {
+    "id": "publication-006",
+    "type": "journal-peer-reviewed",
+    "year": 2017,
+    "title": "Potential of Waste Heat Exchange Considering Industrial Location Changes: A Case of Shinchi-Soma Region in Fukushima, Japan",
+    "authors": [
+      "Yi Dou",
+      "Minoru Fujii",
+      "Tsuyoshi Fujita",
+      "Kei Gomi",
+      "Seiya Maki",
+      "Hiroki Tanikawa"
+    ],
+    "venue": "Journal of Japan Society of Civil Engineers, Ser. G (Environmental Research)",
+    "volume": "73",
+    "issue": "6",
+    "pages": "II_353-II_363",
+    "doi": "10.2208/jscejer.73.II_353",
+    "url": "https://doi.org/10.2208/jscejer.73.II_353",
+    "peerReviewed": true,
+    "keywords": [
+      "Industrial Symbiosis",
+      "Industrial Location",
+      "Waste Heat",
+      "Sustainable Development"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-007",
+    "type": "journal-peer-reviewed",
+    "year": 2017,
+    "title": "Material flows and resource productivity in China, South Korea and Japan from 1970 to 2008: A transitional perspective",
+    "authors": [
+      "Liang Dong",
+      "Ming Dai",
+      "Hanwei Liang",
+      "Ning Zhang",
+      "Nabeel Mancheri",
+      "Jingzheng Ren",
+      "Yi Dou",
+      "Mingming Hu"
+    ],
+    "venue": "Journal of Cleaner Production",
+    "volume": "141",
+    "issue": "",
+    "pages": "1164-1177",
+    "doi": "10.1016/j.jclepro.2016.09.189",
+    "url": "https://doi.org/10.1016/j.jclepro.2016.09.189",
+    "peerReviewed": true,
+    "keywords": [
+      "Material Flow Analysis",
+      "Material Flows",
+      "Resource Productivity",
+      "Resource Efficiency",
+      "East Asia"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-008",
+    "type": "journal-peer-reviewed",
+    "year": 2017,
+    "title": "Analysis on spatial-temporal features of taxis' emissions from big data informed travel patterns: a case of Shanghai, China",
+    "authors": [
+      "Xiao Luo",
+      "Liang Dong",
+      "Yi Dou",
+      "Ning Zhang",
+      "Jingzheng Ren",
+      "Ye Li",
+      "Lu Sun",
+      "Shengyong Yao"
+    ],
+    "venue": "Journal of Cleaner Production",
+    "volume": "142",
+    "issue": "",
+    "pages": "926-935",
+    "doi": "10.1016/j.jclepro.2016.05.161",
+    "url": "https://doi.org/10.1016/j.jclepro.2016.05.161",
+    "peerReviewed": true,
+    "keywords": [
+      "Big Data Mining",
+      "GPS",
+      "Shanghai",
+      "Spatial-Temporal Emissions Distribution",
+      "Taxi Travel Pattern"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-009",
+    "type": "journal-peer-reviewed",
+    "year": 2018,
+    "title": "Proliferation of district heating using local energy resources through strategic building-stock management: A case study in Fukushima, Japan",
+    "authors": [
+      "Yi Dou",
+      "Keijiro Okuoka",
+      "Minoru Fujii",
+      "Hiroki Tanikawa",
+      "Tsuyoshi Fujita",
+      "Takuya Togawa",
+      "Liang Dong"
+    ],
+    "venue": "Frontiers in Energy",
+    "volume": "12",
+    "issue": "3",
+    "pages": "411-425",
+    "doi": "10.1007/s11708-018-0577-8",
+    "url": "https://doi.org/10.1007/s11708-018-0577-8",
+    "peerReviewed": true,
+    "keywords": [
+      "Building Stock",
+      "Compact City",
+      "District Heating",
+      "Energy Use",
+      "Fukushima"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-010",
+    "type": "journal-peer-reviewed",
+    "year": 2018,
+    "title": "Feasibility of developing heat exchange network between incineration facilities and industries in cities: Case of Tokyo Metropolitan Area",
+    "authors": [
+      "Yi Dou",
+      "Satoshi Ohnishi",
+      "Minoru Fujii",
+      "Takuya Togawa",
+      "Tsuyoshi Fujita",
+      "Hiroki Tanikawa",
+      "Liang Dong"
+    ],
+    "venue": "Journal of Cleaner Production",
+    "volume": "170",
+    "issue": "",
+    "pages": "548-558",
+    "doi": "10.1016/j.jclepro.2017.09.147",
+    "url": "https://doi.org/10.1016/j.jclepro.2017.09.147",
+    "peerReviewed": true,
+    "keywords": [
+      "Energy Efficiency",
+      "Land Use",
+      "Tokyo Metropolitan Area",
+      "Waste Heat Recovery",
+      "Waste Management"
+    ],
+    "programs": []
+  }
+
     
   ]
 }
