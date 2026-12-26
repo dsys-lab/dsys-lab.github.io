@@ -813,6 +813,74 @@
       "China"
     ],
     "programs": ["technology-policy"]
+  },
+
+  {
+    "id": "28",
+    "type": "journal-peer-reviewed",
+    "year": 2025,
+    "title": "Industrial Heat Defossilization: A Comparative Analysis of Waste Incineration and Clean Energy Scenarios",
+    "authors": ["Wen Chen","Satoshi Ohnishi","Seiya Maki","Kosuke Kawai","Lu Sun","Huijuan Dong","Liang Dong","Yi Dou","Tana Qian","Yasuaki Hijioka","Kenichi Nakajima","Minoru Fujii"],
+    "venue": "Journal of Cleaner Production",
+    "volume": "491",
+    "issue": "",
+    "pages": "144802",
+    "doi": "https://doi.org/10.1016/j.jclepro.2025.144802",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0959652625001520",
+    "peerReviewed": true,
+    "keywords": ["Decarbonization","Unused Heat","Technology Assessment","Hydrogen","Waste Management"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "29",
+    "type": "journal-peer-reviewed",
+    "year": 2025,
+    "title": "Techno-economic and environmental assessment of closed-loop photovoltaic recycling in China",
+    "authors": ["Qinyu Wang","Yao Wang","Beijia Huang","Yuyue Wang","Xiangjin Wang","Yuqiong Long","Yi Dou"],
+    "venue": "Sustainable Production and Consumption",
+    "volume": "56",
+    "issue": "",
+    "pages": "1-12",
+    "doi": "https://doi.org/10.1016/j.spc.2025.02.025",
+    "url": "https://www.sciencedirect.com/science/article/pii/S235255092500048X",
+    "peerReviewed": true,
+    "keywords": ["Technology Assessment","Sustainable Development","Photovoltaic","Waste Management","Emissions","China"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "30",
+    "type": "journal-peer-reviewed",
+    "year": 2026,
+    "title": "Factor decomposition analysis of urban transport CO2 emissions in Chinese mega cities: case study of Beijing, Shanghai, Guangzhou and Shenzhen",
+    "authors": ["Xiao Luo","Yihong Yuan","Yi Dou","Weihao Bian","Xinxia Wei"],
+    "venue": "Environment, Development and Sustainability",
+    "volume": "28",
+    "issue": "",
+    "pages": "6609-6632",
+    "doi": "https://doi.org/10.1007/s10668-024-05239-4",
+    "url": "https://link.springer.com/article/10.1007/s10668-024-05239-4",
+    "peerReviewed": true,
+    "keywords": ["Urban Transport","Sustainability Assessment","Emissions","Decarbonization","China"],
+    "programs": ["urban-regional"]
+  },
+    
+  {
+    "id": "31",
+    "type": "journal-peer-reviewed",
+    "year": 2026,
+    "title": "Shaping China’s Automotive Lithium-Ion Battery Recycling System to Meet the Retirement Wave: Insights from Integrated Modeling",
+    "authors": ["Shuai Nie","Yi Dou","Guotian Cai","Yasunori Kikuchi"],
+    "venue": "Environmental Science & Technology",
+    "volume": "60",
+    "issue": "17",
+    "pages": "12880-12893",
+    "doi": "https://doi.org/10.1021/acs.est.5c15537",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42015726/",
+    "peerReviewed": true,
+    "keywords": ["Battery","Recycling Technology","Waste Management","China","Material Flows","Optimization"],
+    "programs": ["urban-regional","circular-systems","technology-policy"]
   }
 
 
