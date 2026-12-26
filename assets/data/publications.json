@@ -76,7 +76,7 @@
         "Population",
         "Land Use",
         "Sustainable Development",
-        "Infrastructure",
+        "Infrastructure","Compact City",
         "China"
     ],
     "programs": ["urban-regional"]
@@ -302,7 +302,7 @@
   },
     
   {
-    "id": "publication-009",
+    "id": "11",
     "type": "journal-peer-reviewed",
     "year": 2018,
     "title": "Proliferation of district heating using local energy resources through strategic building-stock management: A case study in Fukushima, Japan",
@@ -319,20 +319,21 @@
     "volume": "12",
     "issue": "3",
     "pages": "411-425",
-    "doi": "10.1007/s11708-018-0577-8",
-    "url": "https://doi.org/10.1007/s11708-018-0577-8",
+    "doi": "https://doi.org/10.1007/s11708-018-0577-8",
+    "url": "https://link.springer.com/article/10.1007/s11708-018-0577-8",
     "peerReviewed": true,
     "keywords": [
       "Building Stock",
       "Compact City",
       "District Heating",
       "Energy Use",
-      "Fukushima"
+      "Japan"
     ],
-    "programs": []
+    "programs": ["circular-systems"]
   },
+    
   {
-    "id": "publication-010",
+    "id": "12",
     "type": "journal-peer-reviewed",
     "year": 2018,
     "title": "Feasibility of developing heat exchange network between incineration facilities and industries in cities: Case of Tokyo Metropolitan Area",
@@ -349,22 +350,22 @@
     "volume": "170",
     "issue": "",
     "pages": "548-558",
-    "doi": "10.1016/j.jclepro.2017.09.147",
-    "url": "https://doi.org/10.1016/j.jclepro.2017.09.147",
+    "doi": "https://doi.org/10.1016/j.jclepro.2017.09.147",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959652617321418?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
       "Energy Efficiency",
       "Land Use",
-      "Tokyo Metropolitan Area",
-      "Waste Heat Recovery",
+      "Japan",
+      "Unused Heat",
       "Waste Management"
     ],
-    "programs": []
+    "programs": ["circular-systems"]
   },
 
 
   {
-    "id": "publication-011",
+    "id": "13",
     "type": "journal-peer-reviewed",
     "year": 2018,
     "title": "Policy implications from revealing consumption-based carbon footprint of major economic sectors in Japan",
@@ -379,20 +380,21 @@
     "volume": "119",
     "issue": "",
     "pages": "339-348",
-    "doi": "10.1016/j.enpol.2018.04.052",
-    "url": "https://doi.org/10.1016/j.enpol.2018.04.052",
+    "doi": "https://doi.org/10.1016/j.enpol.2018.04.052",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301421518302684?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
-      "Carbon Footprint",
-      "Consumption-Based Emissions",
-      "Input-Output Analysis",
+      "Footprint",
+      "Emissions",
+      "Policy Assessment",
       "Japan",
-      "Climate Policy"
+      "Climate Change"
     ],
-    "programs": []
+    "programs": ["urban-regional"]
   },
+    
   {
-    "id": "publication-012",
+    "id": "14",
     "type": "journal-peer-reviewed",
     "year": 2018,
     "title": "Innovative planning and evaluation system for district heating using waste heat considering spatial configuration: A case in Fukushima, Japan",
@@ -409,20 +411,21 @@
     "volume": "128",
     "issue": "",
     "pages": "406-416",
-    "doi": "10.1016/j.resconrec.2016.03.006",
-    "url": "https://doi.org/10.1016/j.resconrec.2016.03.006",
+    "doi": "https://doi.org/10.1016/j.resconrec.2016.03.006",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0921344916300404?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
       "District Heating",
-      "Fukushima",
-      "Industrial-Urban Symbiosis",
-      "Land Use Planning",
-      "Waste Heat"
+      "Japan",
+      "Industrial Symbiosis",
+      "Land Use",
+      "Unused Heat"
     ],
-    "programs": []
+    "programs": ["circular-systems"]
   },
+    
   {
-    "id": "publication-013",
+    "id": "15",
     "type": "journal-peer-reviewed",
     "year": 2019,
     "title": "Contribution to a low-carbon society from improving exergy of waste-to-energy system by upgrading utilization of waste",
@@ -434,26 +437,27 @@
       "Seiya Maki",
       "Huijuan Dong",
       "Liang Dong",
-      "R. Chandran"
+      "Remi Chandran"
     ],
     "venue": "Resources, Conservation and Recycling",
     "volume": "149",
     "issue": "",
     "pages": "586-594",
-    "doi": "10.1016/j.resconrec.2019.06.038",
-    "url": "https://doi.org/10.1016/j.resconrec.2019.06.038",
+    "doi": "https://doi.org/10.1016/j.resconrec.2019.06.038",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S092134491930299X?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
-      "Waste-to-Energy",
+      "Waste Management",
       "Exergy",
-      "Energy Recovery",
-      "Life Cycle Assessment",
-      "Low-Carbon Society"
+      "Unused Heat",
+      "Technology Assessment",
+      "Decarbonization"
     ],
-    "programs": []
+    "programs": ["circular-systems"]
   },
+    
   {
-    "id": "publication-014",
+    "id": "16",
     "type": "journal-peer-reviewed",
     "year": 2019,
     "title": "Energy footprint pathways of China",
@@ -471,18 +475,19 @@
     "volume": "180",
     "issue": "",
     "pages": "330-340",
-    "doi": "10.1016/j.energy.2019.05.103",
-    "url": "https://doi.org/10.1016/j.energy.2019.05.103",
+    "doi": "https://doi.org/10.1016/j.energy.2019.05.103",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0360544219309806?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
-      "Energy Footprint",
-      "Multi-Regional Input-Output Analysis",
-      "Energy Consumption",
+      "Footprint",
+      "Sustainability Assessment",
+      "Energy Use",
       "China",
       "International Trade"
     ],
-    "programs": []
+    "programs": ["urban-regional]
   },
+    
   {
     "id": "publication-015",
     "type": "journal-peer-reviewed",
@@ -511,7 +516,6 @@
     "programs": []
   },
 
-
   {
     "id": "publication-016",
     "type": "journal-peer-reviewed",
@@ -538,6 +542,7 @@
     ],
     "programs": []
   },
+    
   {
     "id": "publication-017",
     "type": "journal-peer-reviewed",
@@ -569,6 +574,7 @@
     ],
     "programs": []
   },
+    
   {
     "id": "publication-018",
     "type": "journal-peer-reviewed",
@@ -599,6 +605,7 @@
     ],
     "programs": []
   },
+    
   {
     "id": "publication-019",
     "type": "journal-peer-reviewed",
@@ -627,6 +634,7 @@
     ],
     "programs": []
   },
+    
   {
     "id": "publication-020",
     "type": "journal-peer-reviewed",
@@ -682,6 +690,7 @@
     ],
     "programs": []
   },
+    
   {
     "id": "publication-022",
     "type": "journal-peer-reviewed",
@@ -714,6 +723,7 @@
     ],
     "programs": []
   },
+    
   {
     "id": "publication-023",
     "type": "journal-peer-reviewed",
@@ -745,6 +755,7 @@
     ],
     "programs": []
   },
+    
   {
     "id": "publication-024",
     "type": "journal-peer-reviewed",
@@ -774,6 +785,7 @@
     ],
     "programs": []
   },
+    
   {
     "id": "publication-025",
     "type": "journal-peer-reviewed",
@@ -801,7 +813,7 @@
       "China"
     ],
     "programs": []
-  },
+  }
 
 
     
