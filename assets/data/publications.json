@@ -1,4 +1,71 @@
 {
   "schemaVersion": 1,
-  "publications": []
+  "publications": [
+
+    {
+      "id": "1",
+      "type": "journal-peer-reviewed",
+      "year": 2026,
+      "title": "Morphology-Aware Identification of Shared Bicycle Parking Hotspots for Urban Public-Space Management: Evidence from Guangzhou",
+      "authors": [
+        "Dexin Wu",
+        "Liang Zhang",
+        "Yi Dou",
+        "Minxian Yuan",
+        "Yuejiang Su",
+        "Xiaoyu Li",
+        "Lei Pan",
+        "Liuhua Zhang",
+        "Nanfeng Zhang"
+      ],
+      "venue": "Journal of Urban Development and Management",
+      "volume": "5",
+      "issue": "4",
+      "pages": "267",
+      "doi": "https://doi.org/10.56578/judm050401",
+      "url": "https://www.acadlore.com/article/JUDM/2026_5_4/judm050401",
+      "peerReviewed": true,
+      "keywords": [
+        "Shared Economy",
+        "Traffic Management",
+        "Mobility",
+        "Decision Support"
+      ],
+      "programs": [
+        "urban-regional"
+      ]
+    },    
+
+    {
+      "id": "2",
+      "type": "journal-peer-reviewed",
+      "year": 2026,
+      "title": "先进封装中搬运机器人技术的进展与挑战",
+      "authors": [
+        "郭登极",
+        "徐奕伦",
+        "黄清敏",
+        "夏宁",
+        "窦毅"
+      ],
+      "venue": "科学技术与工程",
+      "volume": "26",
+      "issue": "33",
+      "pages": "14163-14177",
+      "doi": "https://doi.org/10.12404/j.issn.1671-1815.2601850",
+      "url": "http://www.stae.com.cn/CN/10.12404/j.issn.1671-1815.2601850",
+      "peerReviewed": true,
+      "keywords": [
+        "Semiconductor",
+        "Robot",
+        "Review",
+        "Technology Assessment"
+      ],
+      "programs": [
+        "technology-policy"
+      ]
+    }    
+    
+    
+  ]
 }
