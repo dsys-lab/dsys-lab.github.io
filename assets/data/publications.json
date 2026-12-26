@@ -84,8 +84,8 @@
     "volume": "53",
     "issue": "",
     "pages": "379-389",
-    "doi": "10.1016/j.habitatint.2015.12.005",
-    "url": "https://doi.org/10.1016/j.habitatint.2015.12.005",
+    "doi": "https://doi.org/10.1016/j.habitatint.2015.12.005",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0197397515301594?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
         "Mobility",
@@ -117,8 +117,8 @@
     "volume": "56",
     "issue": "",
     "pages": "1-14",
-    "doi": "10.1016/j.jtrangeo.2016.08.010",
-    "url": "https://doi.org/10.1016/j.jtrangeo.2016.08.010",
+    "doi": "https://doi.org/10.1016/j.jtrangeo.2016.08.010",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0966692316304483?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
         "Mobility",
@@ -149,14 +149,19 @@
     "volume": "126",
     "issue": "",
     "pages": "223-235",
-    "doi": "10.1016/j.jclepro.2016.02.145",
-    "url": "https://doi.org/10.1016/j.jclepro.2016.02.145",
+    "doi": "https://doi.org/10.1016/j.jclepro.2016.02.145",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959652616300646?via%3Dihub",
     "peerReviewed": true,
-    "keywords": [],
+    "keywords": [
+        "Emissions",
+        "Regional Disparity",
+        "Sustainable Development",
+        "China"
+    ],
     "programs": ["urban-regional"]
   },
   {
-    "id": "publication-004",
+    "id": "6",
     "type": "journal-peer-reviewed",
     "year": 2016,
     "title": "A review on eco-city evaluation methods and highlights for integration",
@@ -174,20 +179,20 @@
     "volume": "60",
     "issue": "",
     "pages": "1184-1191",
-    "doi": "10.1016/j.ecolind.2015.08.044",
-    "url": "https://doi.org/10.1016/j.ecolind.2015.08.044",
+    "doi": "https://doi.org/10.1016/j.ecolind.2015.08.044",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S1470160X15004768?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
       "Eco-city",
-      "Evaluation methods",
+      "Sustainable Development",
       "Review",
-      "Sustainability",
-      "Integration"
+      "Sustainability Assessment",
+      "Indicator"
     ],
-    "programs": []
+    "programs": ["urban-regional"]
   },
   {
-    "id": "publication-005",
+    "id": "7",
     "type": "journal-peer-reviewed",
     "year": 2017,
     "title": "Factor decomposition analysis and causal mechanism investigation on urban transport CO2 emissions: Comparative study on Shanghai and Tokyo",
@@ -205,15 +210,23 @@
     "volume": "107",
     "issue": "",
     "pages": "658-668",
-    "doi": "10.1016/j.enpol.2017.02.049",
-    "url": "https://doi.org/10.1016/j.enpol.2017.02.049",
+    "doi": "https://doi.org/10.1016/j.enpol.2017.02.049",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301421517301349?via%3Dihub",
     "peerReviewed": true,
-    "keywords": [],
-    "programs": []
+    "keywords": [
+      "Mobility",
+      "Sustainable Development",
+      "Public Transit",
+      "Urban Planning",
+      "Traffic Management",
+      "China",
+      "Japan"
+    ],
+    "programs": ["urban-regional"]
   },
     
   {
-    "id": "publication-006",
+    "id": "8",
     "type": "journal-peer-reviewed",
     "year": 2017,
     "title": "Potential of Waste Heat Exchange Considering Industrial Location Changes: A Case of Shinchi-Soma Region in Fukushima, Japan",
@@ -229,16 +242,17 @@
     "volume": "73",
     "issue": "6",
     "pages": "II_353-II_363",
-    "doi": "10.2208/jscejer.73.II_353",
-    "url": "https://doi.org/10.2208/jscejer.73.II_353",
+    "doi": "https://doi.org/10.2208/jscejer.73.II_353",
+    "url": "https://www.jstage.jst.go.jp/article/jscejer/73/6/73_II_353/_article/-char/ja/",
     "peerReviewed": true,
     "keywords": [
       "Industrial Symbiosis",
-      "Industrial Location",
-      "Waste Heat",
-      "Sustainable Development"
+      "Location",
+      "Unused Heat",
+      "Sustainable Development",
+      "Japan"
     ],
-    "programs": []
+    "programs": ["circular-systems"]
   },
   {
     "id": "publication-007",
