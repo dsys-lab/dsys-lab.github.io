@@ -881,6 +881,74 @@
     "peerReviewed": true,
     "keywords": ["Battery","Recycling Technology","Waste Management","China","Material Flows","Optimization"],
     "programs": ["urban-regional","circular-systems","technology-policy"]
+  },
+
+  {
+    "id": "32",
+    "type": "journal-peer-reviewed",
+    "year": 2017,
+    "title": "中山間地域における分散型エネルギーシステムのデザインと導入基準",
+    "authors": ["戸川 卓哉","Yi Dou","大場 真","根本 和宜","中村 省吾","藤井 実"],
+    "venue": "土木学会論文集G（環境）",
+    "volume": "73",
+    "issue": "5",
+    "pages": "I_107-I_119",
+    "doi": "https://doi.org/10.2208/jscejer.73.I_107",
+    "url": "https://www.jstage.jst.go.jp/article/jscejer/73/5/73_I_107/_article/-char/ja/",
+    "peerReviewed": true,
+    "keywords": ["Renewable Energy","Biomass","Optimization","Technology Assessment","Japan"],
+    "programs": ["circular-systems"]
+  },
+    
+  {
+    "id": "33",
+    "type": "journal-peer-reviewed",
+    "year": 2017,
+    "title": "将来空間分布の影響を考慮した低炭素対策の導入可能性評価手法の開発",
+    "authors": ["五味 馨","藤田 壮","岡島 優人","越智 雄輝","文屋 信太郎","牧 誠也","Yi Dou","井上 剛","古明地 哲夫","大島 英幹"],
+    "venue": "土木学会論文集G（環境）",
+    "volume": "73",
+    "issue": "6",
+    "pages": "II_343-II_352",
+    "doi": "https://doi.org/10.2208/jscejer.73.II_343",
+    "url": "https://www.jstage.jst.go.jp/article/jscejer/73/6/73_II_343/_article/-char/ja/",
+    "peerReviewed": true,
+    "keywords": ["Decarbonization","Emissions","Land Use","Compact City","Energy Systems","Sharing Economy","Japan"],
+    "programs": ["urban-regional","circular-systems","technology-policy"]
+  },
+    
+  {
+    "id": "34",
+    "type": "journal-peer-reviewed",
+    "year": 2020,
+    "title": "中山間地域における集落構造を考慮した分散型エネルギーシステムの設計 ―バイオマス・太陽光を中心とした地域循環共生圏の構築に向けて―",
+    "authors": ["戸川 卓哉","中村 省吾","大場 真","根本 和宜","Yi Dou","藤井 実"],
+    "venue": "土木学会論文集G（環境）",
+    "volume": "76",
+    "issue": "4",
+    "pages": "72-83",
+    "doi": "https://doi.org/10.2208/jscejer.76.4_72",
+    "url": "https://www.jstage.jst.go.jp/article/jscejer/76/4/76_72/_article/-char/ja/",
+    "peerReviewed": true,
+    "keywords": ["Energy Systems","Land Use","Biomass","Photovoltaics","Japan","Renewable Energy"],
+    "programs": ["circular-systems"]
+  },
+    
+  {
+    "id": "35",
+    "type": "journal-peer-reviewed",
+    "year": 2021,
+    "title": "地域への社会実装に向けた新興技術のライフサイクルアセスメント",
+    "authors": ["竇 毅","兵法 彩","諏訪 出","兼松 祐一郎","菊池 康紀"],
+    "venue": "日本LCA学会誌",
+    "volume": "17",
+    "issue": "3",
+    "pages": "167-173",
+    "doi": "https://doi.org/10.3370/lca.17.167",
+    "url": "https://www.jstage.jst.go.jp/article/lca/17/3/17_167/_article/-char/ja/",
+    "peerReviewed": true,
+    "keywords": ["Technology Assessment","Sustainability Assessment","Social Implementation","Urban Planning","Decarbonization"],
+    "programs": ["technology-policy"]
   }
 
 
