@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DSYS Lab学术成果，包括期刊论文、专著、会议论文集论文、学术报告和预印本。">
+  <title>学术论文 | DSYS Lab</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/publications.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="brand" href="../">
+      <strong>DSYS Lab</strong>
+      <span>DATA-DRIVEN SOCIAL SYSTEMS LABORATORY</span>
+    </a>
+
+    <nav class="navigation" aria-label="主导航">
+      <a href="../">首页</a>
+
+      <details class="dropdown">
+        <summary>研究</summary>
+        <div class="dropdown-menu">
+          <a href="../research/">研究方向</a>
+          <a href="../projects/">研究项目</a>
+        </div>
+      </details>
+
+      <details class="dropdown">
+        <summary>研究室介绍</summary>
+        <div class="dropdown-menu">
+          <a href="../members/">研究室成员</a>
+          <a href="../#lab-life">研究室生活</a>
+        </div>
+      </details>
+
+      <details class="dropdown">
+        <summary>研究成果与资源</summary>
+        <div class="dropdown-menu">
+          <a href="./" aria-current="page">学术论文</a>
+          <a href="../#outputs">数据集</a>
+          <a href="../#outputs">代码与工具</a>
+        </div>
+      </details>
+
+      <a href="../virtual-lab/">国际合作</a>
+      <a href="../#join-us">加入我们</a>
+
+      <details class="dropdown">
+        <summary>更多信息</summary>
+        <div class="dropdown-menu">
+          <a href="../#news">最新动态</a>
+          <a href="../#contact">联系我们</a>
+        </div>
+      </details>
+    </nav>
+
+    <nav class="languages" aria-label="语言选择">
+      <a href="../../en/publications/" lang="en">EN</a>
+      <span>|</span>
+      <a href="../../ja/publications/" lang="ja">JP</a>
+      <span>|</span>
+      <a class="active" href="./" lang="zh-CN" aria-current="page">中文</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <div class="publications-hero">
+    <div class="container">
+      <div class="research-eyebrow">DSYS Lab Research Outputs</div>
+      <h1>学术论文与研究成果</h1>
+      <p>
+        浏览期刊论文、专著、会议论文集论文、
+        学术会议报告及其他学术研究成果。
+      </p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <h2>研究成果列表</h2>
+        <p>支持按发表时间、成果类别和关键词筛选。</p>
+      </div>
+
+      <div id="publications-app" data-lang="zh">
+
+        <div class="publication-controls">
+          <select id="year-filter" aria-label="发表时间"></select>
+          <select id="type-filter" aria-label="成果类别"></select>
+          <input
+            id="publication-search"
+            type="search"
+            aria-label="搜索研究成果"
+            placeholder="搜索论文或研究成果...">
+        </div>
+
+        <p id="publication-count" class="publication-count" aria-live="polite"></p>
+
+        <div id="publication-results" aria-live="polite">
+          正在加载研究成果...
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <strong>DSYS Lab</strong>
+    <p>数据驱动型社会系统研究室</p>
+    <p><a href="../">返回首页</a></p>
+    <p>© DSYS Lab. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
