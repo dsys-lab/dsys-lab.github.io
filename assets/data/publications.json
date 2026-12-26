@@ -963,7 +963,7 @@
     "pages": "155-169",
     "doi": "",
     "url": "https://www.pishu.com.cn/skwx_ps/bookdetail?SiteID=14&ID=7482837",
-    "peerReviewed": null,
+    "peerReviewed": false,
     "keywords": ["Decarbonization","Land Use","Urban Transport","Urban Planning","China"],
     "programs": ["urban-regional"]
   },
@@ -980,7 +980,7 @@
     "pages": "189-203",
     "doi": "",
     "url": "https://www.pishu.com.cn/skwx_ps/bookdetail?SiteID=14&ID=7482837",
-    "peerReviewed": null,
+    "peerReviewed": false,
     "keywords": ["Industrial Symbiosis","Decarbonization","Urban Planning","Sustainable Development","Japan"],
     "programs": ["circular-systems"]
   },
@@ -997,7 +997,7 @@
     "pages": "170-188",
     "doi": "",
     "url": "https://www.pishu.com.cn/skwx_ps/bookdetail?SiteID=14&ID=7482837",
-    "peerReviewed": null,
+    "peerReviewed": false,
     "keywords": ["Technology Assessment","Footprint","Sustainability Assessment","Sustainable Development"],
     "programs": ["technology-policy"]
   },
@@ -1014,7 +1014,7 @@
     "pages": "277-305",
     "doi": "https://doi.org/10.1016/B978-0-12-811132-1.00010-9",
     "url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780128111321000109",
-    "peerReviewed": null,
+    "peerReviewed": false,
     "keywords": ["Decarbonization","Hydrogen","Sustainability Assessment","Sustainable Development","Technology Assessment"],
     "programs": ["technology-policy"]
   },
@@ -1031,7 +1031,7 @@
     "pages": "1-22",
     "doi": "https://doi.org/10.1016/B978-0-12-816394-8.00001-X",
     "url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B978012816394800001X",
-    "peerReviewed": null,
+    "peerReviewed": false,
     "keywords": ["Technology Assessment","Waste Management","Review","Sustainable Development"],
     "programs": ["technology-policy"]
   },
@@ -1048,7 +1048,7 @@
     "pages": "311-332",
     "doi": "https://doi.org/10.1016/B978-0-12-820539-6.00010-8",
     "url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780128205396000108",
-    "peerReviewed": null,
+    "peerReviewed": false,
     "keywords": ["District Heating","Unused Heat","Renewables","Energy Efficiency","Urban Planning"],
     "programs": ["technology-policy"]
   },
@@ -1065,7 +1065,7 @@
     "pages": "158-175",
     "doi": "",
     "url": "https://www.landscape.cn/book/368.html",
-    "peerReviewed": null,
+    "peerReviewed": false,
     "keywords": ["Urban Planning","Building Stock","Urban Renewal","Sustainable Development","Energy Systems","Japan"],
     "programs": ["urban-regional"]
   },
@@ -1082,8 +1082,42 @@
     "pages": "538-567",
     "doi": "https://doi.org/10.1016/B978-0-323-99514-6.00008-X",
     "url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B978032399514600008X",
-    "peerReviewed": null,
+    "peerReviewed": false,
     "keywords": ["Roadmap","Hydrogen","Energy Systems","Sustainable Development","Technology Assessment"],
+    "programs": ["technology-policy"]
+  },
+
+  {
+    "id": "44",
+    "type": "preprint",
+    "year": 2024,
+    "title": "Novel precise separation technology will significantly improve the circulation of critical metals in automotive lithium-ion batteries",
+    "authors": ["Yi Dou","Aya Heiho","Chiharu Tokoro","Yasunori Kikuchi"],
+    "venue": "Research Square",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "https://doi.org/10.21203/rs.3.rs-4213507/v1",
+    "url": "https://www.researchsquare.com/article/rs-4213507/v1",
+    "peerReviewed": false,
+    "keywords": ["Batteries","Critical Metals","Recycling","Technology Assessment","Circular Economy"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "45",
+    "type": "preprint",
+    "year": 2026,
+    "title": "From Demand to Circularity: Rethinking National Strategy on Automobile Battery Supply Chain for Sustainability",
+    "authors": ["Yi Dou","Aya Heiho","Yasunori Kikuchi"],
+    "venue": "Research Square",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "https://doi.org/10.21203/rs.3.rs-7959887/v1",
+    "url": "https://www.researchsquare.com/article/rs-7959887/v1",
+    "peerReviewed": false,
+    "keywords": ["Batteries","Supply Chain","Circular Economy","Roadmap","Sustainability"],
     "programs": ["technology-policy"]
   }
 
