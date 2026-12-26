@@ -1229,3 +1229,129 @@ section[id] {
   }
 
 }
+
+/* ==================================================
+   Publications Page
+   ================================================== */
+
+.publications-hero {
+  background:
+    linear-gradient(
+      115deg,
+      rgba(9, 32, 53, .96),
+      rgba(18, 77, 94, .88)
+    ),
+    url("../images/landing-bg.png") center / cover;
+
+  color: white;
+  padding: 90px 0 100px;
+}
+
+.publications-hero h1 {
+  font-size: clamp(36px, 5vw, 60px);
+  margin: 12px 0 18px;
+}
+
+.publications-hero p {
+  max-width: 800px;
+  font-size: 18px;
+  color: rgba(255, 255, 255, .88);
+}
+
+.publication-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.publication-controls select,
+.publication-controls input {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: white;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+}
+
+.publication-controls select:focus-visible,
+.publication-controls input:focus-visible {
+  outline: 3px solid #4db4c7;
+  outline-offset: 2px;
+}
+
+.publication-count {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.publication-year {
+  padding: 15px 0 35px;
+}
+
+.publication-year > h2 {
+  color: var(--navy);
+  font-size: 30px;
+  border-bottom: 2px solid var(--teal);
+  padding-bottom: 10px;
+}
+
+.publication-category {
+  color: var(--teal);
+  font-size: 19px;
+  margin: 30px 0 15px;
+}
+
+.publication-item {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.publication-item h3 {
+  color: var(--navy);
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0 0 8px;
+}
+
+.publication-authors {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.publication-details {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 5px 0 12px;
+}
+
+.publication-link {
+  display: inline-block;
+  padding: 6px 16px;
+  background: var(--teal);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.publication-link:hover {
+  background: #116476;
+}
+
+@media (max-width: 650px) {
+  .publications-hero {
+    padding: 70px 0 80px;
+  }
+
+  .publication-controls {
+    grid-template-columns: 1fr;
+  }
+}
+
