@@ -949,6 +949,142 @@
     "peerReviewed": true,
     "keywords": ["Technology Assessment","Sustainability Assessment","Social Implementation","Urban Planning","Decarbonization"],
     "programs": ["technology-policy"]
+  },
+
+  {
+    "id": "36",
+    "type": "book",
+    "year": 2016,
+    "title": "基于土地利用与交通一体化视角的低碳城市规划实践与评价：以上海市为例",
+    "authors": ["骆 晓","窦 毅","董 亮","任 竞争"],
+    "venue": "中国低碳经济发展报告（2016）",
+    "volume": "",
+    "issue": "",
+    "pages": "155-169",
+    "doi": "",
+    "url": "https://www.pishu.com.cn/skwx_ps/bookdetail?SiteID=14&ID=7482837",
+    "peerReviewed": null,
+    "keywords": ["Decarbonization","Land Use","Urban Transport","Urban Planning","China"],
+    "programs": ["urban-regional"]
+  },
+    
+  {
+    "id": "37",
+    "type": "book",
+    "year": 2016,
+    "title": "区域生态工业发展支撑低碳和谐社会构建：日本环境创生模式与实践及对我国的启示",
+    "authors": ["董 亮","窦 毅"],
+    "venue": "中国低碳经济发展报告（2016）",
+    "volume": "",
+    "issue": "",
+    "pages": "189-203",
+    "doi": "",
+    "url": "https://www.pishu.com.cn/skwx_ps/bookdetail?SiteID=14&ID=7482837",
+    "peerReviewed": null,
+    "keywords": ["Industrial Symbiosis","Decarbonization","Urban Planning","Sustainable Development","Japan"],
+    "programs": ["circular-systems"]
+  },
+    
+  {
+    "id": "38",
+    "type": "book",
+    "year": 2016,
+    "title": "生态足迹的化学产品可持续度量方法",
+    "authors": ["任 竞争","梁 涵伟","董 亮","窦 毅"],
+    "venue": "中国低碳经济发展报告（2016）",
+    "volume": "",
+    "issue": "",
+    "pages": "170-188",
+    "doi": "",
+    "url": "https://www.pishu.com.cn/skwx_ps/bookdetail?SiteID=14&ID=7482837",
+    "peerReviewed": null,
+    "keywords": ["Technology Assessment","Footprint","Sustainability Assessment","Sustainable Development"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "39",
+    "type": "book",
+    "year": 2017,
+    "title": "Opportunities and Future Challenges in Hydrogen Economy for Sustainable Development",
+    "authors": ["Yi Dou","Lu Sun","Jingzheng Ren","Liang Dong"],
+    "venue": "Hydrogen Economy: Supply Chain, Life Cycle Analysis and Energy Transition for Sustainability",
+    "volume": "",
+    "issue": "",
+    "pages": "277-305",
+    "doi": "https://doi.org/10.1016/B978-0-12-811132-1.00010-9",
+    "url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780128111321000109",
+    "peerReviewed": null,
+    "keywords": ["Decarbonization","Hydrogen","Sustainability Assessment","Sustainable Development","Technology Assessment"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "40",
+    "type": "book",
+    "year": 2020,
+    "title": "An overview of waste-to-energy: feedstocks, technologies and implementations",
+    "authors": ["Lu Sun","Wenjing Liu","Minoru Fujii","Zhaoling Li","Jingzheng Ren","Yi Dou"],
+    "venue": "Waste-to-Energy: Multi-Criteria Decision Analysis for Sustainability Assessment and Ranking",
+    "volume": "",
+    "issue": "",
+    "pages": "1-22",
+    "doi": "https://doi.org/10.1016/B978-0-12-816394-8.00001-X",
+    "url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B978012816394800001X",
+    "peerReviewed": null,
+    "keywords": ["Technology Assessment","Waste Management","Review","Sustainable Development"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "41",
+    "type": "book",
+    "year": 2020,
+    "title": "Towards a renewable-energy-driven district heating system: key technology, system design and integrated planning",
+    "authors": ["Yi Dou","Lu Sun","Minoru Fujii","Yasunori Kikuchi","Yuichiro Kanematsu","Jingzheng Ren"],
+    "venue": "Renewable-Energy-Driven Future: Technologies, Modelling, Applications, Sustainability and Policies",
+    "volume": "",
+    "issue": "",
+    "pages": "311-332",
+    "doi": "https://doi.org/10.1016/B978-0-12-820539-6.00010-8",
+    "url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780128205396000108",
+    "peerReviewed": null,
+    "keywords": ["District Heating","Unused Heat","Renewables","Energy Efficiency","Urban Planning"],
+    "programs": ["technology-policy"]
+  },
+    
+  {
+    "id": "42",
+    "type": "book",
+    "year": 2021,
+    "title": "日本：新城规划与前沿技术结合的柏之叶智慧社区",
+    "authors": ["窦 毅"],
+    "venue": "未来社区：城市更新的全球理念与六个样本",
+    "volume": "",
+    "issue": "",
+    "pages": "158-175",
+    "doi": "",
+    "url": "https://www.landscape.cn/book/368.html",
+    "peerReviewed": null,
+    "keywords": ["Urban Planning","Building Stock","Urban Renewal","Sustainable Development","Energy Systems","Japan"],
+    "programs": ["urban-regional"]
+  },
+    
+  {
+    "id": "43",
+    "type": "book",
+    "year": 2023,
+    "title": "Opportunities and Future Challenges in Hydrogen Economy for Sustainable Development",
+    "authors": ["Yi Dou","Lu Sun","Jingzheng Ren","Liang Dong"],
+    "venue": "Hydrogen Economy: Processes, Supply Chain, Life Cycle Analysis and Energy Transition for Sustainability",
+    "volume": "",
+    "issue": "",
+    "pages": "538-567",
+    "doi": "https://doi.org/10.1016/B978-0-323-99514-6.00008-X",
+    "url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B978032399514600008X",
+    "peerReviewed": null,
+    "keywords": ["Roadmap","Hydrogen","Energy Systems","Sustainable Development","Technology Assessment"],
+    "programs": ["technology-policy"]
   }
 
 
