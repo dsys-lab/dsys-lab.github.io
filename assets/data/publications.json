@@ -664,7 +664,7 @@
   },
 
   {
-    "id": "publication-021",
+    "id": "23",
     "type": "journal-peer-reviewed",
     "year": 2021,
     "title": "Greenhouse Gas Emissions Analysis Working toward Zero-Waste and Its Indication to Low Carbon City Development",
@@ -678,21 +678,21 @@
     "volume": "14",
     "issue": "20",
     "pages": "6644",
-    "doi": "10.3390/en14206644",
-    "url": "https://doi.org/10.3390/en14206644",
+    "doi": "https://doi.org/10.3390/en14206644",
+    "url": "https://www.mdpi.com/1996-1073/14/20/6644",
     "peerReviewed": true,
     "keywords": [
-      "greenhouse gas",
-      "community-scale",
-      "zero-waste",
-      "waste treatment",
-      "low carbon city"
+      "Emissions",
+      "Decarbonization",
+      "Technology Assessment",
+      "Waste Management",
+      "China"
     ],
-    "programs": []
+    "programs": ["circular-systems"]
   },
     
   {
-    "id": "publication-022",
+    "id": "24",
     "type": "journal-peer-reviewed",
     "year": 2021,
     "title": "Separation of cathode particles and aluminum current foil in lithium-ion battery by high-voltage pulsed discharge Part II: Prospective life cycle assessment based on experimental data",
@@ -711,21 +711,21 @@
     "volume": "132",
     "issue": "",
     "pages": "86-95",
-    "doi": "10.1016/j.wasman.2021.07.016",
-    "url": "https://doi.org/10.1016/j.wasman.2021.07.016",
+    "doi": "https://doi.org/10.1016/j.wasman.2021.07.016",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0956053X21003846?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
-      "Cobalt recovery",
-      "Greenhouse gas emissions",
-      "Positive electrode active materials",
-      "Resource consumption potential",
-      "Spent lithium-ion batteries"
+      "Metal Recovery",
+      "Emissions",
+      "Technology Assessment",
+      "Resource Efficiency",
+      "Battery"
     ],
-    "programs": []
+    "programs": ["technology-policy"]
   },
     
   {
-    "id": "publication-023",
+    "id": "25",
     "type": "journal-peer-reviewed",
     "year": 2021,
     "title": "Towards a Zero Waste city: an analysis from the perspective of energy recovery and landfill reduction in Beijing",
@@ -743,21 +743,21 @@
     "volume": "223",
     "issue": "",
     "pages": "120055",
-    "doi": "10.1016/j.energy.2021.120055",
-    "url": "https://doi.org/10.1016/j.energy.2021.120055",
+    "doi": "https://doi.org/10.1016/j.energy.2021.120055",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0360544221003042?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
-      "Waste to energy",
-      "Methane fermentation",
-      "Incineration",
-      "Cost-benefit analysis",
-      "Urban governance"
+      "Waste Management",
+      "Unused Heat",
+      "Technology Assessment",
+      "Energy Recovery",
+      "China"
     ],
-    "programs": []
+    "programs": ["technology-policy"]
   },
     
   {
-    "id": "publication-024",
+    "id": "26",
     "type": "journal-peer-reviewed",
     "year": 2022,
     "title": "Assessment on the Cost Synergies and Impacts among Measures on Energy Conservation, Decarbonization, and Air Pollutant Reductions Using an MCEE Model: A Case of Guangzhou, China",
@@ -773,21 +773,21 @@
     "volume": "15",
     "issue": "4",
     "pages": "1258",
-    "doi": "10.3390/en15041258",
-    "url": "https://doi.org/10.3390/en15041258",
+    "doi": "https://doi.org/10.3390/en15041258",
+    "url": "https://www.mdpi.com/1996-1073/15/4/1258",
     "peerReviewed": true,
     "keywords": [
-      "cost synergies",
-      "energy saving",
-      "decarbonization",
-      "air pollutants reduction",
-      "urban sustainability"
+      "China",
+      "Energy Efficiency",
+      "Decarbonization",
+      "Emissions",
+      "Sustainability Assessment"
     ],
-    "programs": []
+    "programs": ["technology-policy"]
   },
     
   {
-    "id": "publication-025",
+    "id": "27",
     "type": "journal-peer-reviewed",
     "year": 2023,
     "title": "Investigation of the Influencing Factors on Consumers’ Purchase Willingness towards New-Energy Vehicles in China: A Questionnaire Analysis Using Matrix Model",
@@ -802,17 +802,17 @@
     "volume": "16",
     "issue": "15",
     "pages": "5623",
-    "doi": "10.3390/en16155623",
-    "url": "https://doi.org/10.3390/en16155623",
+    "doi": "https://doi.org/10.3390/en16155623",
+    "url": "https://www.mdpi.com/1996-1073/16/15/5623",
     "peerReviewed": true,
     "keywords": [
-      "new-energy vehicle",
-      "consumer behavior",
-      "matrix model for influential factors",
-      "low-carbon transportation",
+      "Electric Vehicles",
+      "Consumer Behavior",
+      "Urban Transport",
+      "Decarbonization",
       "China"
     ],
-    "programs": []
+    "programs": ["technology-policy"]
   }
 
 
