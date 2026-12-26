@@ -7,17 +7,7 @@
       "type": "journal-peer-reviewed",
       "year": 2026,
       "title": "Morphology-Aware Identification of Shared Bicycle Parking Hotspots for Urban Public-Space Management: Evidence from Guangzhou",
-      "authors": [
-        "Dexin Wu",
-        "Liang Zhang",
-        "Yi Dou",
-        "Minxian Yuan",
-        "Yuejiang Su",
-        "Xiaoyu Li",
-        "Lei Pan",
-        "Liuhua Zhang",
-        "Nanfeng Zhang"
-      ],
+      "authors": ["Dexin Wu","Liang Zhang","Yi Dou","Minxian Yuan","Yuejiang Su","Xiaoyu Li","Lei Pan","Liuhua Zhang","Nanfeng Zhang"],
       "venue": "Journal of Urban Development and Management",
       "volume": "5",
       "issue": "4",
@@ -25,16 +15,8 @@
       "doi": "https://doi.org/10.56578/judm050401",
       "url": "https://www.acadlore.com/article/JUDM/2026_5_4/judm050401",
       "peerReviewed": true,
-      "keywords": [
-        "Shared Economy",
-        "Traffic Management",
-        "Mobility",
-        "Decision Support",
-        "China"
-      ],
-      "programs": [
-        "urban-regional"
-      ]
+      "keywords": ["Shared Economy","Traffic Management","Mobility","Decision Support","China"],
+      "programs": ["urban-regional"]
     },    
 
     {
@@ -254,8 +236,9 @@
     ],
     "programs": ["circular-systems"]
   },
+    
   {
-    "id": "publication-007",
+    "id": "9",
     "type": "journal-peer-reviewed",
     "year": 2017,
     "title": "Material flows and resource productivity in China, South Korea and Japan from 1970 to 2008: A transitional perspective",
@@ -273,20 +256,21 @@
     "volume": "141",
     "issue": "",
     "pages": "1164-1177",
-    "doi": "10.1016/j.jclepro.2016.09.189",
-    "url": "https://doi.org/10.1016/j.jclepro.2016.09.189",
+    "doi": "https://doi.org/10.1016/j.jclepro.2016.09.189",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S095965261631530X?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
-      "Material Flow Analysis",
+      "Sustainability Assessment",
       "Material Flows",
       "Resource Productivity",
       "Resource Efficiency",
-      "East Asia"
+      "China","South Korea","Japan"
     ],
-    "programs": []
+    "programs": ["urban-regional"]
   },
+    
   {
-    "id": "publication-008",
+    "id": "10",
     "type": "journal-peer-reviewed",
     "year": 2017,
     "title": "Analysis on spatial-temporal features of taxis' emissions from big data informed travel patterns: a case of Shanghai, China",
@@ -304,18 +288,19 @@
     "volume": "142",
     "issue": "",
     "pages": "926-935",
-    "doi": "10.1016/j.jclepro.2016.05.161",
-    "url": "https://doi.org/10.1016/j.jclepro.2016.05.161",
+    "doi": "https://doi.org/10.1016/j.jclepro.2016.05.161",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959652616306400?via%3Dihub",
     "peerReviewed": true,
     "keywords": [
-      "Big Data Mining",
-      "GPS",
-      "Shanghai",
-      "Spatial-Temporal Emissions Distribution",
-      "Taxi Travel Pattern"
+      "Big Data",
+      "Emissions",
+      "China",
+      "Public Transit",
+      "Traffic Management"
     ],
-    "programs": []
+    "programs": ["urban-regional"]
   },
+    
   {
     "id": "publication-009",
     "type": "journal-peer-reviewed",
