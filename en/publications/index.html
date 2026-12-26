@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Publications and scholarly outputs of DSYS Lab.">
+  <title>Publications | DSYS Lab</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/publications.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="brand" href="../">
+      <strong>DSYS Lab</strong>
+      <span>DATA-DRIVEN SOCIAL SYSTEMS LABORATORY</span>
+    </a>
+
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="../">Home</a>
+
+      <details class="dropdown">
+        <summary>Research</summary>
+        <div class="dropdown-menu">
+          <a href="../research/">Research Areas</a>
+          <a href="../projects/">Projects</a>
+        </div>
+      </details>
+
+      <details class="dropdown">
+        <summary>People</summary>
+        <div class="dropdown-menu">
+          <a href="../members/">Members</a>
+          <a href="../#lab-life">Lab Life</a>
+        </div>
+      </details>
+
+      <details class="dropdown">
+        <summary>Publications &amp; Resources</summary>
+        <div class="dropdown-menu">
+          <a href="./" aria-current="page">Publications</a>
+          <a href="../#outputs">Datasets</a>
+          <a href="../#outputs">Code &amp; Tools</a>
+        </div>
+      </details>
+
+      <a href="../virtual-lab/">Virtual Lab</a>
+      <a href="../#join-us">Join Us</a>
+
+      <details class="dropdown">
+        <summary>About</summary>
+        <div class="dropdown-menu">
+          <a href="../#news">News</a>
+          <a href="../#contact">Contact</a>
+        </div>
+      </details>
+    </nav>
+
+    <nav class="languages" aria-label="Language selection">
+      <a class="active" href="./" lang="en" aria-current="page">EN</a>
+      <span>|</span>
+      <a href="../../ja/publications/" lang="ja">JP</a>
+      <span>|</span>
+      <a href="../../zh/publications/" lang="zh-CN">中文</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <div class="publications-hero">
+    <div class="container">
+      <div class="research-eyebrow">DSYS Lab Research Outputs</div>
+      <h1>Publications</h1>
+      <p>
+        Explore journal articles, books, conference proceedings,
+        presentations, and other scholarly contributions.
+      </p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <h2>Publication List</h2>
+        <p>Browse and search our scholarly outputs.</p>
+      </div>
+
+      <div id="publications-app" data-lang="en">
+
+        <div class="publication-controls">
+          <select id="year-filter" aria-label="Publication period"></select>
+          <select id="type-filter" aria-label="Publication category"></select>
+          <input
+            id="publication-search"
+            type="search"
+            aria-label="Search publications"
+            placeholder="Search publications...">
+        </div>
+
+        <p id="publication-count" class="publication-count" aria-live="polite"></p>
+
+        <div id="publication-results" aria-live="polite">
+          Loading publications...
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <strong>DSYS Lab</strong>
+    <p>Data-Driven Social Systems Laboratory</p>
+    <p><a href="../">Back to Home</a></p>
+    <p>© DSYS Lab. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
