@@ -1150,7 +1150,7 @@
     "pages": "3859-3868",
     "doi": "",
     "url": "https://www.sciencedirect.com/science/article/pii/S2352146517305987",
-    "peerReviewed": true,
+    "peerReviewed": false,
     "keywords": ["Aviation","Traffic Management","China"],
     "programs": ["urban-regional"]
   },
@@ -1167,7 +1167,7 @@
     "pages": "1585-1590",
     "doi": "https://doi.org/10.1016/B978-0-323-95879-0.50265-4",
     "url": "https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/B9780323958790502654",
-    "peerReviewed": true,
+    "peerReviewed": false,
     "keywords": ["Technology Assessment","Battery","Recycling","Sustainability","Japan"],
     "programs": ["technology-policy"]
   },
