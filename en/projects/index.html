@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Research projects and programs at DSYS Lab, including urban and regional dynamics, circular resource and energy systems, and technology and policy assessment.">
+<title>Projects | DSYS Lab</title>
+
+<link rel="stylesheet" href="../../assets/css/style.css">
+
+<style>
+.projects-hero {
+  background: linear-gradient(115deg,rgba(9,32,53,.96),rgba(18,77,94,.88)),
+  url("../../assets/images/landing-bg.png") center/cover;
+  color:white;
+  padding:95px 0 105px;
+}
+.projects-hero h1 {
+  font-size:clamp(36px,5vw,60px);
+  margin:12px 0 18px;
+  line-height:1.2;
+}
+.projects-hero p {
+  max-width:800px;
+  font-size:18px;
+  color:rgba(255,255,255,.88);
+}
+.projects-lead {
+  max-width:950px;
+  font-size:17px;
+  line-height:1.9;
+}
+.program-list {
+  display:grid;
+  gap:30px;
+}
+.program-card {
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  overflow:hidden;
+}
+.program-side {
+  background:var(--navy);
+  color:white;
+  padding:35px;
+}
+.program-side span {
+  color:#8bdce6;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+}
+.program-side h3 {
+  font-size:27px;
+  line-height:1.3;
+  margin:18px 0;
+}
+.program-side p {
+  color:rgba(255,255,255,.82);
+  font-size:14px;
+}
+.program-content {
+  padding:35px;
+}
+.program-content p {
+  margin-top:0;
+}
+.program-content h4 {
+  color:var(--navy);
+  margin-bottom:10px;
+}
+.program-content ul {
+  padding-left:20px;
+  margin-bottom:0;
+}
+.program-content li {
+  margin-bottom:7px;
+}
+.project-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:22px;
+}
+.project-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:28px;
+}
+.project-card h3 {
+  color:var(--navy);
+  font-size:20px;
+  margin:0 0 12px;
+}
+.project-card p {
+  color:var(--muted);
+  font-size:15px;
+  margin:0;
+}
+.grants-table {
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+}
+.grants-table th {
+  background:var(--navy);
+  color:white;
+  text-align:left;
+  padding:15px;
+}
+.grants-table td {
+  padding:15px;
+  border-bottom:1px solid var(--border);
+}
+.grants-table tbody tr:nth-child(even) {
+  background:var(--background);
+}
+.grants-wrapper {
+  overflow-x:auto;
+}
+.outputs-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px;
+}
+.output-card {
+  padding:28px;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:9px;
+}
+.output-card h3 {
+  color:var(--navy);
+  margin-top:0;
+}
+.output-card p {
+  color:var(--muted);
+  font-size:14px;
+}
+.output-card a {
+  color:var(--teal);
+  font-weight:700;
+  text-decoration:none;
+}
+@media(max-width:900px) {
+  .program-card {
+    grid-template-columns:1fr;
+  }
+}
+@media(max-width:650px) {
+  .projects-hero {
+    padding:70px 0 80px;
+  }
+  .project-grid,
+  .outputs-grid {
+    grid-template-columns:1fr;
+  }
+  .program-side,
+  .program-content {
+    padding:25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+<div class="container header-inner">
+
+<a class="brand" href="../">
+<strong>DSYS Lab</strong>
+<span>DATA-DRIVEN SOCIAL SYSTEMS LABORATORY</span>
+</a>
+
+<nav class="navigation" aria-label="Main navigation">
+<a href="../">Home</a>
+
+<details class="dropdown">
+<summary>Research</summary>
+<div class="dropdown-menu">
+<a href="../research/">Research Areas</a>
+<a href="./" aria-current="page">Projects</a>
+</div>
+</details>
+
+<details class="dropdown">
+<summary>People</summary>
+<div class="dropdown-menu">
+<a href="../members/">Members</a>
+<a href="../#lab-life">Lab Life</a>
+</div>
+</details>
+
+<details class="dropdown">
+<summary>Publications &amp; Resources</summary>
+<div class="dropdown-menu">
+<a href="../#outputs">Publications</a>
+<a href="../#outputs">Datasets</a>
+<a href="../#outputs">Code &amp; Tools</a>
+</div>
+</details>
+
+<a href="../virtual-lab/">Virtual Lab</a>
+<a href="../#join-us">Join Us</a>
+
+<details class="dropdown">
+<summary>About</summary>
+<div class="dropdown-menu">
+<a href="../#news">News</a>
+<a href="../#contact">Contact</a>
+</div>
+</details>
+</nav>
+
+<nav class="languages" aria-label="Language selection">
+<a class="active" href="./" lang="en" aria-current="page">EN</a>
+<span>|</span>
+<a href="../../ja/projects/" lang="ja">JP</a>
+<span>|</span>
+<a href="../../zh/projects/" lang="zh-CN">中文</a>
+</nav>
+
+</div>
+</header>
+
+<main>
+
+<div class="projects-hero">
+<div class="container">
+<div class="research-eyebrow">DSYS Lab Research</div>
+<h1>Research Projects &amp; Programs</h1>
+<p>From long-term research visions to practical studies and applications.</p>
+</div>
+</div>
+
+<section id="overview">
+<div class="container">
+<div class="section-heading">
+<h2>Projects Overview</h2>
+<p>Connecting research programs, projects, and applications.</p>
+</div>
+
+<p class="projects-lead">
+At DSYS Lab, our research activities are organized around three
+interconnected research programs that address evolving regional systems,
+circular resource and energy systems, and the impacts of emerging
+technologies and policies.
+</p>
+
+<p class="projects-lead">
+Each program brings together related research projects, case studies,
+and analytical approaches, enabling us to investigate complex
+sustainability challenges from multiple perspectives.
+Through these programs, we aim to connect fundamental research with
+practical applications and provide scientific evidence for sustainable
+system design and decision-making.
+</p>
+</div>
+</section>
+
+<section class="soft" id="programs">
+<div class="container">
+
+<div class="section-heading">
+<h2>Research Programs</h2>
+<p>Three interconnected programs supporting sustainable social systems.</p>
+</div>
+
+<div class="program-list">
+
+<article class="program-card" id="program-1">
+<div class="program-side">
+<span>PROGRAM 01</span>
+<h3>Urban and Regional Dynamics</h3>
+<p>Understanding regional change and anticipating future demand</p>
+</div>
+
+<div class="program-content">
+<p>
+Urban and regional systems are continuously reshaped by demographic shifts,
+changes in the built environment, evolving mobility patterns, and
+technological developments. Understanding these dynamics is essential
+for anticipating future resource, energy, and infrastructure demand.
+</p>
+
+<p>
+This research program integrates geospatial data, 4d-GIS,
+urban activity data, and data-driven analytical methods
+to investigate how regional systems evolve across space and time.
+By identifying patterns of urban renewal, building stock transformation,
+and regional activity, we seek to develop analytical foundations
+for sustainable urban and regional planning.
+</p>
+
+<h4>Key Research Topics</h4>
+<ul>
+<li>Urban building stock dynamics and renewal</li>
+<li>4d-GIS and spatiotemporal urban analysis</li>
+<li>AI-assisted analysis of urban environments</li>
+<li>Regional activity and demand forecasting</li>
+<li>Sustainable urban and regional transformation</li>
+</ul>
+</div>
+</article>
+
+<article class="program-card" id="program-2">
+<div class="program-side">
+<span>PROGRAM 02</span>
+<h3>Circular Resource and Energy Systems</h3>
+<p>Designing adaptive and resilient systems for resource and energy circulation</p>
+</div>
+
+<div class="program-content">
+<p>
+The transition toward sustainable communities requires resource
+and energy systems that can respond to changing regional demand,
+industrial structures, and technological conditions.
+</p>
+
+<p>
+This research program investigates opportunities for resource
+and energy circulation across industrial, urban, and regional systems.
+Building on industrial ecology, circular economy, and industrial–urban
+symbiosis, we explore how resource flows, energy supply,
+and infrastructure can be integrated and optimized.
+</p>
+
+<p>
+Our research emphasizes the design of adaptive, flexible,
+and resilient systems that improve resource efficiency while
+responding to long-term regional transitions and uncertainties.
+</p>
+
+<h4>Key Research Topics</h4>
+<ul>
+<li>Industrial and urban symbiosis</li>
+<li>Regional resource and energy circulation</li>
+<li>Adaptive and resilient supply systems</li>
+<li>Resource recovery and recycling networks</li>
+<li>Circular economy and system optimization</li>
+</ul>
+</div>
+</article>
+
+<article class="program-card" id="program-3">
+<div class="program-side">
+<span>PROGRAM 03</span>
+<h3>Technology and Policy Assessment</h3>
+<p>Evaluating technology–policy–society interactions for sustainable transitions</p>
+</div>
+
+<div class="program-content">
+<p>
+Emerging technologies and policy interventions can reshape
+industrial structures, resource and energy systems,
+and regional development pathways.
+Their impacts often extend beyond individual technologies or sectors,
+creating complex interactions across society.
+</p>
+
+<p>
+This research program develops integrated assessment approaches
+to examine how technological innovation, policy measures,
+regional demand, and industrial systems influence one another.
+</p>
+
+<p>
+By combining scenario analysis, systems modeling,
+and sustainability assessment, we investigate potential environmental,
+economic, and social implications of technological and policy transitions.
+Our goal is to provide analytical evidence that supports technology
+development, policy design, and informed decision-making.
+</p>
+
+<h4>Key Research Topics</h4>
+<ul>
+<li>Emerging technology assessment</li>
+<li>Integrated technology–policy assessment models</li>
+<li>Technology diffusion and industrial transitions</li>
+<li>Policy scenario analysis</li>
+<li>Environmental, economic, and social impact assessment</li>
+</ul>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="selected-projects">
+<div class="container">
+
+<div class="section-heading">
+<h2>Selected Projects &amp; Case Studies</h2>
+<p>Examples connecting data-driven analysis, systems modeling, and sustainability assessment.</p>
+</div>
+
+<div class="project-grid">
+
+<article class="project-card">
+<h3>Urban Building Dynamics with 4d-GIS</h3>
+<p>
+Investigating spatiotemporal changes in building stocks and urban
+renewal processes to better understand long-term urban and regional
+transformation.
+</p>
+</article>
+
+<article class="project-card">
+<h3>AI-Assisted Assessment of Urban Renewal</h3>
+<p>
+Exploring the integration of street-view imagery,
+geospatial information, and AI-based visual analysis
+to identify building renewal activities and changes
+in urban environments.
+</p>
+</article>
+
+<article class="project-card">
+<h3>Industrial–Urban Resource and Energy Circulation</h3>
+<p>
+Examining opportunities to improve resource and energy efficiency
+through industrial–urban symbiosis, integrated system design,
+and regional resource circulation.
+</p>
+</article>
+
+<article class="project-card">
+<h3>Integrated Assessment of Emerging Technologies</h3>
+<p>
+Developing analytical approaches to evaluate the broader
+sustainability implications of emerging technologies,
+industrial transitions, and policy interventions.
+</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="soft" id="grants">
+<div class="container">
+
+<div class="section-heading">
+<h2>Research Grants</h2>
+<p>Funding support for our research activities.</p>
+</div>
+
+<p>
+Our research activities are supported by competitive research grants
+and collaborative funding programs.
+Information on selected funded projects, including funding sources,
+research periods, and associated research programs,
+will be provided here.
+</p>
+
+<div class="grants-wrapper">
+<table class="grants-table">
+<thead>
+<tr>
+<th>Period</th>
+<th>Funding Agency / Program</th>
+<th>Project Title</th>
+<th>Role</th>
+<th>Related Program</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="5">
+Grant information will be added after verification of official project records.
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<section id="outputs">
+<div class="container">
+
+<div class="section-heading">
+<h2>Related Research Outputs</h2>
+<p>Explore publications, datasets, and analytical resources.</p>
+</div>
+
+<div class="outputs-grid">
+
+<article class="output-card">
+<h3>Publications</h3>
+<p>Journal articles, conference papers, and scholarly contributions.</p>
+<a href="../#outputs">Explore Publications →</a>
+</article>
+
+<article class="output-card">
+<h3>Datasets</h3>
+<p>Research datasets, documentation, and information on data use.</p>
+<a href="../#outputs">Explore Datasets →</a>
+</article>
+
+<article class="output-card">
+<h3>Code &amp; Tools</h3>
+<p>Open-source programs, analytical models, and computational tools.</p>
+<a href="../#outputs">Explore Tools →</a>
+</article>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="container">
+<strong>DSYS Lab</strong>
+<p>Data-Driven Social Systems Laboratory</p>
+<p><a href="../">Back to Home</a></p>
+<p>© DSYS Lab. All rights reserved.</p>
+</div>
+</footer>
+
+</body>
+</html>
