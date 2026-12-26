@@ -510,7 +510,7 @@
       "Genetic Algorithm"
     ],
     "programs": []
-  }
+  },
 
 
   {
@@ -654,7 +654,155 @@
       "Renewable Energy"
     ],
     "programs": []
-  }
+  },
+
+  {
+    "id": "publication-021",
+    "type": "journal-peer-reviewed",
+    "year": 2021,
+    "title": "Greenhouse Gas Emissions Analysis Working toward Zero-Waste and Its Indication to Low Carbon City Development",
+    "authors": [
+      "Ruixi Zhao",
+      "Lu Sun",
+      "Xiaolong Zou",
+      "Yi Dou"
+    ],
+    "venue": "Energies",
+    "volume": "14",
+    "issue": "20",
+    "pages": "6644",
+    "doi": "10.3390/en14206644",
+    "url": "https://doi.org/10.3390/en14206644",
+    "peerReviewed": true,
+    "keywords": [
+      "greenhouse gas",
+      "community-scale",
+      "zero-waste",
+      "waste treatment",
+      "low carbon city"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-022",
+    "type": "journal-peer-reviewed",
+    "year": 2021,
+    "title": "Separation of cathode particles and aluminum current foil in lithium-ion battery by high-voltage pulsed discharge Part II: Prospective life cycle assessment based on experimental data",
+    "authors": [
+      "Yasunori Kikuchi",
+      "Izuru Suwa",
+      "Aya Heiho",
+      "Yi Dou",
+      "Soowon Lim",
+      "Takao Namihira",
+      "Kazuhiro Mochidzuki",
+      "Taketoshi Koita",
+      "Chiharu Tokoro"
+    ],
+    "venue": "Waste Management",
+    "volume": "132",
+    "issue": "",
+    "pages": "86-95",
+    "doi": "10.1016/j.wasman.2021.07.016",
+    "url": "https://doi.org/10.1016/j.wasman.2021.07.016",
+    "peerReviewed": true,
+    "keywords": [
+      "Cobalt recovery",
+      "Greenhouse gas emissions",
+      "Positive electrode active materials",
+      "Resource consumption potential",
+      "Spent lithium-ion batteries"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-023",
+    "type": "journal-peer-reviewed",
+    "year": 2021,
+    "title": "Towards a Zero Waste city: an analysis from the perspective of energy recovery and landfill reduction in Beijing",
+    "authors": [
+      "Ruixi Zhao",
+      "Lu Sun",
+      "Xiaolong Zou",
+      "Minoru Fujii",
+      "Liang Dong",
+      "Yi Dou",
+      "Yong Geng",
+      "Fang Wang"
+    ],
+    "venue": "Energy",
+    "volume": "223",
+    "issue": "",
+    "pages": "120055",
+    "doi": "10.1016/j.energy.2021.120055",
+    "url": "https://doi.org/10.1016/j.energy.2021.120055",
+    "peerReviewed": true,
+    "keywords": [
+      "Waste to energy",
+      "Methane fermentation",
+      "Incineration",
+      "Cost-benefit analysis",
+      "Urban governance"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-024",
+    "type": "journal-peer-reviewed",
+    "year": 2022,
+    "title": "Assessment on the Cost Synergies and Impacts among Measures on Energy Conservation, Decarbonization, and Air Pollutant Reductions Using an MCEE Model: A Case of Guangzhou, China",
+    "authors": [
+      "Yunsheng Xie",
+      "Peng Wang",
+      "Yi Dou",
+      "Lei Yang",
+      "Songyan Ren",
+      "Daiqing Zhao"
+    ],
+    "venue": "Energies",
+    "volume": "15",
+    "issue": "4",
+    "pages": "1258",
+    "doi": "10.3390/en15041258",
+    "url": "https://doi.org/10.3390/en15041258",
+    "peerReviewed": true,
+    "keywords": [
+      "cost synergies",
+      "energy saving",
+      "decarbonization",
+      "air pollutants reduction",
+      "urban sustainability"
+    ],
+    "programs": []
+  },
+  {
+    "id": "publication-025",
+    "type": "journal-peer-reviewed",
+    "year": 2023,
+    "title": "Investigation of the Influencing Factors on Consumers’ Purchase Willingness towards New-Energy Vehicles in China: A Questionnaire Analysis Using Matrix Model",
+    "authors": [
+      "Wen Wang",
+      "Zhicheng Xie",
+      "Mingfeng Feng",
+      "Yu Qi",
+      "Yi Dou"
+    ],
+    "venue": "Energies",
+    "volume": "16",
+    "issue": "15",
+    "pages": "5623",
+    "doi": "10.3390/en16155623",
+    "url": "https://doi.org/10.3390/en16155623",
+    "peerReviewed": true,
+    "keywords": [
+      "new-energy vehicle",
+      "consumer behavior",
+      "matrix model for influential factors",
+      "low-carbon transportation",
+      "China"
+    ],
+    "programs": []
+  },
 
 
     
