@@ -2264,3 +2264,59 @@ section[id] {
     width: 100%;
   }
 }
+
+/* ==================================================
+   Shared Footer
+   ================================================== */
+
+.site-footer-links {
+  margin-top: 28px;
+}
+
+.site-footer-links > strong {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.site-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.site-footer-nav a {
+  color: inherit;
+  text-decoration: none;
+  font-size: 14px;
+  opacity: .85;
+}
+
+.site-footer-nav a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.site-footer-copyright {
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,.18);
+  font-size: 12px;
+  opacity: .7;
+}
+
+.navigation a[aria-current="page"],
+.dropdown.current-section > summary {
+  color: var(--teal, #16899b);
+}
+
+.site-footer-nav a[aria-current="page"] {
+  font-weight: 700;
+  opacity: 1;
+}
+
+@media (max-width: 700px) {
+  .site-footer-nav {
+    gap: 12px 18px;
+  }
+}
