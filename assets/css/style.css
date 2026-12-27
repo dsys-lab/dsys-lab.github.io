@@ -2439,3 +2439,308 @@ section[id] {
   }
 
 }
+
+/* =========================================================
+   DSYS Lab - Members Page
+   ========================================================= */
+
+/* Page section */
+
+.members-section {
+  padding: 65px 0 95px;
+}
+
+.members-group {
+  margin-bottom: 55px;
+}
+
+.members-group-title {
+  color: var(--navy, #092035);
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 700;
+  margin: 0 0 25px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--teal, #16899b);
+}
+
+/* PI layout */
+
+.members-pi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+.member-card {
+  background: #ffffff;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 22px rgba(9, 32, 53, 0.045);
+}
+
+.member-card-pi {
+  display: grid;
+  grid-template-columns: minmax(190px, 26%) minmax(0, 1fr);
+  gap: 32px;
+  padding: 30px;
+  align-items: start;
+}
+
+/* Regular member cards */
+
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.member-card-regular {
+  display: grid;
+  grid-template-columns: 125px minmax(0, 1fr);
+  gap: 20px;
+  padding: 24px;
+  align-items: start;
+}
+
+/* Photos */
+
+.member-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #f2f5f7;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.member-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.member-photo-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #78909c;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  background: linear-gradient(
+    135deg,
+    #eef4f6 0%,
+    #e1ebef 100%
+  );
+}
+
+.member-photo-pi .member-photo-placeholder {
+  font-size: 30px;
+}
+
+/* Member text */
+
+.member-content {
+  min-width: 0;
+}
+
+.member-name {
+  color: var(--navy, #092035);
+  font-size: 23px;
+  line-height: 1.4;
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.member-card-regular .member-name {
+  font-size: 19px;
+}
+
+.member-position {
+  color: var(--teal, #16899b);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.6;
+  margin: 0 0 8px;
+}
+
+.member-affiliation {
+  color: var(--muted, #64748b);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+
+.member-bio {
+  color: var(--text, #334155);
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 20px 0;
+  white-space: pre-line;
+}
+
+/* Research areas */
+
+.member-research-areas {
+  margin: 22px 0;
+}
+
+.member-field-label {
+  color: var(--navy, #092035);
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.member-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.member-tag {
+  display: inline-block;
+  background: #eef7f9;
+  border: 1px solid #d6eaf0;
+  color: #146d7c;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Research topic */
+
+.member-topic {
+  margin: 18px 0;
+}
+
+.member-topic strong {
+  display: block;
+  color: var(--navy, #092035);
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.member-topic p {
+  color: var(--text, #334155);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* External links */
+
+.member-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.member-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 8px 15px;
+  border: 1px solid var(--teal, #16899b);
+  border-radius: 6px;
+  color: var(--teal, #16899b);
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .2s ease, color .2s ease;
+}
+
+.member-link:hover {
+  background: var(--teal, #16899b);
+  color: #ffffff;
+}
+
+/* Coming Soon */
+
+.members-coming-soon {
+  background: linear-gradient(
+    115deg,
+    #f1f8fa 0%,
+    #eaf3f6 100%
+  );
+  border-left: 4px solid var(--teal, #16899b);
+  border-radius: 8px;
+  padding: 28px 32px;
+  margin: 25px 0 55px;
+}
+
+.members-coming-soon h2 {
+  color: var(--navy, #092035);
+  font-size: 21px;
+  margin: 0 0 12px;
+}
+
+.members-coming-soon p {
+  color: var(--text, #334155);
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .members-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .member-card-pi {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 25px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .members-section {
+    padding: 45px 0 65px;
+  }
+
+  .members-group {
+    margin-bottom: 40px;
+  }
+
+  .member-card-pi,
+  .member-card-regular {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 22px;
+  }
+
+  .member-card-pi .member-photo {
+    max-width: 220px;
+  }
+
+  .member-card-regular .member-photo {
+    max-width: 160px;
+  }
+
+  .member-name {
+    font-size: 21px;
+  }
+
+  .member-card-regular .member-name {
+    font-size: 19px;
+  }
+
+  .members-coming-soon {
+    padding: 22px;
+  }
+}
