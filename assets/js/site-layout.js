@@ -219,9 +219,30 @@
     brand.appendChild(brandStrong);
     brand.appendChild(brandSubtitle);
 
-    container.appendChild(brand);
-
-    const nav = createElement("nav", "navigation");
+   container.appendChild(brand);
+   
+   /* Mobile navigation toggle */
+   const menuToggle = createElement("button", "mobile-menu-toggle");
+   menuToggle.type = "button";
+   menuToggle.setAttribute("aria-label", "Toggle navigation");
+   menuToggle.setAttribute("aria-expanded", "false");
+   menuToggle.setAttribute("aria-controls", "site-main-navigation");
+   
+   const menuIcon = createElement("span", "menu-icon", "☰");
+   const menuText = createElement(
+     "span",
+     "menu-text",
+     lang === "ja" ? "メニュー" :
+     lang === "zh" ? "菜单" : "Menu"
+   );
+   
+   menuToggle.appendChild(menuIcon);
+   menuToggle.appendChild(menuText);
+   
+   container.appendChild(menuToggle);
+   
+   const nav = createElement("nav", "navigation");
+   nav.id = "site-main-navigation";
     nav.setAttribute("aria-label", t.navLabel);
 
     MENU.forEach(item => {
@@ -314,10 +335,46 @@
       languages.appendChild(link);
     });
 
-    container.appendChild(languages);
-    header.appendChild(container);
+container.appendChild(languages);
+header.appendChild(container);
 
-    return header;
+/* Mobile menu interaction */
+function closeMenu() {
+  nav.classList.remove("mobile-open");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuIcon.textContent = "☰";
+}
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = nav.classList.toggle("mobile-open");
+
+  menuToggle.setAttribute(
+    "aria-expanded",
+    String(isOpen)
+  );
+
+  menuIcon.textContent = isOpen ? "✕" : "☰";
+});
+
+document.addEventListener("click", event => {
+  if (!header.contains(event.target)) {
+    closeMenu();
+  }
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    closeMenu();
+  }
+});
+
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 900) {
+    closeMenu();
+  }
+});
+
+return header;
   }
 
   /* -------------------------------------------------------
