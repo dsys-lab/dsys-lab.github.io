@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ================= HOME ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/"/>
+  </url>
+
+  <!-- ================= RESEARCH ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/research/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/research/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/research/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/research/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/research/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/research/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/research/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/research/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/research/"/>
+  </url>
+
+  <!-- ================= PROJECTS ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/projects/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/projects/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/projects/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/projects/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/projects/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/projects/"/>
+  </url>
+
+  <!-- ================= MEMBERS ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/members/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/members/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/members/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/members/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/members/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/members/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/members/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/members/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/members/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/members/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/members/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/members/"/>
+  </url>
+
+  <!-- ================= PUBLICATIONS ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/publications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/publications/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/publications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/publications/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/publications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/publications/"/>
+  </url>
+
+  <!-- ================= DATASETS ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/datasets/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/datasets/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/datasets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/datasets/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/datasets/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/datasets/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/datasets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/datasets/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/datasets/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/datasets/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/datasets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/datasets/"/>
+  </url>
+
+  <!-- ================= TOOLS ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/tools/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/tools/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/tools/"/>
+  </url>
+
+  <!-- ================= VIRTUAL LAB ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/virtual-lab/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/virtual-lab/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/virtual-lab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/virtual-lab/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/virtual-lab/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/virtual-lab/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/virtual-lab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/virtual-lab/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/virtual-lab/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/virtual-lab/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/virtual-lab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/virtual-lab/"/>
+  </url>
+
+  <!-- ================= LAB LIFE ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/lab-life/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/lab-life/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/lab-life/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/lab-life/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/lab-life/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/lab-life/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/lab-life/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/lab-life/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/lab-life/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/lab-life/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/lab-life/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/lab-life/"/>
+  </url>
+
+  <!-- ================= JOIN US ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/join-us/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/join-us/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/join-us/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/join-us/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/join-us/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/join-us/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/join-us/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/join-us/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/join-us/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/join-us/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/join-us/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/join-us/"/>
+  </url>
+
+  <!-- ================= NEWS ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/news/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/news/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/news/"/>
+  </url>
+
+  <!-- ================= CONTACT ================= -->
+
+  <url>
+    <loc>https://dsys-lab.github.io/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/contact/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/ja/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/contact/"/>
+  </url>
+
+  <url>
+    <loc>https://dsys-lab.github.io/zh/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsys-lab.github.io/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dsys-lab.github.io/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dsys-lab.github.io/zh/contact/"/>
+  </url>
+
+</urlset>
