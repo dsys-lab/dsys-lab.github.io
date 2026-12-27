@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+
+  "settings": {
+    "showComingSoon": true,
+    "comingSoon": {
+      "en": "We expect to welcome new student members in February 2027.",
+      "ja": "2027年2月に新たな学生メンバーを迎える予定です。",
+      "zh": "预计于2027年2月迎来首批学生成员。"
+    }
+  },
+
+  "members": [
+    {
+      "id": "yi-dou",
+      "group": "pi",
+      "status": "current",
+      "order": 1,
+
+      "name": {
+        "en": "Yi DOU",
+        "ja": "竇 毅（トウ・キ）"
+      },
+
+      "photo": "",
+
+      "position": {
+        "en": "Associate Professor / Principal Investigator",
+        "ja": "講師／研究室主宰者",
+        "zh": "副教授／研究室负责人"
+      },
+
+      "affiliation": {
+        "en": "Institute of Transdisciplinary Sciences for Innovation, Kanazawa University",
+        "ja": "金沢大学 融合研究域",
+        "zh": "金泽大学 融合研究域"
+      },
+
+      "researchAreas": {
+        "en": [
+          "Regional Metabolism",
+          "Industrial and Urban Symbiosis",
+          "Integrated Assessment Models"
+        ],
+        "ja": [
+          "地域メタボリズム",
+          "産業・都市共生",
+          "統合評価モデル"
+        ],
+        "zh": [
+          "区域代谢",
+          "产业与城市共生",
+          "综合评价模型"
+        ]
+      },
+
+      "bio": {
+        "en": "My research focuses on data-driven approaches to understanding and designing sustainable social systems. By integrating systems modeling, spatiotemporal analysis, data science, and sustainability assessment, I investigate regional dynamics, resource and energy circulation, and the interactions between technological transitions and society.",
+        "ja": "データ駆動型アプローチを通じて、持続可能な社会システムの理解と設計に取り組んでいます。システムモデリング、時空間分析、データサイエンス、持続可能性評価を組み合わせ、地域の動態、資源・エネルギー循環、技術転換と社会の相互作用を研究しています。",
+        "zh": "主要从事数据驱动型社会系统与可持续发展研究。通过融合系统建模、时空分析、数据科学和可持续性评价等方法，研究区域活动与结构变化、资源能源循环，以及技术转型与社会系统之间的相互作用，为可持续区域发展提供科学依据。"
+      },
+
+      "researchTopic": {
+        "en": "",
+        "ja": "",
+        "zh": ""
+      },
+
+      "links": [
+        {
+          "label": "Official Profile",
+          "url": {
+            "en": "https://ridb.kanazawa-u.ac.jp/public/detail_en.php?id=11791",
+            "ja": "https://ridb.kanazawa-u.ac.jp/public/detail.php?id=11791",
+            "zh": "https://ridb.kanazawa-u.ac.jp/public/detail_cn.php?id=11791"
+          }
+        }
+      ]
+    }
+  ]
+}
