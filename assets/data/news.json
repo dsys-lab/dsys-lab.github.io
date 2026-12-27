@@ -2,8 +2,23 @@
   "schemaVersion": 1,
   "news": [
 
-
-
+    {
+      "id": "news-001",
+      "date": "2026-08-03",
+      "category": "announcements",
+      "title": {
+        "en": "Example News Title",
+        "ja": "ニュースタイトルの例",
+        "zh": "示例新闻标题"
+      },
+      "summary": {
+        "en": "This is an example of a short news description.",
+        "ja": "これはニュース概要の例です。",
+        "zh": "这是一条用于说明数据格式的示例新闻。"
+      },
+      "image": "assets/images/news/announcements-001.png",
+      "url": "https://dsys-lab.github.io/"
+    }
     
   ]
 }
