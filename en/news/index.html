@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="News and updates from DSYS Lab.">
+  <title>News | DSYS Lab</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/news.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="brand" href="../">
+      <strong>DSYS Lab</strong>
+      <span>DATA-DRIVEN SOCIAL SYSTEMS LABORATORY</span>
+    </a>
+
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="../">Home</a>
+
+      <details class="dropdown">
+        <summary>Research</summary>
+        <div class="dropdown-menu">
+          <a href="../research/">Research Areas</a>
+          <a href="../projects/">Projects</a>
+        </div>
+      </details>
+
+      <details class="dropdown">
+        <summary>People</summary>
+        <div class="dropdown-menu">
+          <a href="../members/">Members</a>
+          <a href="../lab-life/">Lab Life</a>
+        </div>
+      </details>
+
+      <details class="dropdown">
+        <summary>Publications &amp; Resources</summary>
+        <div class="dropdown-menu">
+          <a href="../publications/">Publications</a>
+          <a href="../datasets/">Datasets</a>
+          <a href="../tools/">Code &amp; Tools</a>
+        </div>
+      </details>
+
+      <a href="../virtual-lab/">Virtual Lab</a>
+      <a href="../join-us/">Join Us</a>
+
+      <details class="dropdown">
+        <summary>About</summary>
+        <div class="dropdown-menu">
+          <a href="./" aria-current="page">News</a>
+          <a href="../#contact">Contact</a>
+        </div>
+      </details>
+    </nav>
+
+    <nav class="languages" aria-label="Language selection">
+      <a class="active" href="./" lang="en" aria-current="page">EN</a>
+      <span>|</span>
+      <a href="../../ja/news/" lang="ja">JP</a>
+      <span>|</span>
+      <a href="../../zh/news/" lang="zh-CN">中文</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <div class="news-hero">
+    <div class="container">
+      <div class="research-eyebrow">DSYS Lab Updates</div>
+      <h1>News</h1>
+      <p>
+        Research updates, publications, events,
+        and announcements from DSYS Lab.
+      </p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <h2>Latest News</h2>
+        <p>Browse news by period and category.</p>
+      </div>
+
+      <div id="news-app" data-lang="en">
+
+        <div class="news-controls">
+          <select id="news-period" aria-label="News period"></select>
+          <select id="news-category" aria-label="News category"></select>
+        </div>
+
+        <p id="news-count" class="news-count" aria-live="polite"></p>
+
+        <div id="news-results" aria-live="polite">
+          Loading news...
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <strong>DSYS Lab</strong>
+    <p>Data-Driven Social Systems Laboratory</p>
+    <p><a href="../">Back to Home</a></p>
+    <p>© DSYS Lab. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
