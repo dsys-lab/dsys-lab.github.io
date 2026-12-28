@@ -1,309 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Research projects and programs at DSYS Lab, including urban and regional dynamics, circular resource and energy systems, and technology and policy assessment.">
-<title>Projects | DSYS Lab</title>
 
-<link rel="stylesheet" href="../../assets/css/style.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Projects | DSYS Lab | Kanazawa University</title>
+
+  <meta name="description"
+        content="Explore DSYS Lab research projects in urban and regional dynamics, circular resource and energy systems, and technology and policy assessment.">
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <!-- Shared site layout -->
   <script src="/assets/js/site-layout.js" defer></script>
-<script src="/assets/js/site-seo.js" defer></script>
+
+  <!-- Shared SEO -->
+  <script src="/assets/js/site-seo.js" defer></script>
+
+  <!-- Dynamic Projects -->
+  <script src="/assets/js/projects.js" defer></script>
+
 </head>
 
 <body>
 
+<!-- Shared Header -->
 <div id="site-header"></div>
 
 <main>
 
-<div class="projects-hero">
-<div class="container">
-<div class="research-eyebrow">DSYS Lab Research</div>
-<h1>Research Projects &amp; Programs</h1>
-<p>From long-term research visions to practical studies and applications.</p>
-</div>
-</div>
+  <!-- HERO -->
+  <section class="contact-hero">
+    <div class="container">
 
-<section id="overview">
-<div class="container">
-<div class="section-heading">
-<h2>Projects Overview</h2>
-<p>Connecting research programs, projects, and applications.</p>
-</div>
+      <div class="research-eyebrow">
+        Research Activities
+      </div>
 
-<p class="projects-lead">
-At DSYS Lab, our research activities are organized around three
-interconnected research programs that address evolving regional systems,
-circular resource and energy systems, and the impacts of emerging
-technologies and policies.
-</p>
+      <h1>Projects</h1>
 
-<p class="projects-lead">
-Each program brings together related research projects, case studies,
-and analytical approaches, enabling us to investigate complex
-sustainability challenges from multiple perspectives.
-Through these programs, we aim to connect fundamental research with
-practical applications and provide scientific evidence for sustainable
-system design and decision-making.
-</p>
-</div>
-</section>
+      <p>
+        Explore our research projects and initiatives
+        addressing urban and regional dynamics,
+        circular resource and energy systems,
+        and technology and policy assessment.
+      </p>
 
-<section class="soft" id="programs">
-<div class="container">
+    </div>
+  </section>
 
-<div class="section-heading">
-<h2>Research Programs</h2>
-<p>Three interconnected programs supporting sustainable social systems.</p>
-</div>
 
-<div class="program-list">
+  <!-- PROJECTS DIRECTORY -->
+  <section class="projects-section">
+    <div class="container">
 
-<article class="program-card" id="program-1">
-<div class="program-side">
-<span>PROGRAM 01</span>
-<h3>Urban and Regional Dynamics</h3>
-<p>Understanding regional change and anticipating future demand</p>
-</div>
+      <!-- Introduction -->
+      <div class="projects-intro">
 
-<div class="program-content">
-<p>
-Urban and regional systems are continuously reshaped by demographic shifts,
-changes in the built environment, evolving mobility patterns, and
-technological developments. Understanding these dynamics is essential
-for anticipating future resource, energy, and infrastructure demand.
-</p>
+        <h2>Research Projects &amp; Initiatives</h2>
 
-<p>
-This research program integrates geospatial data, 4d-GIS,
-urban activity data, and data-driven analytical methods
-to investigate how regional systems evolve across space and time.
-By identifying patterns of urban renewal, building stock transformation,
-and regional activity, we seek to develop analytical foundations
-for sustainable urban and regional planning.
-</p>
+        <p>
+          Our research encompasses funded projects,
+          interdisciplinary initiatives, and case studies.
+          Browse the project directory by research category,
+          project type, or current status.
+        </p>
 
-<h4>Key Research Topics</h4>
-<ul>
-<li>Urban building stock dynamics and renewal</li>
-<li>4d-GIS and spatiotemporal urban analysis</li>
-<li>AI-assisted analysis of urban environments</li>
-<li>Regional activity and demand forecasting</li>
-<li>Sustainable urban and regional transformation</li>
-</ul>
-</div>
-</article>
+      </div>
 
-<article class="program-card" id="program-2">
-<div class="program-side">
-<span>PROGRAM 02</span>
-<h3>Circular Resource and Energy Systems</h3>
-<p>Designing adaptive and resilient systems for resource and energy circulation</p>
-</div>
 
-<div class="program-content">
-<p>
-The transition toward sustainable communities requires resource
-and energy systems that can respond to changing regional demand,
-industrial structures, and technological conditions.
-</p>
+      <!-- Dynamic Projects -->
+      <div id="projects-app" data-lang="en">
 
-<p>
-This research program investigates opportunities for resource
-and energy circulation across industrial, urban, and regional systems.
-Building on industrial ecology, circular economy, and industrial–urban
-symbiosis, we explore how resource flows, energy supply,
-and infrastructure can be integrated and optimized.
-</p>
+        <!-- Filters -->
+        <div class="projects-controls">
 
-<p>
-Our research emphasizes the design of adaptive, flexible,
-and resilient systems that improve resource efficiency while
-responding to long-term regional transitions and uncertainties.
-</p>
+          <select
+            id="projects-category"
+            aria-label="Filter by research category">
+          </select>
 
-<h4>Key Research Topics</h4>
-<ul>
-<li>Industrial and urban symbiosis</li>
-<li>Regional resource and energy circulation</li>
-<li>Adaptive and resilient supply systems</li>
-<li>Resource recovery and recycling networks</li>
-<li>Circular economy and system optimization</li>
-</ul>
-</div>
-</article>
+          <select
+            id="projects-type"
+            aria-label="Filter by project type">
+          </select>
 
-<article class="program-card" id="program-3">
-<div class="program-side">
-<span>PROGRAM 03</span>
-<h3>Technology and Policy Assessment</h3>
-<p>Evaluating technology–policy–society interactions for sustainable transitions</p>
-</div>
+          <select
+            id="projects-status"
+            aria-label="Filter by project status">
+          </select>
 
-<div class="program-content">
-<p>
-Emerging technologies and policy interventions can reshape
-industrial structures, resource and energy systems,
-and regional development pathways.
-Their impacts often extend beyond individual technologies or sectors,
-creating complex interactions across society.
-</p>
+        </div>
 
-<p>
-This research program develops integrated assessment approaches
-to examine how technological innovation, policy measures,
-regional demand, and industrial systems influence one another.
-</p>
 
-<p>
-By combining scenario analysis, systems modeling,
-and sustainability assessment, we investigate potential environmental,
-economic, and social implications of technological and policy transitions.
-Our goal is to provide analytical evidence that supports technology
-development, policy design, and informed decision-making.
-</p>
+        <!-- Project Results -->
+        <div
+          id="projects-results"
+          aria-live="polite">
+          Loading projects...
+        </div>
 
-<h4>Key Research Topics</h4>
-<ul>
-<li>Emerging technology assessment</li>
-<li>Integrated technology–policy assessment models</li>
-<li>Technology diffusion and industrial transitions</li>
-<li>Policy scenario analysis</li>
-<li>Environmental, economic, and social impact assessment</li>
-</ul>
-</div>
-</article>
+      </div>
 
-</div>
-</div>
-</section>
-
-<section id="selected-projects">
-<div class="container">
-
-<div class="section-heading">
-<h2>Selected Projects &amp; Case Studies</h2>
-<p>Examples connecting data-driven analysis, systems modeling, and sustainability assessment.</p>
-</div>
-
-<div class="project-grid">
-
-<article class="project-card">
-<h3>Urban Building Dynamics with 4d-GIS</h3>
-<p>
-Investigating spatiotemporal changes in building stocks and urban
-renewal processes to better understand long-term urban and regional
-transformation.
-</p>
-</article>
-
-<article class="project-card">
-<h3>AI-Assisted Assessment of Urban Renewal</h3>
-<p>
-Exploring the integration of street-view imagery,
-geospatial information, and AI-based visual analysis
-to identify building renewal activities and changes
-in urban environments.
-</p>
-</article>
-
-<article class="project-card">
-<h3>Industrial–Urban Resource and Energy Circulation</h3>
-<p>
-Examining opportunities to improve resource and energy efficiency
-through industrial–urban symbiosis, integrated system design,
-and regional resource circulation.
-</p>
-</article>
-
-<article class="project-card">
-<h3>Integrated Assessment of Emerging Technologies</h3>
-<p>
-Developing analytical approaches to evaluate the broader
-sustainability implications of emerging technologies,
-industrial transitions, and policy interventions.
-</p>
-</article>
-
-</div>
-</div>
-</section>
-
-<section class="soft" id="grants">
-<div class="container">
-
-<div class="section-heading">
-<h2>Research Grants</h2>
-<p>Funding support for our research activities.</p>
-</div>
-
-<p>
-Our research activities are supported by competitive research grants
-and collaborative funding programs.
-Information on selected funded projects, including funding sources,
-research periods, and associated research programs,
-will be provided here.
-</p>
-
-<div class="grants-wrapper">
-<table class="grants-table">
-<thead>
-<tr>
-<th>Period</th>
-<th>Funding Agency / Program</th>
-<th>Project Title</th>
-<th>Role</th>
-<th>Related Program</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="5">
-Grant information will be added after verification of official project records.
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-
-</div>
-</section>
-
-<section id="outputs">
-<div class="container">
-
-<div class="section-heading">
-<h2>Related Research Outputs</h2>
-<p>Explore publications, datasets, and analytical resources.</p>
-</div>
-
-<div class="outputs-grid">
-
-<article class="output-card">
-<h3>Publications</h3>
-<p>Journal articles, conference papers, and scholarly contributions.</p>
-<a href="../#outputs">Explore Publications →</a>
-</article>
-
-<article class="output-card">
-<h3>Datasets</h3>
-<p>Research datasets, documentation, and information on data use.</p>
-<a href="../#outputs">Explore Datasets →</a>
-</article>
-
-<article class="output-card">
-<h3>Code &amp; Tools</h3>
-<p>Open-source programs, analytical models, and computational tools.</p>
-<a href="../#outputs">Explore Tools →</a>
-</article>
-
-</div>
-</div>
-</section>
+    </div>
+  </section>
 
 </main>
 
+<!-- Shared Footer -->
 <div id="site-footer"></div>
 
 </body>
