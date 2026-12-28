@@ -3246,3 +3246,325 @@ html[lang="zh-CN"] body {
   }
 }
 
+/* ==================================================
+   DSYS Lab - Projects Page
+   ================================================== */
+
+/* Main section */
+
+.projects-section {
+  padding: 65px 0 95px;
+}
+
+.projects-intro {
+  max-width: 900px;
+  margin-bottom: 35px;
+}
+
+.projects-intro h2 {
+  color: var(--navy, #092035);
+  font-size: 28px;
+  margin: 0 0 15px;
+}
+
+.projects-intro p {
+  color: var(--text, #334155);
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* Filters */
+
+.projects-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 30px 0 40px;
+}
+
+.projects-controls select {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 11px 14px;
+  border: 1px solid var(--border, #dce6eb);
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--text, #334155);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.projects-controls select:focus-visible {
+  outline: 3px solid #3a8fb7;
+  outline-offset: 2px;
+}
+
+/* Project groups */
+
+.projects-group {
+  margin-bottom: 55px;
+}
+
+.projects-group-title {
+  color: var(--navy, #092035);
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 700;
+  margin: 0 0 25px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--teal, #16899b);
+}
+
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Project cards */
+
+.project-card {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 10px;
+  box-shadow: 0 5px 22px rgba(9,32,53,.045);
+}
+
+.project-card.has-image {
+  display: grid;
+  grid-template-columns: minmax(200px, 30%) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.project-content {
+  min-width: 0;
+}
+
+/* Project images */
+
+.project-image {
+  width: 100%;
+  min-width: 0;
+  max-height: 280px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f5f7f8;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 280px;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Project metadata */
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px 15px;
+  margin-bottom: 14px;
+  color: var(--blue-gray, #516372);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.project-category {
+  color: var(--teal, #16899b);
+  font-weight: 700;
+}
+
+.project-type {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: #eef5f7;
+  color: #245f78;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.project-period {
+  color: var(--blue-gray, #516372);
+}
+
+/* Project title and summary */
+
+.project-title {
+  color: var(--navy, #092035);
+  font-size: clamp(20px, 2.2vw, 24px);
+  line-height: 1.5;
+  margin: 0 0 15px;
+  overflow-wrap: anywhere;
+}
+
+.project-summary {
+  color: var(--text, #334155);
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 0 20px;
+  white-space: pre-line;
+}
+
+/* Research methods */
+
+.project-methods {
+  margin: 22px 0;
+}
+
+.project-field-label {
+  display: block;
+  color: var(--navy, #092035);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-tag {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #eef7f9;
+  border: 1px solid #d6eaf0;
+  color: #146d7c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Funding and collaborators */
+
+.project-detail {
+  margin: 18px 0;
+}
+
+.project-detail p {
+  color: var(--text, #334155);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* External links */
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 9px 16px;
+  border: 1px solid var(--teal, #16899b);
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--teal, #16899b);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background .2s ease,
+    color .2s ease;
+}
+
+.project-link:hover {
+  background: var(--teal, #16899b);
+  color: #ffffff;
+}
+
+.project-link:focus-visible {
+  outline: 3px solid #3a8fb7;
+  outline-offset: 3px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .projects-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-card.has-image {
+    grid-template-columns: minmax(170px, 35%) minmax(0, 1fr);
+    gap: 22px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .projects-section {
+    padding: 45px 0 65px;
+  }
+
+  .projects-controls {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 25px 0 35px;
+  }
+
+  .projects-group {
+    margin-bottom: 40px;
+  }
+
+  .project-card {
+    padding: 22px;
+  }
+
+  .project-card.has-image {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-image {
+    max-height: 240px;
+  }
+
+  .project-image img {
+    max-height: 240px;
+  }
+
+  .project-title {
+    font-size: 20px;
+  }
+
+  .project-summary {
+    font-size: 14px;
+  }
+
+  .project-links {
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-link {
+    transition: none;
+  }
+}
+
