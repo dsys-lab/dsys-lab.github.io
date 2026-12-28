@@ -7,16 +7,16 @@
       "date": "2026-08-03",
       "category": "announcements",
       "title": {
-        "en": "Establishment of DSYS Lab",
-        "ja": "DSYS Labを設立しました",
-        "zh": "DSYS Lab 正式成立"
+        "en": "Establishment of the Data-Driven Social Systems Laboratory",
+        "ja": "データ駆動型社会システム研究室を設立しました",
+        "zh": "数据驱动社会系统研究室正式成立"
       },
       "summary": {
-        "en": "On August 3, 2026, Yi DOU joined the Faculty of Transdisciplinary Sciences at Kanazawa University as an Associate Professor and established the Data-Driven Social Systems Laboratory (DSYS Lab).",
-        "ja": "2026年8月3日付で、竇毅が金沢大学融合研究域融合科学系の講師に着任し、データ駆動型社会システム研究室（DSYS Lab）を設立しました。",
-        "zh": "2026年8月3日，窦毅正式就任金泽大学融合研究域融合科学系副教授，并成立数据驱动社会系统研究室（DSYS Lab）。"
+        "en": "Yi DOU joined the Faculty of Transdisciplinary Sciences at Kanazawa University as an Associate Professor and established the Data-Driven Social Systems Laboratory (DSYS Lab). The laboratory integrates data science, systems engineering, and sustainability science to advance interdisciplinary research on regional planning and policies for sustainable development.",
+        "ja": "竇毅が金沢大学融合研究域融合科学系の講師に着任し、データ駆動型社会システム研究室（DSYS Lab）を設立しました。本研究室では、データサイエンス、システム工学、サステナビリティ科学を融合し、持続可能な社会に向けた政策などを対象とする学際的研究に取り組みます。",
+        "zh": "窦毅正式就任金泽大学融合研究域融合科学系副教授，并成立数据驱动社会系统研究室（DSYS Lab）。研究室致力于融合数据科学、系统工程与可持续性科学，探索区域资源与能源系统、产业与城市共生及可持续发展政策等领域的跨学科研究。"
       },
-      "image": "assets/images/news/announcements-001.png",
+      "image": "assets/images/news/announcements-0001.png",
       "url": "https://dsyslab.org/"
     }
     
