@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dsys-lab.github.io/sitemap.xml
+Sitemap: https://dsyslab.org/sitemap.xml
