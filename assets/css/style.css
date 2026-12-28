@@ -3034,3 +3034,98 @@ html[lang="zh-CN"] body {
   }
 }
 
+/* ==================================================
+   DSYS Lab - Home Latest Updates
+   ================================================== */
+
+#home-news[hidden] {
+  display: none !important;
+}
+
+.home-news-section {
+  padding: 65px 0 75px;
+  background: #f2f6f8;
+}
+
+.home-news-heading {
+  margin-bottom: 28px;
+}
+
+.home-news-heading h2 {
+  color: var(--navy, #092035);
+  font-size: clamp(26px, 3vw, 34px);
+  margin: 0;
+}
+
+.home-news-list {
+  border-top: 1px solid #dbe5e9;
+}
+
+.home-news-item {
+  padding: 20px 0;
+  border-bottom: 1px solid #dbe5e9;
+}
+
+.home-news-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #516372;
+}
+
+.home-news-category {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: #e0edf1;
+  color: #245f78;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.home-news-item-title {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.home-news-item-title a {
+  color: var(--navy, #092035);
+  text-decoration: none;
+}
+
+.home-news-item-title a:hover {
+  color: var(--teal, #16899b);
+  text-decoration: underline;
+}
+
+.home-news-more {
+  display: inline-block;
+  margin-top: 25px;
+  color: var(--teal, #16899b);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-news-more:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+  .home-news-section {
+    padding: 45px 0 55px;
+  }
+
+  .home-news-item {
+    padding: 17px 0;
+  }
+
+  .home-news-item-title {
+    font-size: 16px;
+  }
+}
+
