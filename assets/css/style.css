@@ -2744,3 +2744,47 @@ section[id] {
     padding: 22px;
   }
 }
+
+/* ==================================================
+   PI Portrait Adjustment
+   ================================================== */
+
+/* PI 卡片：适当扩大左侧照片区域 */
+.member-card-pi {
+  grid-template-columns: minmax(220px, 32%) minmax(0, 1fr);
+  gap: 30px;
+}
+
+/* PI 头像：竖向 3:4 比例 */
+.member-card-pi .member-photo {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  height: auto;
+  background: transparent;
+}
+
+/* 照片填满头像框，不显示灰色留白 */
+.member-card-pi .member-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* 平板 */
+@media (max-width: 1000px) {
+  .member-card-pi {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+}
+
+/* 手机 */
+@media (max-width: 650px) {
+  .member-card-pi {
+    grid-template-columns: 1fr;
+  }
+
+  .member-card-pi .member-photo {
+    max-width: 260px;
+  }
+}
