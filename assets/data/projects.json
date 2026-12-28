@@ -13,42 +13,45 @@
   "projects": [
 
 {
-  "id": "example-project-001",
+  "id": "project-0001",
 
   "category": "urban-regional",
-  "type": "case-study",
-  "status": "hidden",
-  "priority": 10,
+  "type": "funded-project",
+  "status": "ongoing",
+  "priority": 1,
 
   "title": {
-    "en": "Example Urban Systems Research",
-    "ja": "都市システム研究の例",
-    "zh": "城市系统研究示例"
+    "en": "Design and Sustainability Assessment of Advanced Circular Resource Systems for Forest-Based Industries Linked with Urban Renewal",
+    "ja": "都市更新と連携した森林産業の高度資源循環システム設計と持続可能性評価",
+    "zh": "城市更新与森林产业协同发展的高效资源循环系统设计及可持续性评价"
   },
 
   "period": {
     "start": "2026",
-    "end": ""
+    "end": "2028"
   },
 
   "summary": {
-    "en": "This is an example project description.",
-    "ja": "これは研究プロジェクトの説明例です。",
-    "zh": "这是一条用于说明数据结构的示例项目。"
+    "en": "Connect resource and energy demand arising from urban renewal with sustainable forest resource management, designing more efficient wood biomass resource circulation systems and evaluating their environmental, economic, and social benefits.",
+    "ja": "都市更新に伴う資源・エネルギー需要と森林資源の持続可能な利用を結びつけ、効率的な森林バイオマス資源循環システムの設計と、その環境・経済・社会面からの評価を行います。",
+    "zh": "探索如何将城市更新产生的资源能源需求与森林资源的可持续利用相结合，设计更加高效的森林生物基资源循环体系，并评估其环境、经济与社会效益。"
   },
 
   "methods": {
     "en": [
-      "Spatiotemporal Analysis",
-      "Systems Modeling"
+      "Systems Modeling",
+      "Material Flow Analysis",
+      "Spatiotemporal Analysis"
     ],
     "ja": [
-      "時空間分析",
-      "システムモデリング"
+      "システムモデリング",
+      "マテリアルフロー分析",
+      "時空間分析"
     ],
     "zh": [
-      "时空分析",
-      "系统建模"
+      "系统建模",
+      "物质流分析",
+      "时空分析"
     ]
   },
 
@@ -56,23 +59,23 @@
 
   "funding": {
     "funder": {
-      "en": "",
-      "ja": "",
-      "zh": ""
+      "en": "Japan Society for the Promotion of Science (JSPS)",
+      "ja": "日本学術振興会（JSPS）",
+      "zh": "日本学术振兴会（JSPS）"
     },
     "program": {
-      "en": "",
-      "ja": "",
-      "zh": ""
+      "en": "Grant-in-Aid for Scientific Research (C)",
+      "ja": "科学研究費助成事業・基盤研究（C）",
+      "zh": "科研费基盘研究（C）"
     },
-    "grantNumber": ""
+    "grantNumber": "No.26K15252"
   },
 
   "collaborators": [],
 
   "relatedPublications": [],
 
-  "links": []
+  "links": ["https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26K15252"]
 }
     
   ]
