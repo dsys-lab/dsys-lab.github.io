@@ -2751,7 +2751,7 @@ section[id] {
 
 /* PI 卡片：适当扩大左侧照片区域 */
 .member-card-pi {
-  grid-template-columns: minmax(220px, 32%) minmax(0, 1fr);
+  grid-template-columns: minmax(190px, 26%) minmax(0, 1fr);
   gap: 30px;
 }
 
