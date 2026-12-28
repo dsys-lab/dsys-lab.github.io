@@ -2844,30 +2844,43 @@ html[lang="zh-CN"] body {
 }
 
 /* ==================================================
-   DSYS Lab Research Map
+   DSYS Lab Research Map - Refined Layout
    ================================================== */
 
 .research-map-section {
   padding: 35px 0 65px;
 }
 
+.research-map-section .container {
+  width: min(100% - 40px, 1100px);
+  margin-inline: auto;
+  min-width: 0;
+}
+
 .research-map-figure {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   margin: 0;
-  padding: 22px;
+  padding: 20px;
   background: #ffffff;
   border: 1px solid #e1e9ed;
   border-radius: 12px;
+  overflow: hidden;
 }
 
 .research-map-figure img {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
+  object-fit: contain;
   border-radius: 6px;
 }
 
 .research-map-figure figcaption {
-  margin-top: 20px;
+  margin-top: 18px;
   color: #516372;
   font-size: 14px;
   line-height: 1.8;
@@ -2879,6 +2892,10 @@ html[lang="zh-CN"] body {
     padding: 20px 0 40px;
   }
 
+  .research-map-section .container {
+    width: calc(100% - 24px);
+  }
+
   .research-map-figure {
     padding: 10px;
   }
@@ -2888,3 +2905,4 @@ html[lang="zh-CN"] body {
     text-align: left;
   }
 }
+
