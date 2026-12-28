@@ -3129,3 +3129,120 @@ html[lang="zh-CN"] body {
   }
 }
 
+/* ==================================================
+   DSYS Lab - Home Explore Section
+   ================================================== */
+
+.home-explore {
+  padding: 70px 0 80px;
+  background: #ffffff;
+}
+
+.home-explore-heading {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.home-explore-heading h2 {
+  color: var(--navy, #092035);
+  font-size: clamp(26px, 3vw, 34px);
+  margin: 0 0 12px;
+}
+
+.home-explore-heading p {
+  color: var(--blue-gray, #516372);
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.home-explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.home-explore-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 26px;
+  background: #f7fafb;
+  border: 1px solid #e1e9ed;
+  border-radius: 10px;
+  text-decoration: none;
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    border-color .2s ease;
+}
+
+.home-explore-card:hover {
+  transform: translateY(-3px);
+  border-color: #3a8fb7;
+  box-shadow: 0 8px 24px rgba(9,32,53,.08);
+}
+
+.home-explore-card h3 {
+  color: var(--navy, #092035);
+  font-size: 19px;
+  margin: 0 0 12px;
+}
+
+.home-explore-card p {
+  color: var(--text, #334155);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 20px;
+}
+
+.home-explore-link {
+  margin-top: auto;
+  color: var(--teal, #16899b);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.home-explore-status {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 12px;
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: #e8eff2;
+  color: #516372;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.home-explore-card:focus-visible {
+  outline: 3px solid #3a8fb7;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .home-explore-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .home-explore {
+    padding: 45px 0 55px;
+  }
+
+  .home-explore-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-explore-card {
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-explore-card {
+    transition: none;
+  }
+}
+
