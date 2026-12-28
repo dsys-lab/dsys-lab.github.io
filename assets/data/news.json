@@ -36,6 +36,24 @@
       },
       "image": "assets/images/news/announcements-0001.png",
       "url": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26K15252/"
+    },
+
+        {
+      "id": "news-0003",
+      "date": "2026-12-09",
+      "category": "announcements",
+      "title": {
+        "en": "DSYS Lab PI Yi DOU Honored by the World Confucius Foundation",
+        "ja": "研究室PIの竇毅が世界孔子基金会より表彰されました",
+        "zh": "研究室PI窦毅荣获世界孔子基金会孔子教育奖"
+      },
+      "summary": {
+        "en": "DSYS Lab PI Yi DOU has received recognition from the World Confucius Foundation for his longstanding contributions to interdisciplinary research and education, international academic exchange and collaboration, and human resource development. The recognition reflects the Confucian educational principle of "Education for All Without Discrimination" and honors contributions to education, international cultural exchange, and the development of individuals who contribute to academia and society.",
+        "ja": "研究室PIの竇毅が、長年にわたる学際的な研究・教育活動、国際学術交流・連携の推進、および人材育成への貢献により、社団法人世界孔子基金会から表彰されました。本表彰は、孔子の「有教無類」という教育理念を重んじ、教育実践、国際文化交流、社会で活躍する人材の育成に貢献した功績を称えるものです。",
+        "zh": "研究室PI窦毅因长期致力于跨学科研究与教育、推动国际学术交流与合作，以及人才培养方面的贡献，获得社团法人世界孔子基金会孔子教育奖。该表彰旨在弘扬孔子“有教无类”的教育理念，肯定获奖者在教育实践、国际文化交流及社会人才培养等方面作出的贡献。"
+      },
+      "image": "assets/images/news/announcements-0001.png",
+      "url": ""
     }
     
   ]
