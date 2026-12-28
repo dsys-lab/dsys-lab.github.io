@@ -6,7 +6,7 @@
 (() => {
   "use strict";
 
-  const SITE_URL = "https://dsys-lab.github.io";
+  const SITE_URL = "https://dsyslab.org/";
   const SITE_NAME = "DSYS Lab";
   const LANGUAGES = ["en", "ja", "zh"];
 
