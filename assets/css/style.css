@@ -2788,3 +2788,57 @@ section[id] {
     max-width: 260px;
   }
 }
+
+/* ==================================================
+   DSYS Lab - Typography & Color Refinement
+   ================================================== */
+
+:root {
+  --navy: #092035;
+  --teal: #16899B;
+  --academic-blue: #3A8FB7;
+  --blue-gray: #516372;
+  --light-blue-gray: #F2F6F8;
+  --text: #334155;
+}
+
+/* English */
+html[lang="en"] body {
+  font-family:
+    "Noto Sans",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+}
+
+/* Japanese */
+html[lang="ja"] body {
+  font-family:
+    "Noto Sans JP",
+    "Yu Gothic",
+    "Hiragino Kaku Gothic ProN",
+    sans-serif;
+}
+
+/* Chinese */
+html[lang="zh-CN"] body {
+  font-family:
+    "Noto Sans SC",
+    "Microsoft YaHei",
+    "PingFang SC",
+    sans-serif;
+}
+
+/* Secondary text */
+.member-affiliation,
+.contact-note,
+.news-count {
+  color: var(--blue-gray);
+}
+
+/* Research tags */
+.member-tag {
+  background: var(--light-blue-gray);
+  border-color: #D6E6ED;
+  color: #245F78;
+}
