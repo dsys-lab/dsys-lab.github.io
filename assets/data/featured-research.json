@@ -14,45 +14,42 @@
     {
       "id": "metropolitan-dynamics",
       "order": 1,
-      "status": "draft",
+      "status": "published",
 
       "title": {
         "en": "Metropolitan Development and Dynamics",
-        "ja": "大都市圏の発展と動態",
-        "zh": "大城市群发展与动态"
+        "ja": "大都市圏の発展と時空間ダイナミクス",
+        "zh": "大都市圈发展与时空动态"
       },
 
       "subtitle": {
-        "en": "Understanding long-term metropolitan transformation",
-        "ja": "大都市圏の長期的な変容を理解する",
-        "zh": "理解大城市群的长期发展与演变"
+        "en": "From Daily Urban Flows to Decades of Transformation: Understanding Metropolitan Systems Across Space and Time",
+        "ja": "日々の都市活動から数十年にわたる都市変容まで：時空間を横断した大都市圏システムの解明",
+        "zh": "从每日城市流动到数十年空间演变：跨越时空尺度理解大都市圈系统"
       },
       
       "keywords": {
   "en": [
-    "Fukushima",
-    "Post-Disaster Recovery",
-    "Regional Reconstruction",
-    "4d-GIS"
+    "Tokyo",
+    "Shanghai",
+    "Greater Bay Area"
   ],
   "ja": [
-    "福島",
-    "災害復興",
-    "地域再建",
-    "4d-GIS"
+    "東京",
+    "上海",
+    "粤港澳大湾区"
   ],
   "zh": [
-    "福岛",
-    "灾后复兴",
-    "区域重建",
-    "4d-GIS"
+    "东京",
+    "上海",
+    "粤港澳大湾区"
   ]
 },
 
       "summary": {
-        "en": "",
-        "ja": "",
-        "zh": ""
+        "en": "We investigate metropolitan development and dynamics across multiple spatial and temporal scales, from daily movements of people and vehicles to decades of transformation in land use, population, buildings, transportation, and infrastructure. By integrating spatiotemporal data and systems-based approaches, we explore the interactions between urban form, human activities, and the built and natural environments. Our research addresses compact urban development, land use–transport integration, disaster-resilient mobility, cross-sectoral carbon emissions, and urban ecological quality, while examining how urban spaces influence well-being and spatial equity. Through these interconnected perspectives, we seek to inform more sustainable, resilient, inclusive, and livable metropolitan futures.",
+        "ja": "大都市圏における人々や車両の日々の移動から、数十年にわたる土地利用、人口、建築物、交通、インフラの変容まで、多様な時空間スケールにおける都市の発展と動態を研究しています。時空間データとシステム的アプローチを統合し、都市空間構造、人間活動、人工・自然環境の相互作用を解明します。コンパクトシティ、土地利用と交通の一体的発展、災害に強い交通システム、部門横断的な炭素排出、都市生態環境の質に加え、都市空間が人々のウェルビーイングや空間的公平性に与える影響にも着目しています。これらの視点を通じて、持続可能で、レジリエントかつ包摂的な大都市圏の形成に貢献することを目指します。",
+        "zh": "本专题研究大都市圈在不同空间与时间尺度下的发展与动态变化，既关注人口与车辆的每日流动，也追踪数十年间土地利用、人口、建筑、交通及基础设施的长期演变。通过融合时空数据与系统分析方法，揭示城市空间形态、人类活动及建成与自然环境之间的相互作用。研究涵盖紧凑城市发展、土地利用与交通一体化、城市交通灾害韧性、跨部门碳排放及城市生态环境品质，同时关注城市空间对居民福祉与空间公平的影响。通过这些相互关联的研究视角，为建设更加可持续、有韧性、包容且宜居的大都市圈提供科学依据。"
       },
 
       "regions": {
