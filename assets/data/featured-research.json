@@ -268,45 +268,42 @@
     {
       "id": "circular-economy-strategy",
       "order": 5,
-      "status": "draft",
+      "status": "published",
 
       "title": {
-        "en": "Circular Economy Strategies",
-        "ja": "循環経済戦略",
-        "zh": "循环经济战略"
+        "en": "Prospective Circular Economy Systems",
+        "ja": "将来を見据えた循環経済システム",
+        "zh": "面向未来的循环经济系统"
       },
 
       "subtitle": {
-        "en": "Designing circular resource and energy systems",
-        "ja": "資源・エネルギー循環システムの設計",
-        "zh": "设计资源与能源循环系统"
+        "en": "Anticipating Future Resource Needs: Designing Circular Supply Chains for Emerging Technologies and Regional Sustainability",
+        "ja": "将来の資源需要を見据えて：新興技術と地域の持続可能性を支える循環型サプライチェーンの設計",
+        "zh": "预见未来资源需求：设计支撑新兴技术与区域可持续发展的循环型产业链"
       },
 
       "keywords": {
   "en": [
-    "Fukushima",
-    "Post-Disaster Recovery",
-    "Regional Reconstruction",
-    "4d-GIS"
+    "Circular Economy",
+    "Critical Resources",
+    "Bioeconomy and Carbon Cycling"
   ],
   "ja": [
-    "福島",
-    "災害復興",
-    "地域再建",
-    "4d-GIS"
+    "循環経済",
+    "重要資源",
+    "バイオエコノミーと炭素循環"
   ],
   "zh": [
-    "福岛",
-    "灾后复兴",
-    "区域重建",
-    "4d-GIS"
+    "循环经济",
+    "关键材料",
+    "生物经济与碳循环"
   ]
 },
 
       "summary": {
-        "en": "",
-        "ja": "",
-        "zh": ""
+        "en": "The transition to emerging energy technologies may intensify demand for critical materials while creating new challenges for resource recovery and recycling. We investigate prospective resource and waste flows associated with technologies such as photovoltaics and energy storage, alongside efficient biomass utilization and carbon cycling in regional bioeconomies. By linking future urban and industrial demand with technology deployment, product lifecycles, and regional resource systems, we explore the design of circular supply chains, recycling infrastructure, and industrial networks. Our research integrates material flow analysis, life cycle assessment, spatial planning, and policy evaluation to identify strategies that enhance resource security, reduce environmental impacts, and support resilient, low-carbon regional economies.",
+        "ja": "新興エネルギー技術の普及は、重要資源の需要増大をもたらす一方、将来の資源回収・リサイクルに新たな課題を生み出します。本研究では、太陽光発電や蓄電技術などに伴う将来の資源需要と廃棄物発生を予測するとともに、地域バイオエコノミーにおけるバイオマスの高度利用と炭素循環を探究しています。都市・産業の将来需要、技術導入、製品ライフサイクル、地域資源システムを結び付け、循環型サプライチェーン、リサイクルインフラ、産業ネットワークの設計を検討します。マテリアルフロー分析、ライフサイクル評価、空間計画、政策評価を統合し、資源安全保障、環境負荷低減、地域経済のレジリエンスと脱炭素化を両立する循環経済戦略の構築を目指します。",
+        "zh": "新兴能源技术的广泛普及可能加剧关键资源的供需压力，同时带来新的资源回收与再利用挑战。本专题研究光伏、储能等技术相关的未来资源需求与废弃物流变化，并关注区域生物质经济圈中的资源高效利用与碳循环。通过关联未来城市与产业需求、技术导入、产品生命周期及区域资源系统，探索循环型供应链、回收基础设施与产业网络的合理布局。综合运用物质流分析、生命周期评价、空间规划与政策评价，探索兼顾资源安全、环境影响降低、区域经济韧性与低碳转型的循环经济战略。"
       },
 
       "regions": {
