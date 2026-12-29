@@ -2031,7 +2031,7 @@ section[id] {
   object-fit: contain;
   object-position: center;
   border-radius: 8px;
-  background: #f5f7f8;
+  background: transparent;
 }
 
 .news-entry-meta {
