@@ -324,45 +324,45 @@
     {
       "id": "emerging-technology-assessment",
       "order": 6,
-      "status": "draft",
+      "status": "published",
 
       "title": {
-        "en": "Emerging Technology Assessment",
-        "ja": "新興技術の評価",
-        "zh": "新兴技术评价"
+        "en": "Prospective Technology Assessment",
+        "ja": "新興技術の将来影響評価",
+        "zh": "新兴技术前瞻性评价"
       },
 
       "subtitle": {
-        "en": "Assessing innovative technologies for sustainable transitions",
-        "ja": "持続可能な転換に向けた新興技術の評価",
-        "zh": "评价新兴技术对可持续转型的作用"
+        "en": "From Niche Innovations to System-Wide Impacts: Anticipating Future Transitions to Guide Sustainable Technology Design",
+        "ja": "新興技術からシステム全体への波及影響へ：将来の変革を見据えた持続可能な技術設計",
+        "zh": "从小众新兴技术到系统性影响：预见未来转型，引导可持续技术设计"
       },
 
       "keywords": {
   "en": [
-    "Fukushima",
-    "Post-Disaster Recovery",
-    "Regional Reconstruction",
-    "4d-GIS"
+    "Emerging Technologies",
+    "Prospective Assessment",
+    "Technology–System–Policy Interactions",
+    "Eco-Design"
   ],
   "ja": [
-    "福島",
-    "災害復興",
-    "地域再建",
-    "4d-GIS"
+    "新興技術",
+    "将来影響評価",
+    "技術・システム・政策の相互作用",
+    "エコデザイン"
   ],
   "zh": [
-    "福岛",
-    "灾后复兴",
-    "区域重建",
-    "4d-GIS"
+    "新兴技术",
+    "前瞻性影响评价",
+    "技术—系统—政策互动",
+    "生态设计"
   ]
 },
 
       "summary": {
-        "en": "",
-        "ja": "",
-        "zh": ""
+        "en": "Emerging technologies can reshape energy and resource systems, industrial supply chains, and broader socioeconomic structures as they move from niche applications toward wider deployment. We investigate these prospective impacts by examining the complex interactions among technological development, system transformation, and policy conditions. Focusing on innovations in semiconductors, bio-based technologies, lithium-ion batteries, and photovoltaics, we integrate prospective life cycle assessment, material flow analysis, and systems modeling to explore alternative technology pathways and their environmental, resource, and socioeconomic implications. By feeding anticipatory insights back into early-stage research and development, we aim to support eco-design, identify potential trade-offs, and guide more sustainable technological transitions.",
+        "ja": "新興技術は、限定的な用途から社会への普及が進むにつれて、エネルギー・資源システム、産業サプライチェーン、さらには社会経済構造に広範な影響を及ぼす可能性があります。本研究では、技術開発、システム転換、政策条件の複雑な相互作用に着目し、こうした将来の波及影響を評価します。半導体、バイオベース技術、リチウムイオン電池、太陽光発電に関連する新興技術を対象に、将来型ライフサイクル評価、マテリアルフロー分析、システムモデリングを統合し、技術発展シナリオごとの環境・資源・社会経済的影響を検討します。得られた知見を研究開発の初期段階にフィードバックすることで、潜在的なトレードオフを早期に把握し、エコデザインと持続可能な技術転換を支援することを目指します。",
+        "zh": "新兴技术从早期小规模应用走向广泛普及的过程中，可能对能源资源系统、产业供应链乃至社会经济结构产生深远影响。本专题关注技术开发、系统转型与政策条件之间的复杂互动，前瞻性评价特定新兴技术未来可能引发的系统性波及效应。以半导体、生物基技术、锂离子电池及光伏产业链上的新兴技术为重点，综合运用前瞻性生命周期评价、物质流分析与系统建模，比较不同技术发展路径下的环境、资源及社会经济影响。通过将评价结果反馈至技术研发早期，提前识别潜在的环境负担、资源瓶颈与系统性权衡，为技术及产品的生态设计和可持续技术转型提供科学依据。"
       },
 
       "regions": {
