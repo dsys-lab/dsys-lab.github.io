@@ -3832,3 +3832,26 @@ html[lang="zh-CN"] body {
     font-size: 14px;
   }
 }
+
+/* ==================================================
+   Featured Research - Keyword Tags
+   ================================================== */
+
+.featured-research-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 20px;
+}
+
+.featured-research-keyword {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 5px;
+  background: #e8f3f6;
+  border: 1px solid #d2e7ed;
+  color: #146d7c;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
