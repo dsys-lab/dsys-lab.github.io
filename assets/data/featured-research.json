@@ -200,45 +200,45 @@
     {
       "id": "renewable-unused-energy",
       "order": 4,
-      "status": "draft",
+      "status": "published",
 
       "title": {
-        "en": "Renewable and Unused Energy Utilization",
-        "ja": "再生可能・未利用エネルギーの活用",
-        "zh": "可再生能源与未利用能源利用"
+        "en": "Renewable and Unused Energy Systems",
+        "ja": "再生可能と未利用エネルギーの統合利用システム",
+        "zh": "可再生与未利用能源的综合利用"
       },
 
       "subtitle": {
-        "en": "Exploring regional energy circulation and unused heat recovery",
-        "ja": "地域エネルギー循環と未利用熱の有効活用",
-        "zh": "探索区域能源循环与未利用热回收利用"
+        "en": "From Emerging Energy Technologies to Regional Energy Symbiosis: Integrating Power, Heat, and Storage for Sustainable Transitions",
+        "ja": "新たなエネルギー技術から地域エネルギー共生へ：電力・熱・蓄エネルギーの統合による持続可能な転換",
+        "zh": "从新兴能源技术到区域能源共生：融合电力、热能与储能，推动可持续能源转型"
       },
 
       "keywords": {
   "en": [
-    "Fukushima",
-    "Post-Disaster Recovery",
-    "Regional Reconstruction",
-    "4d-GIS"
+    "Renewable Energy",
+    "Unused Heat",
+    "Regional Energy Systems",
+    "Urban and Industrial Symbiosis"
   ],
   "ja": [
-    "福島",
-    "災害復興",
-    "地域再建",
-    "4d-GIS"
+    "再生可能エネルギー",
+    "未利用熱",
+    "地域エネルギーシステム",
+    "産業・都市共生"
   ],
   "zh": [
-    "福岛",
-    "灾后复兴",
-    "区域重建",
-    "4d-GIS"
+    "可再生能源",
+    "未利用热能",
+    "区域能源系统",
+    "产业与城市共生"
   ]
 },
 
       "summary": {
-        "en": "",
-        "ja": "",
-        "zh": ""
+        "en": "We investigate how renewable energy technologies and underutilized energy resources can be integrated into sustainable regional energy systems. Our research assesses the deployment potential and barriers of emerging photovoltaics, biomass energy, and other technologies, considering changing regional energy demand, industrial structures, and policy conditions. We also explore the recovery and cascading utilization of unused heat from industrial processes, waste incineration, and geothermal sources through industrial–urban symbiosis. By integrating electricity, district heating, thermal and electrical storage, and coupled power–heat systems, we develop systems-based approaches to optimize energy infrastructure and technology portfolios, supporting efficient, resilient, and low-carbon regional energy transitions.",
+        "ja": "再生可能エネルギー技術と未利用エネルギー資源を統合し、持続可能な地域エネルギーシステムを構築するための研究を進めています。新型太陽電池やバイオマスエネルギーなどの導入可能性と課題を、地域のエネルギー需要の変化、産業構造、政策条件を考慮して評価します。また、産業排熱、廃棄物焼却熱、地熱などの未利用熱に着目し、産業・都市共生を通じた熱エネルギーの回収・カスケード利用を探究しています。電力供給、地域熱供給、蓄熱・蓄電、熱電連携システムを統合し、エネルギーインフラと技術構成の最適化を通じて、効率的でレジリエントな脱炭素型地域エネルギーシステムへの転換を支援します。",
+        "zh": "本专题研究如何将可再生能源技术与尚未充分利用的能源资源相结合，构建可持续的区域能源系统。重点评估新型光伏、生物质能源等技术的导入潜力与障碍，分析区域能源需求变化、产业结构及政策条件对技术推广规模与可行性的影响。同时，关注工业余热、垃圾焚烧余热及地热等未利用热能，通过产业与城市共生探索跨部门热能回收与梯级利用。通过整合电力供应、区域供热、蓄热蓄电及热电耦合系统，开发能源基础设施配置与技术组合优化方法，为实现高效率、高韧性、低碳化的区域能源转型提供科学依据。"
       },
 
       "regions": {
