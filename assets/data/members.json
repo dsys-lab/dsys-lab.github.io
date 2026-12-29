@@ -74,6 +74,38 @@
             "ja": "https://ridb.kanazawa-u.ac.jp/public/detail.php?id=11791",
             "zh": "https://ridb.kanazawa-u.ac.jp/public/detail_en.php?id=11791"
           }
+        },
+        {
+          "label": "researchmap",
+          "url": {
+            "en": "https://researchmap.jp/douyi?lang=en",
+            "ja": "https://researchmap.jp/douyi?lang=ja",
+            "zh": "https://researchmap.jp/douyi?lang=en"
+          }
+        },
+        {
+          "label": "ORCiD",
+          "url": {
+            "en": "https://orcid.org/0000-0002-6665-1653",
+            "ja": "https://orcid.org/0000-0002-6665-1653",
+            "zh": "https://orcid.org/0000-0002-6665-1653"
+          }
+        },
+        {
+          "label": "ResearchGate",
+          "url": {
+            "en": "https://www.researchgate.net/profile/Yi-Dou-3",
+            "ja": "https://www.researchgate.net/profile/Yi-Dou-3",
+            "zh": "https://www.researchgate.net/profile/Yi-Dou-3"
+          }
+        },
+        {
+          "label": "KAKEN",
+          "url": {
+            "en": "https://nrid.nii.ac.jp/en/nrid/1000010851107/",
+            "ja": "https://nrid.nii.ac.jp/ja/nrid/1000010851107/",
+            "zh": "https://nrid.nii.ac.jp/en/nrid/1000010851107/"
+          }
         }
       ]
     }
