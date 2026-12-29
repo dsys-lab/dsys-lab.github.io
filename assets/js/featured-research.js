@@ -618,11 +618,6 @@ appendIf(
 
     appendIf(
       content,
-      createRegions(topic)
-    );
-
-    appendIf(
-      content,
       createReadMore(topic)
     );
 
