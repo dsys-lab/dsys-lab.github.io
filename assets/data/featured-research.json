@@ -138,45 +138,42 @@
     {
       "id": "post-disaster-recovery",
       "order": 3,
-      "status": "draft",
+      "status": "published",
 
       "title": {
-        "en": "Post-Disaster Recovery and Reconstruction",
-        "ja": "災害復興と地域再建",
-        "zh": "灾后复兴与区域重建"
+        "en": "Post-Disaster Recovery and Regeneration",
+        "ja": "災害復興と地域再生",
+        "zh": "灾后复兴与区域再生"
       },
 
       "subtitle": {
-        "en": "Understanding recovery processes and regional transformation",
-        "ja": "復興過程と地域変容の解明",
-        "zh": "理解灾后复兴过程与区域转型"
+        "en": "Beyond Reconstruction: Integrating Socioeconomic Recovery, Environmental Regeneration, and Community Well-Being",
+        "ja": "復旧・復興のその先へ：社会経済の再生、環境創生、地域のウェルビーイングを統合する",
+        "zh": "超越灾后重建：融合社会经济复苏、环境再生与社区福祉"
       },
 
       "keywords": {
   "en": [
+    "Great East Japan Earthquake",
     "Fukushima",
-    "Post-Disaster Recovery",
-    "Regional Reconstruction",
-    "4d-GIS"
+    "The Noto Region"
   ],
   "ja": [
-    "福島",
-    "災害復興",
-    "地域再建",
-    "4d-GIS"
+    "東日本大震災",
+    "福島県",
+    "能登地域"
   ],
   "zh": [
-    "福岛",
-    "灾后复兴",
-    "区域重建",
-    "4d-GIS"
+    "东日本大地震",
+    "福岛县",
+    "能登地区"
   ]
 },
 
       "summary": {
-        "en": "",
-        "ja": "",
-        "zh": ""
+        "en": "Post-disaster recovery offers opportunities not only to rebuild damaged communities but also to rethink their long-term sustainability. Drawing on reconstruction and regional energy planning experience in Fukushima's Hamadori region, including district energy systems and industrial waste heat utilization, we investigate how socioeconomic recovery can be integrated with environmental regeneration and low-carbon transitions. Our current research focuses on changes in residents' quality of life, nature-based solutions, and the interactions between community recovery and environmental quality. By identifying transferable lessons from Fukushima and exploring their relevance to other disaster-affected regions, including Noto, we aim to support more resilient, sustainable, and livable communities.",
+        "ja": "災害からの復興は、被災した地域を再建するだけでなく、将来の持続可能な地域社会のあり方を見直す機会でもあります。本研究では、福島県浜通り地域における復興まちづくりや地域エネルギー計画への参画経験を基盤に、地域熱供給システムや産業排熱の有効利用などを通じて、社会経済の復興と環境創生・脱炭素化を両立させる方策を探究してきました。現在は、住民の生活の質の変化、自然を活用した解決策、地域社会の復興と環境の質との関係に重点を置いています。福島で得られた知見を体系化し、能登地域をはじめとする他の被災地域への応用可能性を探ることで、よりレジリエントで持続可能な地域社会の形成を目指します。",
+        "zh": "灾后复兴不仅意味着重建受损的城市与社区，也是重新思考区域长期可持续发展的重要契机。本专题立足于福岛县浜通地区的灾后重建与区域能源规划实践，包括区域能源供应系统设计和工业余热利用等研究，探索如何将社会经济复苏与环境再生、低碳转型有机结合。目前的研究重点转向追踪居民生活品质的变化、探索基于自然的解决方案，以及揭示社区复兴与环境品质之间的相互作用。通过系统总结福岛的经验，并探索其在能登等其他受灾地区的适用性，为建设更具韧性、可持续性和宜居性的灾后社区提供科学依据。"
       },
 
       "regions": {
