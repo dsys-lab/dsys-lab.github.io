@@ -14,29 +14,24 @@
 
 {
   "id": "project-0001",
-
   "category":"technology-policy",
   "type": "funded-project",
   "status": "ongoing",
   "priority": 1,
-
   "title": {
     "en": "Design and Sustainability Assessment of Advanced Circular Resource Systems for Forest-Based Industries Linked with Urban Renewal",
     "ja": "都市更新と連携した森林産業の高度資源循環システム設計と持続可能性評価",
     "zh": "城市更新与森林产业协同发展的高效资源循环系统设计及可持续性评价"
   },
-
   "period": {
     "start": "2026",
     "end": "2028"
   },
-
   "summary": {
     "en": "Connect resource and energy demand arising from urban renewal with sustainable forest resource management, designing more efficient wood biomass resource circulation systems and evaluating their environmental, economic, and social benefits.",
     "ja": "都市更新に伴う資源・エネルギー需要と森林資源の持続可能な利用を結びつけ、効率的な森林バイオマス資源循環システムの設計と、その環境・経済・社会面からの評価を行います。",
     "zh": "探索如何将城市更新产生的资源能源需求与森林资源的可持续利用相结合，设计更加高效的森林生物基资源循环体系，并评估其环境、经济与社会效益。"
   },
-
   "methods": {
     "en": [
       "Systems Modeling",
@@ -54,9 +49,7 @@
       "时空分析"
     ]
   },
-
   "image": "",
-
   "funding": {
     "funder": {
       "en": "Japan Society for the Promotion of Science (JSPS)",
@@ -70,12 +63,68 @@
     },
     "grantNumber": "No.26K15252"
   },
-
   "collaborators": [],
-
   "relatedPublications": [],
+  "links": ["https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26K15252/"]
+},
 
-  "links": ["https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26K15252"]
+{
+  "id": "project-0002",
+  "category":"urban-regional",
+  "type": "funded-project",
+  "status": "completed",
+  "priority": 1,
+  "title": {
+    "en": "Life Cycle Regional Design for Realizing Net Zero Energy Buildings Considering Urban Renewal",
+    "ja": "都市更新を考慮した建築のゼロエネルギー化に向けた地域ライフサイクルデザイン",
+    "zh": "面向建筑部门零能耗化的城市更新与区域生命周期设计"
+  },
+  "period": {
+    "start": "2021",
+    "end": "2024"
+  },
+  "summary": {
+    "en": "Developing an integrated regional life cycle design framework to assess how urban renewal, building technologies, and resource circulation strategies can contribute to building-sector decarbonization.",
+    "ja": "都市更新に伴う建築物の変化を踏まえ、建築技術の導入や資源循環による脱炭素効果を統合的に評価する地域ライフサイクルデザイン手法を開発する。",
+    "zh": "构建综合考虑城市更新、建筑技术应用与资源循环的区域生命周期设计方法，评估不同策略对建筑领域脱碳的贡献。"
+  },
+  "methods": {
+    "en": [
+      "4d-GIS",
+      "Urban Renewal Simulation",
+      "Material Flow Analysis",
+      "Scenario Analysis"
+    ],
+    "ja": [
+      "4d-GIS",
+      "都市更新シミュレーション",
+      "マテリアルフロー分析",
+      "シナリオ分析"
+    ],
+    "zh": [
+      "4d-GIS",
+      "城市更新模拟",
+      "物质流分析",
+      "情景分析"
+    ]
+  },
+  "image": "",
+  "funding": {
+    "funder": {
+      "en": "Japan Society for the Promotion of Science (JSPS)",
+      "ja": "日本学術振興会（JSPS）",
+      "zh": "日本学术振兴会（JSPS）"
+    },
+    "program": {
+      "en": "Grant-in-Aid for Early-Career Scientists",
+      "ja": "科学研究費助成事業（若手研究）",
+      "zh": "科学研究费资助项目（青年研究）"
+    },
+    "grantNumber": "No.21K14276"
+  },
+  "collaborators": [],
+  "relatedPublications": [],
+  "links": ["https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-21K14276/"]
 }
     
   ]
