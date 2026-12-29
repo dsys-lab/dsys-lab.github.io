@@ -228,6 +228,33 @@
     return wrapper;
   }
 
+/* -------------------------------------------------------
+   Keywords
+   ------------------------------------------------------- */
+
+function createKeywords(topic) {
+  const keywords = localizedArray(topic.keywords);
+
+  if (!keywords.length) return null;
+
+  const wrapper = createElement(
+    "div",
+    "featured-research-keywords"
+  );
+
+  keywords.forEach(keyword => {
+    wrapper.appendChild(
+      createElement(
+        "span",
+        "featured-research-keyword",
+        keyword
+      )
+    );
+  });
+
+  return wrapper;
+}
+   
   /* -------------------------------------------------------
      Research regions
      ------------------------------------------------------- */
@@ -572,6 +599,11 @@
       );
     }
 
+appendIf(
+  content,
+  createKeywords(topic)
+);
+     
     const summary = localized(topic.summary);
 
     if (summary) {
