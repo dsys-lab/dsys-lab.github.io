@@ -125,6 +125,68 @@
   "collaborators": [],
   "relatedPublications": [],
   "links": ["https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-21K14276/"]
+},
+
+{
+  "id": "project-0003",
+  "category":"circular-systems",
+  "type": "funded-project",
+  "status": "completed",
+  "priority": 1,
+  "title": {
+    "en": "Spatial Planning and Assessment for Waste-energy-based Regional Heat Exchange Networks",
+    "ja": "未利用熱を中心とした広域熱交換ネットワークの空間計画と評価",
+    "zh": "基于未利用热资源的区域热交换网络空间规划与评价"
+  },
+  "period": {
+    "start": "2019",
+    "end": "2021"
+  },
+  "summary": {
+    "en": "Developing an integrated spatial planning and assessment framework to optimize regional heat exchange networks using untapped heat resources, considering energy supply-demand matching, environmental benefits, and economic feasibility.",
+    "ja": "未利用熱の有効活用に向けて、地域の熱需給マッチング、環境効果、経済性を統合的に考慮した広域熱交換ネットワークの空間計画・評価手法を開発する。",
+    "zh": "开发综合考虑区域热能供需匹配、环境效益与经济可行性的空间规划与评价方法，促进未利用热资源的有效利用及区域热交换网络的优化配置。"
+  },
+  "methods": {
+    "en": [
+      "GIS",
+      "Spatial Analysis",
+      "Energy Supply-Demand Matching",
+      "Network Optimization",
+      "Environmental and Economic Assessment"
+    ],
+    "ja": [
+      "GIS",
+      "空間分析",
+      "エネルギー需給マッチング",
+      "ネットワーク最適化",
+      "環境・経済性評価"
+    ],
+    "zh": [
+      "GIS",
+      "空间分析",
+      "能源供需匹配",
+      "网络优化",
+      "环境与经济评价"
+    ]
+  },
+  "image": "",
+  "funding": {
+    "funder": {
+      "en": "Japan Society for the Promotion of Science (JSPS)",
+      "ja": "日本学術振興会（JSPS）",
+      "zh": "日本学术振兴会（JSPS）"
+    },
+    "program": {
+      "en": "Grant-in-Aid for Research Activity Start-up",
+      "ja": "科学研究費助成事業（研究活動スタート支援）",
+      "zh": "科学研究费资助项目（研究活动启动支持）"
+    },
+    "grantNumber": "No.19K23530"
+  },
+  "collaborators": [],
+  "relatedPublications": [],
+  "links": ["https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-19K23530/"]
 }
     
   ]
