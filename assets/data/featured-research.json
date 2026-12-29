@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+
+  "settings": {
+    "showEmptyMessage": true,
+    "emptyMessage": {
+      "en": "Featured research topics will be introduced progressively.",
+      "ja": "主な研究テーマについて、準備が整い次第ご紹介します。",
+      "zh": "代表性研究专题将在整理完成后陆续发布。"
+    }
+  },
+
+  "topics": [
+    {
+      "id": "metropolitan-dynamics",
+      "order": 1,
+      "status": "draft",
+
+      "title": {
+        "en": "Metropolitan Development and Dynamics",
+        "ja": "大都市圏の発展と動態",
+        "zh": "大城市群发展与动态"
+      },
+
+      "subtitle": {
+        "en": "Understanding long-term metropolitan transformation",
+        "ja": "大都市圏の長期的な変容を理解する",
+        "zh": "理解大城市群的长期发展与演变"
+      },
+
+      "summary": {
+        "en": "",
+        "ja": "",
+        "zh": ""
+      },
+
+      "regions": {
+        "en": [
+          "Tokyo Metropolitan Area",
+          "Shanghai Metropolitan Area"
+        ],
+        "ja": [
+          "東京都市圏",
+          "上海大都市圏"
+        ],
+        "zh": [
+          "东京都市圈",
+          "上海大都市圈"
+        ]
+      },
+
+      "image": "",
+
+      "detail": null,
+
+      "relatedPublications": [],
+
+      "relatedProjects": []
+    },
+
+    {
+      "id": "shrinking-cities",
+      "order": 2,
+      "status": "draft",
+
+      "title": {
+        "en": "Shrinking City Management",
+        "ja": "縮小都市のマネジメント",
+        "zh": "收缩型城市管理"
+      },
+
+      "subtitle": {
+        "en": "Managing urban transitions under population decline",
+        "ja": "人口減少下における都市の転換と管理",
+        "zh": "人口减少背景下的城市转型与管理"
+      },
+
+      "summary": {
+        "en": "",
+        "ja": "",
+        "zh": ""
+      },
+
+      "regions": {
+        "en": [
+          "Kitakyushu, Japan"
+        ],
+        "ja": [
+          "北九州市"
+        ],
+        "zh": [
+          "日本北九州市"
+        ]
+      },
+
+      "image": "",
+
+      "detail": null,
+
+      "relatedPublications": [],
+
+      "relatedProjects": []
+    },
+
+    {
+      "id": "post-disaster-recovery",
+      "order": 3,
+      "status": "draft",
+
+      "title": {
+        "en": "Post-Disaster Recovery and Reconstruction",
+        "ja": "災害復興と地域再建",
+        "zh": "灾后复兴与区域重建"
+      },
+
+      "subtitle": {
+        "en": "Understanding recovery processes and regional transformation",
+        "ja": "復興過程と地域変容の解明",
+        "zh": "理解灾后复兴过程与区域转型"
+      },
+
+      "summary": {
+        "en": "",
+        "ja": "",
+        "zh": ""
+      },
+
+      "regions": {
+        "en": [
+          "Coastal Fukushima, Japan"
+        ],
+        "ja": [
+          "福島県沿岸部"
+        ],
+        "zh": [
+          "日本福岛县沿岸地区"
+        ]
+      },
+
+      "image": "",
+
+      "detail": null,
+
+      "relatedPublications": [],
+
+      "relatedProjects": []
+    },
+
+    {
+      "id": "renewable-unused-energy",
+      "order": 4,
+      "status": "draft",
+
+      "title": {
+        "en": "Renewable and Unused Energy Utilization",
+        "ja": "再生可能・未利用エネルギーの活用",
+        "zh": "可再生能源与未利用能源利用"
+      },
+
+      "subtitle": {
+        "en": "Exploring regional energy circulation and unused heat recovery",
+        "ja": "地域エネルギー循環と未利用熱の有効活用",
+        "zh": "探索区域能源循环与未利用热回收利用"
+      },
+
+      "summary": {
+        "en": "",
+        "ja": "",
+        "zh": ""
+      },
+
+      "regions": {
+        "en": [
+          "Shinchi, Fukushima",
+          "Tokyo Metropolitan Area"
+        ],
+        "ja": [
+          "福島県新地町",
+          "東京都市圏"
+        ],
+        "zh": [
+          "福岛县新地町",
+          "东京都市圈"
+        ]
+      },
+
+      "image": "",
+
+      "detail": null,
+
+      "relatedPublications": [],
+
+      "relatedProjects": []
+    },
+
+    {
+      "id": "circular-economy-strategy",
+      "order": 5,
+      "status": "draft",
+
+      "title": {
+        "en": "Circular Economy Strategies",
+        "ja": "循環経済戦略",
+        "zh": "循环经济战略"
+      },
+
+      "subtitle": {
+        "en": "Designing circular resource and energy systems",
+        "ja": "資源・エネルギー循環システムの設計",
+        "zh": "设计资源与能源循环系统"
+      },
+
+      "summary": {
+        "en": "",
+        "ja": "",
+        "zh": ""
+      },
+
+      "regions": {
+        "en": [],
+        "ja": [],
+        "zh": []
+      },
+
+      "image": "",
+
+      "detail": null,
+
+      "relatedPublications": [],
+
+      "relatedProjects": []
+    },
+
+    {
+      "id": "emerging-technology-assessment",
+      "order": 6,
+      "status": "draft",
+
+      "title": {
+        "en": "Emerging Technology Assessment",
+        "ja": "新興技術の評価",
+        "zh": "新兴技术评价"
+      },
+
+      "subtitle": {
+        "en": "Assessing innovative technologies for sustainable transitions",
+        "ja": "持続可能な転換に向けた新興技術の評価",
+        "zh": "评价新兴技术对可持续转型的作用"
+      },
+
+      "summary": {
+        "en": "",
+        "ja": "",
+        "zh": ""
+      },
+
+      "regions": {
+        "en": [],
+        "ja": [],
+        "zh": []
+      },
+
+      "image": "",
+
+      "detail": null,
+
+      "relatedPublications": [],
+
+      "relatedProjects": []
+    }
+  ]
+}
