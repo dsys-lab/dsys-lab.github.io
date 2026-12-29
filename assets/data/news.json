@@ -54,6 +54,24 @@
       },
       "image": "assets/images/news/announcements-0002.jpg",
       "url": ""
+    },
+
+      {
+      "id": "news-0004",
+      "date": "2026-12-18",
+      "category": "announcements",
+      "title": {
+        "en": "Prospective Students Welcome to Apply to the School of Smart Technology and Innovation!",
+        "ja": "融合学域スマート創成学類への進学を歓迎します！",
+        "zh": "欢迎报考金泽大学融合学域智能创成学类！"
+      },
+      "summary": {
+        "en": "Kanazawa University's College of Transdisciplinary Sciences for Innovation will hold an online undergraduate admissions information session on January 19, 2027. The session will introduce the College's academic programs, educational features, and admission procedures. DSYS Lab warmly welcomes prospective students interested in interdisciplinary research, data science, and sustainability to apply to the School of Smart Technology and Innovation. We look forward to exploring new possibilities for social innovation and sustainable development together.",
+        "ja": "2027年1月19日（火）に、金沢大学融合学域の各学類を対象としたオンライン入試説明会が開催されます。各学類の教育の特色や学びの内容、入学試験に関する情報を知る機会です。DSYS Labでは、学際的な研究、データ科学、持続可能な社会づくりに関心のある皆さんのスマート創成学類への進学を歓迎します。皆さんとともに新たな可能性を探究できることを楽しみにしています。",
+        "zh": "金泽大学融合学域将于2027年1月19日举办本科入学考试线上说明会，为有意报考的学生介绍各学类的教育特色、学习内容及入学考试相关信息。DSYS Lab 欢迎对跨学科研究、数据科学与可持续发展感兴趣的同学报考融合学域智能创成学类（スマート創成学類），期待未来与你们共同探索社会创新与可持续发展的新可能。"
+      },
+      "image": "assets/images/news/announcements-0003.jpg",
+      "url": "https://innov.w3.kanazawa-u.ac.jp/news/2027examguidance/"
     }
     
   ]
