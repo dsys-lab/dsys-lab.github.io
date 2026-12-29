@@ -72,6 +72,24 @@
       },
       "image": "assets/images/news/announcements-0003.jpg",
       "url": "https://innov.w3.kanazawa-u.ac.jp/news/2027examguidance/"
+    },
+
+     {
+      "id": "news-0005",
+      "date": "2026-11-25",
+      "category": "announcements",
+      "title": {
+        "en": "Applications Welcome for Master's and Doctoral Programs (October 2027 Entry)!",
+        "ja": "2027年10月入学の大学院生を募集しています！",
+        "zh": "欢迎报考2027年10月入学的硕士及博士课程！"
+      },
+      "summary": {
+        "en": "DSYS Lab welcomes prospective students interested in interdisciplinary research, data science, and sustainability to apply for the Master's and Doctoral Programs in the Division of Transdisciplinary Sciences, Graduate School of Frontier Science Initiative, Kanazawa University, for October 2027 admission. Applicants interested in joining our laboratory should carefully review the official application guidelines and contact the PI preferably at least three weeks before the application deadline. Prospective research students (non-degree) should contact the PI at least two months before their intended enrollment date if residing in Japan, or four months in advance if residing overseas.",
+        "ja": "DSYS Labでは、学際的研究、データ科学、持続可能な社会づくりに関心のある皆さんの、金沢大学大学院新学術創成研究科総合知創出科学専攻（令和9年10月期入学、博士前期・後期課程）への出願を歓迎します。本研究室への配属を希望する方は、必ず募集要項をよく確認し、出願締切日の少なくとも3週間前を目安に研究室PIへご連絡ください。また、留学生が研究生としての受入れを希望する方は、入学希望日の2か月以上前（国内在住者）または4か月以上前（海外在住者）にご連絡ください。",
+        "zh": "DSYS Lab 欢迎有志于跨学科研究、数据科学及可持续发展的同学报考金泽大学新学术创成研究科综合知创出科学专攻2027年10月入学的博士前期课程（硕士）及博士后期课程（博士）。有意加入本研究室的申请者，请仔细阅读官方招生简章，并尽量在申请材料提交截止日期至少3周前联系研究室PI。希望以研究生（Kenkyusei）身份入学的留学生，请比期望入学日期至少提前2个月（居住日本）或4个月（居住海外）联系PI。"
+      },
+      "image": "assets/images/news/announcements-0001.jpg",
+      "url": "https://gsinfiniti.w3.kanazawa-u.ac.jp/examinee/"
     }
     
   ]
