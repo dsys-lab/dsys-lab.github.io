@@ -30,18 +30,18 @@
       
       "keywords": {
   "en": [
-    "Tokyo",
-    "Shanghai",
+    "Tokyo Metropolitan Area",
+    "Shanghai City",
     "Greater Bay Area"
   ],
   "ja": [
-    "東京",
-    "上海",
+    "東京都市圏",
+    "上海都市圏",
     "粤港澳大湾区"
   ],
   "zh": [
-    "东京",
-    "上海",
+    "东京都市圈",
+    "上海城市圈",
     "粤港澳大湾区"
   ]
 },
@@ -79,45 +79,39 @@
     {
       "id": "shrinking-cities",
       "order": 2,
-      "status": "draft",
+      "status": "published",
 
       "title": {
-        "en": "Shrinking City Management",
-        "ja": "縮小都市のマネジメント",
-        "zh": "收缩型城市管理"
+        "en": "Smart Shrinkage and Urban Regeneration",
+        "ja": "人口減少時代の都市再編とスマートシュリンケージ",
+        "zh": "人口收缩时代的城市重构与智慧收缩"
       },
 
       "subtitle": {
-        "en": "Managing urban transitions under population decline",
-        "ja": "人口減少下における都市の転換と管理",
-        "zh": "人口减少背景下的城市转型与管理"
+        "en": "From Urban Expansion to Smart Shrinkage: Predicting Urban Change and Redesigning Cities for a Smaller Population",
+        "ja": "都市の拡大からスマートシュリンケージへ：都市変容の予測に基づく人口減少時代の空間再編",
+        "zh": "从城市扩张到智慧收缩：预测城市演变，重构适应人口减少的城市空间"
       },
 
       "keywords": {
   "en": [
-    "Fukushima",
-    "Post-Disaster Recovery",
-    "Regional Reconstruction",
-    "4d-GIS"
+    "Kitakyushu",
+    "The Noto Region"
   ],
   "ja": [
-    "福島",
-    "災害復興",
-    "地域再建",
-    "4d-GIS"
+    "北九州市",
+    "能登地域"
   ],
   "zh": [
-    "福岛",
-    "灾后复兴",
-    "区域重建",
-    "4d-GIS"
+    "北九州市",
+    "能登地区"
   ]
 },
 
       "summary": {
-        "en": "",
-        "ja": "",
-        "zh": ""
+        "en": "Many Japanese cities face population decline and rapid aging, while their built-up areas and infrastructure remain shaped by decades of urban expansion. We investigate how cities can transition toward smart shrinkage through evidence-based spatial restructuring. By analyzing building renewal and urban transformation patterns, we develop simulation approaches to anticipate vacant housing, guide future building distributions, and support adaptive land-use planning. Our research integrates disaster risk reduction, employment accessibility, quality of life, infrastructure management costs, and carbon neutrality into urban planning and sustainability assessment. Rather than simply reducing urban size, we seek strategies that maintain livability, improve spatial efficiency, and sustain long-term urban resilience under demographic decline.",
+        "ja": "日本の多くの都市では、人口減少と急速な高齢化が進む一方、かつての都市拡大期に形成された市街地やインフラが維持されています。本研究では、人口減少に適応したスマートシュリンケージの実現に向けて、科学的根拠に基づく都市空間の再編戦略を探究します。建築物の更新や都市変容のパターンを分析し、空き家の発生予測、将来の建築物分布の誘導、適応的な土地利用計画を支援するシミュレーション手法を開発します。防災・減災、雇用機会へのアクセス、生活の質、インフラの維持管理費用、カーボンニュートラルを総合的に考慮し、単なる市街地の縮小ではなく、人口減少下でも暮らしやすさと都市の持続可能性を維持・向上させる都市再編のあり方を研究しています。",
+        "zh": "日本众多城市正面临持续人口流失与快速老龄化，而建成区与基础设施仍保留着过去城市扩张时期形成的空间格局。本专题探索如何通过科学依据支撑的城市空间重构，实现适应人口收缩的智慧收缩战略。通过分析建筑更新与城市演变规律，开发模拟工具，预测空置住宅的产生，引导未来建筑空间分布，并支持适应性土地利用规划。研究综合考虑防灾减灾、就业机会可达性、居民生活品质、基础设施维护成本及碳中和目标，探索超越简单缩减城市规模的空间优化策略，使城市在人口持续下降的背景下，仍能保持良好的宜居性、空间效率与长期可持续发展能力。"
       },
 
       "regions": {
