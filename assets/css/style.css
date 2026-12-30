@@ -4047,3 +4047,9 @@ html[lang="zh-CN"] body {
     font-size: 19px;
   }
 }
+
+/* DSYS Lab project participation role */
+.project-role { display: inline-block; padding: 4px 10px; border-radius: 5px; font-size: 12px; font-weight: 700; line-height: 1.5; background: #edf3f6; color: #425d6b; }
+.project-role-principal_investigator { background: #e4f4f2; color: #126d69; }
+.project-role-co_investigator { background: #eaf0f8; color: #355b83; }
+.project-role-research_collaborator { background: #f1f3f5; color: #56616b; }
