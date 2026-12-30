@@ -3855,3 +3855,108 @@ html[lang="zh-CN"] body {
   font-weight: 600;
   line-height: 1.5;
 }
+
+/* ==========================================
+   Research - Collaboration & Impact
+   ========================================== */
+
+.collaboration-section {
+  padding: 72px 0 88px;
+  background: #f5f8fa;
+}
+
+.collaboration-heading {
+  margin-bottom: 34px;
+}
+
+.collaboration-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.collaboration-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 30px 26px;
+  background: #ffffff;
+  border: 1px solid #dce6eb;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(9, 32, 53, 0.04);
+}
+
+.collaboration-category {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 16px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #e8f3f6;
+  color: #146d7c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.collaboration-card h3 {
+  margin: 0 0 16px;
+  color: #092035;
+  font-size: clamp(19px, 2vw, 23px);
+  line-height: 1.45;
+}
+
+.collaboration-card p {
+  margin: 0 0 26px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.collaboration-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 11px 17px;
+  border-radius: 6px;
+  background: #16899b;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.collaboration-button:hover {
+  background: #0e6676;
+  color: #ffffff;
+}
+
+.collaboration-button:focus-visible {
+  outline: 3px solid #3a8fb7;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .collaboration-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .collaboration-section {
+    padding: 48px 0 64px;
+  }
+
+  .collaboration-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .collaboration-card {
+    padding: 26px 22px;
+  }
+}
