@@ -4053,3 +4053,33 @@ html[lang="zh-CN"] body {
 .project-role-principal_investigator { background: #e4f4f2; color: #126d69; }
 .project-role-co_investigator { background: #eaf0f8; color: #355b83; }
 .project-role-research_collaborator { background: #f1f3f5; color: #56616b; }
+
+/* ==========================================
+   Contact - Google Maps Link
+   ========================================== */
+
+.contact-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: 1px solid var(--teal, #16899b);
+  border-radius: 6px;
+  color: var(--teal, #16899b);
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.contact-map-link:hover {
+  background: #eef8fa;
+  color: #0e6676;
+}
+
+.contact-map-link:focus-visible {
+  outline: 3px solid #3a8fb7;
+  outline-offset: 3px;
+}
