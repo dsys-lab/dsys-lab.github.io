@@ -191,6 +191,120 @@
         "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-19K23530/"
       ],
             "role": "principal_investigator"
+    },
+        {
+      "id": "project-0004",
+      "category": "technology-policy",
+      "type": "funded-project",
+      "status": "completed",
+      "priority": 1,
+      "title": {
+        "en": "Feasibility of Realizing a Circular Economy for Automotive Batteries",
+        "ja": "車両駆動用バッテリーのサーキュラーエコノミー実現可能性",
+        "zh": "车用动力电池循环经济的实现可行性研究"
+      },
+      "period": {
+        "start": "2025",
+        "end": "2025"
+      },
+      "summary": {
+        "en": "Assessing the feasibility and environmental and economic impacts of establishing circular material systems for automotive lithium-ion batteries in Japan by integrating dynamic material flow analysis, prospective life cycle assessment, and cost analysis.",
+        "ja": "動的マテリアルフロー分析、プロスペクティブライフサイクルアセスメント、コスト分析を統合し、日本における車載用リチウムイオン電池の資源循環システムの実現可能性と環境・経済影響を評価する。",
+        "zh": "综合运用动态物质流分析、前瞻性生命周期评价与成本分析，评估日本构建车用锂离子电池关键材料循环系统的可行性及其环境与经济影响。"
+      },
+      "methods": {
+        "en": [
+          "Dynamic Material Flow Analysis",
+          "Prospective Life-Cycle Assessment",
+          "Scenario Analysis"
+        ],
+        "ja": [
+          "動的マテリアルフロー分析",
+          "プロスペクティブライフサイクルアセスメント",
+          "シナリオ分析"
+        ],
+        "zh": [
+          "动态物质流分析",
+          "前瞻性生命周期评价",
+          "情景分析"
+        ]
+      },
+      "image": "",
+      "funding": {
+        "funder": {
+          "en": "Industry Partner",
+          "ja": "共同研究先企業",
+          "zh": "企业合作方"
+        },
+        "program": {
+          "en": "Industry–University Joint Research",
+          "ja": "産学共同研究",
+          "zh": "产学共同研究"
+        },
+        "grantNumber": ""
+      },
+      "collaborators": [],
+      "relatedPublications": [],
+      "links": [
+        ""
+      ],
+            "role": "co_investigator"
+    },
+            {
+      "id": "project-0005",
+      "category": "technology-policy",
+      "type": "funded-project",
+      "status": "completed",
+      "priority": 1,
+      "title": {
+        "en": "Modeling of Resource Circulation for Automotive Batteries",
+        "ja": "車両駆動用バッテリーに関する資源循環のモデリング",
+        "zh": "车用动力电池资源循环系统建模研究"
+      },
+      "period": {
+        "start": "2024",
+        "end": "2024"
+      },
+      "summary": {
+        "en": "Developing a dynamic material flow model for critical materials in automotive lithium-ion batteries to assess long-term changes in material circularity under alternative technological and policy scenarios.",
+        "ja": "動的マテリアルフロー分析に基づき、車載用リチウムイオン電池の重要資源の循環モデルを構築し、技術・政策シナリオに応じた資源循環率の長期的な変化を評価する。",
+        "zh": "基于动态物质流分析构建车用锂离子电池关键材料循环模型，评估不同技术与政策情景下资源循环率的长期变化。"
+      },
+      "methods": {
+        "en": [
+          "Dynamic Material Flow Analysis",
+          "Scenario Analysis"
+        ],
+        "ja": [
+          "動的マテリアルフロー分析",
+          "シナリオ分析"
+        ],
+        "zh": [
+          "动态物质流分析",
+          "情景分析"
+        ]
+      },
+      "image": "",
+      "funding": {
+        "funder": {
+          "en": "Industry Partner",
+          "ja": "共同研究先企業",
+          "zh": "企业合作方"
+        },
+        "program": {
+          "en": "Industry–University Joint Research",
+          "ja": "産学共同研究",
+          "zh": "产学共同研究"
+        },
+        "grantNumber": ""
+      },
+      "collaborators": [],
+      "relatedPublications": [],
+      "links": [
+        ""
+      ],
+            "role": "co_investigator"
     }
+    
   ]
 }
