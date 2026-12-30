@@ -125,7 +125,8 @@
       "relatedPublications": [],
       "links": [
         "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-21K14276/"
-      ]
+      ],
+            "role": "principal_investigator"
     },
     {
       "id": "project-0003",
@@ -188,7 +189,8 @@
       "relatedPublications": [],
       "links": [
         "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-19K23530/"
-      ]
+      ],
+            "role": "principal_investigator"
     }
   ]
 }
