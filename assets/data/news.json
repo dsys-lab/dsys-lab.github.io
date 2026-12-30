@@ -71,7 +71,12 @@
         "zh": "金泽大学融合学域将于2027年1月19日举办本科入学考试线上说明会，为有意报考的学生介绍各学类的教育特色、学习内容及入学考试相关信息。DSYS Lab 欢迎对跨学科研究、数据科学与可持续发展感兴趣的同学报考融合学域智能创成学类（スマート創成学類），期待未来与你们共同探索社会创新与可持续发展的新可能。"
       },
       "image": "assets/images/news/announcements-0003.jpg",
-      "url": "https://innov.w3.kanazawa-u.ac.jp/news/2027examguidance/"
+      "url": "https://innov.w3.kanazawa-u.ac.jp/news/2027examguidance/",
+        "pin": {
+        "enabled": true,
+        "until": "2027-01-19",
+        "homepage": true
+      }
     },
 
      {
@@ -89,7 +94,12 @@
         "zh": "DSYS Lab 欢迎有志于跨学科研究、数据科学及可持续发展的同学报考金泽大学新学术创成研究科综合知创出科学专攻2027年10月入学的博士前期课程（硕士）及博士后期课程（博士）。有意加入本研究室的申请者，请仔细阅读官方招生简章，并尽量在申请材料提交截止日期至少3周前联系研究室PI。希望以研究生（Kenkyusei）身份入学的留学生，请比期望入学日期至少提前2个月（居住日本）或4个月（居住海外）联系PI。"
       },
       "image": "assets/images/news/announcements-0001.jpg",
-      "url": "https://gsinfiniti.w3.kanazawa-u.ac.jp/examinee/"
+      "url": "https://gsinfiniti.w3.kanazawa-u.ac.jp/examinee/",
+        "pin": {
+        "enabled": true,
+        "until": "2027-06-11",
+        "homepage": true
+      }       
     }
     
   ]
