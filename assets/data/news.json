@@ -121,7 +121,7 @@
         "pin": {
         "enabled": true,
         "until": "2027-01-31",
-        "homepage": true
+        "homepage": false
       }       
     }
     
