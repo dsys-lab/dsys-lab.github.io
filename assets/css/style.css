@@ -3980,3 +3980,17 @@ html[lang="zh-CN"] body {
 .home-announcements-list a:hover, .home-announcements-more:hover { text-decoration: underline; }
 .home-announcements-more { color: #146d7c; font-size: 13px; font-weight: 700; text-decoration: none; }
 @media (max-width: 600px) { .home-announcements-list li { display: block; } .home-announcements-list time { display: block; margin-bottom: 5px; } }
+
+/* Shared DSYS Lab logo: header and footer */
+.brand { flex-direction: row; align-items: center; gap: 10px; }
+.brand-logo { display: block; width: 44px; height: 44px; object-fit: contain; flex-shrink: 0; }
+.brand-text { display: flex; flex-direction: column; min-width: 0; }
+.brand .brand-text strong { display: block; }
+.brand .brand-text span { display: block; }
+.footer-brand { display: flex; align-items: center; gap: 12px; }
+.footer-brand-logo { display: block; width: 36px; height: 36px; object-fit: contain; border-radius: 50%; background: white; }
+@media (max-width: 480px) {
+  .brand-logo { width: 34px; height: 34px; }
+  .brand .brand-text span { display: none; }
+  .brand .brand-text strong { font-size: 21px; }
+}
