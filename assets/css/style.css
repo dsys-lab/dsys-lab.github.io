@@ -3994,3 +3994,56 @@ html[lang="zh-CN"] body {
   .brand .brand-text span { display: none; }
   .brand .brand-text strong { font-size: 21px; }
 }
+
+/* ==========================================
+   DSYS Lab - Mobile Logo Fix
+   ========================================== */
+
+@media (max-width: 900px) {
+
+  .brand {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 9px;
+    flex-shrink: 0;
+  }
+
+  .brand-logo {
+    display: block !important;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  .brand-text {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .brand-text strong {
+    display: block;
+    font-size: 21px;
+    white-space: nowrap;
+  }
+
+  .brand-text span {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .brand-logo {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+  }
+
+  .brand-text strong {
+    font-size: 19px;
+  }
+}
