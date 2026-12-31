@@ -4157,3 +4157,26 @@ html[lang="zh-CN"] body {
 /* Lab Life: backcasting visual */
 .lab-backcasting-figure { margin: 1.5rem auto 2rem; max-width: 900px; }
 .lab-backcasting-figure img { display: block; width: 100%; height: auto; border-radius: 14px; }
+
+/* Lab Life: Backcasting illustration */
+.lab-backcasting-figure {
+  width: 100%;
+  max-width: 760px;
+  margin: 24px auto 32px;
+  padding: 0;
+}
+
+.lab-backcasting-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .lab-backcasting-figure {
+    max-width: 100%;
+    margin: 20px auto 28px;
+  }
+}
