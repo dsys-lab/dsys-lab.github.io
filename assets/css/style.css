@@ -4192,3 +4192,23 @@ html[lang="zh-CN"] body {
 .lab-photo-pair img{width:100%;aspect-ratio:3/2;object-fit:cover}
 @media(max-width:640px){.lab-photo-pair{grid-template-columns:1fr;gap:14px}.lab-photo{margin-top:18px}}
 
+/* Lab Life: secondary images */
+#lab-4 .lab-research-photo {
+  width: 100%;
+  max-width: 420px;
+  margin: 20px auto;
+}
+
+#lab-5 .lab-room-photo {
+  width: 100%;
+  max-width: 480px;
+  margin: 20px auto;
+}
+
+#lab-4 .lab-research-photo img,
+#lab-5 .lab-room-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
