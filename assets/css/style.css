@@ -4180,3 +4180,15 @@ html[lang="zh-CN"] body {
     margin: 20px auto 28px;
   }
 }
+
+/* Append to assets/css/style.css */
+#lab-2 .lab-backcasting-figure{width:100%;max-width:760px;min-width:0;margin:24px auto 32px;padding:0}
+#lab-2 .lab-backcasting-figure img{display:block;width:100%;max-width:100%;height:auto;border-radius:12px}
+.lab-photo{margin:24px auto 0;max-width:850px;min-width:0}
+.lab-photo img{display:block;width:100%;max-width:100%;height:auto;border-radius:12px}
+.lab-research-photo{max-width:740px}.lab-room-photo{max-width:780px}
+.lab-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0}
+.lab-photo-pair .lab-photo{margin:0;max-width:none}
+.lab-photo-pair img{width:100%;aspect-ratio:3/2;object-fit:cover}
+@media(max-width:640px){.lab-photo-pair{grid-template-columns:1fr;gap:14px}.lab-photo{margin-top:18px}}
+
