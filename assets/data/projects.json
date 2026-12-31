@@ -304,7 +304,69 @@
         ""
       ],
             "role": "co_investigator"
-    }
+    },
+    
+            {
+      "id": "project-0006",
+      "category": "circular-systems",
+      "type": "funded-project",
+      "status": "completed",
+      "priority": 1,
+      "title": {
+        "en": "Development of Planning and Assessment Models for Environmental Growth Hubs through Regional Inventory Analysis",
+        "ja": "地域インベントリ解析による環境成長拠点の計画と評価モデルの開発",
+        "zh": "基于区域清单分析的环境增长示范区规划与评价模型开发"
+      },
+      "period": {
+        "start": "2014",
+        "end": "2016"
+      },
+      "summary": {
+        "en": "Developing process models for regional energy and resource management to assess integrated energy supply-demand systems and support low-carbon regional planning through industrial–urban collaboration.",
+        "ja": "産業と都市の連携による地域エネルギー需給の統合的管理・評価モデルを開発し、地域資源の有効活用と低炭素型地域計画を支援する。",
+        "zh": "开发基于产业与城市协同的区域能源资源管理模型，综合评价区域能源供需系统，为资源高效利用与低碳区域规划提供支持。"
+      },
+      "methods": {
+        "en": [
+          "GIS",
+          "Energy System Modeling",
+          "Scenario Analysis",
+          "Environmental and Economic Assessment"          
+        ],
+        "ja": [
+          "GIS",
+          "エネルギーシステムモデリング",
+          "シナリオ分析",
+          "環境・経済性評価"          
+        ],
+        "zh": [
+          "地理信息系统",
+          "能源系统建模",
+          "情景分析",
+          "环境与经济评价"          
+        ]
+      },
+      "image": "",
+      "funding": {
+        "funder": {
+          "en": "Ministry of the Environment, Japan (MOEJ)",
+          "ja": "環境省",
+          "zh": "日本环境省"
+        },
+        "program": {
+          "en": "Environment Research and Technology Development Fund – Environmental Problem-Solving Research",
+          "ja": "環境研究総合推進費（環境問題対応型研究）",
+          "zh": "环境研究综合推进费（环境问题应对型研究）"
+        },
+        "grantNumber": "2-1404"
+      },
+      "collaborators": [],
+      "relatedPublications": [],
+      "links": [
+        "https://www.erca.go.jp/suishinhi/seika/db/pdf/end_houkoku/2-1404.pdf"
+      ],
+            "role": "research_collaborator"
+    }    
     
   ]
 }
