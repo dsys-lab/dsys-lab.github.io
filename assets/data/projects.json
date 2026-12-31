@@ -366,7 +366,69 @@
         "https://www.erca.go.jp/suishinhi/seika/db/pdf/end_houkoku/2-1404.pdf"
       ],
             "role": "research_collaborator"
-    }    
+    },
+
+     {
+      "id": "project-0007",
+      "category": "technology-policy",
+      "type": "funded-project",
+      "status": "completed",
+      "priority": 1,
+      "title": {
+        "en": "Development of an Integrated Circular Production System through Product Life Cycle Management and Innovative Dismantling Technologies",
+        "ja": "製品ライフサイクル管理とそれを支える革新的解体技術開発による統合循環生産システムの構築",
+        "zh": "基于产品生命周期管理与创新拆解技术的综合循环生产系统构建"
+      },
+      "period": {
+        "start": "2014",
+        "end": "2016"
+      },
+      "summary": {
+        "en": "Developing prospective life cycle assessment methods to evaluate the environmental benefits and resource recovery potential of high-voltage pulsed discharge technologies for recycling photovoltaic panels and lithium-ion batteries.",
+        "ja": "太陽光パネルおよびリチウムイオン電池のリサイクルに向けて、高電圧パルス放電による高度解体技術の環境負荷低減効果と資源回収ポテンシャルを評価する将来志向型LCA手法を開発する。",
+        "zh": "构建前瞻性生命周期评价方法，评估高压脉冲放电精细拆解技术应用于废旧光伏组件与锂离子电池回收时的环境效益及资源回收潜力。"
+      },
+      "methods": {
+        "en": [
+          "Prospective LCA",
+          "Process Modeling",
+          "Technology Assessment",
+          "Scenario Analysis"          
+        ],
+        "ja": [
+          "プロスペクティブLCA",
+          "プロセスモデリング",
+          "技術評価",
+          "シナリオ分析"          
+        ],
+        "zh": [
+          "前瞻性生命周期评价",
+          "过程建模",
+          "技术评价",
+          "情景分析"          
+        ]
+      },
+      "image": "",
+      "funding": {
+        "funder": {
+          "en": "Japan Science and Technology Agency (JST)",
+          "ja": "科学技術振興機構（JST）",
+          "zh": "日本科学技术振兴机构（JST）"
+        },
+        "program": {
+          "en": "Future Society Creation Program – Exploratory Research with Acceleration (Sustainable Society)",
+          "ja": "未来社会創造事業（探索加速型「持続可能な社会の実現」領域）",
+          "zh": "未来社会创造事业（探索加速型·可持续社会实现领域）"
+        },
+        "grantNumber": "JPMJMI19C7"
+      },
+      "collaborators": [],
+      "relatedPublications": [],
+      "links": [
+        "https://projectdb.jst.go.jp/file/JST-PROJECT-19314941/JST_1150113_19314941_2023_%E6%89%80_PER.pdf"
+      ],
+            "role": "research_collaborator"
+    }
     
   ]
 }
