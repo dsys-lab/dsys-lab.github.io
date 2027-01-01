@@ -4264,3 +4264,14 @@ html[lang="zh-CN"] body {
 .member-primary-links .member-link { display: inline-flex; align-items: center; text-decoration: none; }
 .member-primary-links .member-link:focus-visible { outline: 2px solid #087d8c; outline-offset: 3px; }
 
+.pi-details { margin: 1.1rem 0; border-top: 1px solid #dbe5e9; border-bottom: 1px solid #dbe5e9; }
+.pi-details-summary { cursor: pointer; padding: .85rem 0; color: #087d8c; font-weight: 650; }
+.pi-details-summary:focus-visible { outline: 2px solid #087d8c; outline-offset: 3px; }
+.pi-details-body { padding: .1rem 0 1rem; }
+.pi-detail-section { margin: 1rem 0; }
+.pi-detail-section h4 { margin: 0 0 .4rem; font-size: 1rem; }
+.pi-detail-list { margin: 0; padding-left: 1.2rem; }
+.pi-detail-list li { margin: .3rem 0; }
+.pi-detail-period { color: #536775; }
+.pi-detail-more { display: inline-block; margin-top: .4rem; }
+
