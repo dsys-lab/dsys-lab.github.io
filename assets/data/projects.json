@@ -579,7 +579,81 @@
     "role": "research_collaborator"
   }
        ]
+    },
+
+     {
+      "id": "project-0009",
+      "category": "circular-systems",
+      "type": "funded-project",
+      "status": "completed",
+      "priority": 1,
+      "title": {
+        "en": "Study on Technologies and Social Systems for Efficient Utilization of Heat Recovered from Waste",
+        "ja": "廃棄物の高度な地域熱利用のための技術・社会システムに関する研究",
+        "zh": "废弃物余热高效区域利用的技术与社会系统研究"
+      },
+      "period": {
+        "start": "2017",
+        "end": "2019"
+      },
+      "summary": {
+        "en": "Developing region-specific cost-benefit assessment models to evaluate waste heat utilization systems and identify the infrastructure, institutional arrangements, and business models needed for their implementation.",
+        "ja": "地域特性に応じた費用便益評価モデルを構築し、廃棄物焼却熱の高度利用に必要な社会インフラ、制度設計および事業モデルの実現可能性を検討する。",
+        "zh": "构建考虑区域特征的成本效益评价模型，分析废弃物焚烧余热高效利用所需的社会基础设施、制度安排及商业模式的实施可行性。"
+      },
+      "methods": {
+        "en": [
+          "GIS",
+          "Spatial Analysis",
+          "Scenario Simulation",
+          "Cost-Benefit Analysis"          
+        ],
+        "ja": [
+          "GIS",
+          "空間分析",
+          "シナリオシミュレーション",
+          "費用便益分析"          
+        ],
+        "zh": [
+          "地理信息系统",
+          "空间分析",
+          "情景模拟",
+          "成本效益分析"          
+        ]
+      },
+      "image": "",
+      "funding": {
+        "funder": {
+          "en": "Ministry of the Environment, Japan (MOEJ)",
+          "ja": "環境省",
+          "zh": "日本环境省"
+        },
+        "program": {
+          "en": "Environment Research and Technology Development Fund – Environmental Problem-Solving Research",
+          "ja": "環境研究総合推進費（環境問題対応型研究）",
+          "zh": "环境研究综合推进费（环境问题应对型研究）"
+        },
+        "grantNumber": "3-1709"
+      },
+      "collaborators": [],
+      "relatedPublications": [],
+      "links": [
+        "https://www.erca.go.jp/suishinhi/seika/db/pdf/end_presentation/3-1709.pdf"
+      ],
+            "role": "research_collaborator",
+       "team": [
+  {
+    "memberId": "member-001",
+    "name": {
+      "en": "Yi DOU",
+      "ja": "竇 毅",
+      "zh": "窦 毅"
+    },
+    "role": "research_collaborator"
+  }
+       ]
     }
+    
     
   ]
 }
