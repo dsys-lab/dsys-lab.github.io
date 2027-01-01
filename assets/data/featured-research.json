@@ -73,7 +73,7 @@
 
       "relatedPublications": [],
 
-      "relatedProjects": []
+      "relatedProjects": ["project-0001"]
     },
 
     {
@@ -132,7 +132,7 @@
 
       "relatedPublications": [],
 
-      "relatedProjects": []
+      "relatedProjects": ["project-0001","project-0002"]
     },
 
     {
@@ -194,7 +194,7 @@
 
       "relatedPublications": [],
 
-      "relatedProjects": []
+      "relatedProjects": ["project-0006"]
     },
 
     {
@@ -262,7 +262,7 @@
 
       "relatedPublications": [],
 
-      "relatedProjects": []
+      "relatedProjects": ["project-0003","project-0008"]
     },
 
     {
@@ -318,7 +318,7 @@
 
       "relatedPublications": [],
 
-      "relatedProjects": []
+      "relatedProjects": ["project-0004","project-0005"]
     },
 
     {
@@ -377,7 +377,7 @@
 
       "relatedPublications": [],
 
-      "relatedProjects": []
+      "relatedProjects": ["project-0007"]
     }
   ]
 }
