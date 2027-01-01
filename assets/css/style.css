@@ -4339,3 +4339,9 @@ html[lang="zh-CN"] body {
   align-self: stretch;
 }
 
+/* Compact grouped course list in PI details */
+.member-card-pi .pi-details-body .pi-course-group { margin: .35rem 0 .6rem; padding: 0; }
+.member-card-pi .pi-details-body .pi-course-group-title { margin: 0 0 .2rem; font-size: .93rem; font-weight: 650; line-height: 1.45; }
+.member-card-pi .pi-details-body .pi-course-list { margin: 0; padding-left: 1.25rem; }
+.member-card-pi .pi-details-body .pi-course-list li { margin: .1rem 0; line-height: 1.5; }
+
