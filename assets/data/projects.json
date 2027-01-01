@@ -147,6 +147,7 @@
     },
     "role": "principal_investigator"
   }
+      ]
     },
     
     {
@@ -222,6 +223,7 @@
     },
     "role": "principal_investigator"
   }
+      ]
     },
     
         {
@@ -291,6 +293,7 @@
     },
     "role": "co_investigator"
   }
+          ]
     },
             {
       "id": "project-0005",
@@ -356,6 +359,7 @@
     },
     "role": "co_investigator"
   }
+              ]
     },
     
             {
@@ -428,6 +432,7 @@
     },
     "role": "research_collaborator"
   }
+              ]
     },
 
      {
@@ -500,6 +505,7 @@
     },
     "role": "research_collaborator"
   }
+       ]
     }
     
   ]
