@@ -4248,3 +4248,11 @@ html[lang="zh-CN"] body {
   .home-explore .home-explore-link { font-size: .82rem; }
 }
 
+/* Append to assets/css/style.css */
+.project-team {margin:18px 0 14px}
+.project-team-list {display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:8px}
+.project-team-member {display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:6px;font-size:.93rem}
+.project-team-role {color:#526674;font-size:.85rem}
+.project-team-member.is-pi .project-team-name {font-weight:700}
+.project-team-member.is-pi .project-team-role {color:#087f8b;font-weight:700}
+@media(max-width:640px){.project-team-list{display:block}.project-team-member{display:flex;margin:6px 0}}
