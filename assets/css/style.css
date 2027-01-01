@@ -4275,3 +4275,29 @@ html[lang="zh-CN"] body {
 .pi-detail-period { color: #536775; }
 .pi-detail-more { display: inline-block; margin-top: .4rem; }
 
+/* Compact spacing for expandable PI profile */
+
+.pi-details-body .pi-detail-section {
+  margin: 0.6rem 0;
+}
+
+.pi-details-body .pi-detail-section h4 {
+  margin: 0 0 0.25rem;
+  line-height: 1.4;
+}
+
+.pi-details-body .pi-detail-section p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.pi-details-body .pi-detail-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.pi-details-body .pi-detail-list li {
+  margin: 0.15rem 0;
+  line-height: 1.5;
+}
+
