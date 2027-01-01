@@ -62,11 +62,21 @@
       },
       "collaborators": [],
       "relatedPublications": [],
-      "links": [
-        "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26K15252/"
-      ],
-      "role": "principal_investigator"
+      "links": ["https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26K15252/"],
+      "role": "principal_investigator",
+      "team": [
+  {
+    "memberId": "member-001",
+    "name": {
+      "en": "Yi DOU",
+      "ja": "竇 毅",
+      "zh": "窦 毅"
     },
+    "role": "principal_investigator"
+  }
+]
+    },
+    
     {
       "id": "project-0002",
       "category": "urban-regional",
@@ -126,8 +136,19 @@
       "links": [
         "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-21K14276/"
       ],
-            "role": "principal_investigator"
+            "role": "principal_investigator",
+      "team": [
+  {
+    "memberId": "member-001",
+    "name": {
+      "en": "Yi DOU",
+      "ja": "竇 毅",
+      "zh": "窦 毅"
     },
+    "role": "principal_investigator"
+  }
+    },
+    
     {
       "id": "project-0003",
       "category": "circular-systems",
@@ -190,8 +211,19 @@
       "links": [
         "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-19K23530/"
       ],
-            "role": "principal_investigator"
+            "role": "principal_investigator",
+      "team": [
+  {
+    "memberId": "member-001",
+    "name": {
+      "en": "Yi DOU",
+      "ja": "竇 毅",
+      "zh": "窦 毅"
     },
+    "role": "principal_investigator"
+  }
+    },
+    
         {
       "id": "project-0004",
       "category": "technology-policy",
@@ -248,7 +280,17 @@
       "links": [
         ""
       ],
-            "role": "co_investigator"
+            "role": "co_investigator",
+          "team": [
+  {
+    "memberId": "member-001",
+    "name": {
+      "en": "Yi DOU",
+      "ja": "竇 毅",
+      "zh": "窦 毅"
+    },
+    "role": "co_investigator"
+  }
     },
             {
       "id": "project-0005",
@@ -303,7 +345,17 @@
       "links": [
         ""
       ],
-            "role": "co_investigator"
+            "role": "co_investigator",
+              "team": [
+  {
+    "memberId": "member-001",
+    "name": {
+      "en": "Yi DOU",
+      "ja": "竇 毅",
+      "zh": "窦 毅"
+    },
+    "role": "co_investigator"
+  }
     },
     
             {
@@ -365,7 +417,17 @@
       "links": [
         "https://www.erca.go.jp/suishinhi/seika/db/pdf/end_houkoku/2-1404.pdf"
       ],
-            "role": "research_collaborator"
+            "role": "research_collaborator",
+              "team": [
+  {
+    "memberId": "member-001",
+    "name": {
+      "en": "Yi DOU",
+      "ja": "竇 毅",
+      "zh": "窦 毅"
+    },
+    "role": "research_collaborator"
+  }
     },
 
      {
@@ -427,7 +489,17 @@
       "links": [
         "https://projectdb.jst.go.jp/file/JST-PROJECT-19314941/JST_1150113_19314941_2023_%E6%89%80_PER.pdf"
       ],
-            "role": "research_collaborator"
+            "role": "research_collaborator",
+       "team": [
+  {
+    "memberId": "member-001",
+    "name": {
+      "en": "Yi DOU",
+      "ja": "竇 毅",
+      "zh": "窦 毅"
+    },
+    "role": "research_collaborator"
+  }
     }
     
   ]
