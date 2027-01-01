@@ -4227,3 +4227,24 @@ html[lang="zh-CN"] body {
 .home-virtual-link{text-align:center;margin:22px 0 0}
 @media(max-width:760px){.home-featured-grid{grid-template-columns:1fr}.home-upgrade{padding:44px 0}}
 
+/* Home refinements: append after existing home-upgrade CSS */
+.home-explore .home-explore-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.home-explore .home-explore-card { min-width: 0; }
+.home-explore .home-explore-card h3 { margin-bottom: 12px; }
+.home-featured-card { padding: 22px; }
+.home-featured-card h3 { line-height: 1.35; }
+.home-featured-card p { line-height: 1.55; }
+@media (max-width: 960px) {
+  .home-explore .home-explore-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .home-explore .home-explore-grid { gap: 10px; }
+  .home-explore .home-explore-card { padding: 14px; }
+  .home-explore .home-explore-card h3 { font-size: 1rem; }
+  .home-explore .home-explore-link { font-size: .82rem; }
+}
+
