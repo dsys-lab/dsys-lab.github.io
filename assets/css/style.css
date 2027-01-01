@@ -4256,3 +4256,6 @@ html[lang="zh-CN"] body {
 .project-team-member.is-pi .project-team-name {font-weight:700}
 .project-team-member.is-pi .project-team-role {color:#087f8b;font-weight:700}
 @media(max-width:640px){.project-team-list{display:block}.project-team-member{display:flex;margin:6px 0}}
+
+.join-lab-life-link{display:inline-block;margin:18px 0 8px;color:#087f8b;font-weight:600;text-decoration:none}.join-lab-life-link:hover{text-decoration:underline}
+
