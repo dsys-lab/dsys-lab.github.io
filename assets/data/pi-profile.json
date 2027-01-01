@@ -12,7 +12,7 @@
       "period": "2012/04–2014/03",
       "en": "Master’s degree, Graduate School of Environmental Studies, Department of Environmental Engineering and Architecture, Nagoya University",
       "ja": "名古屋大学大学院 環境学研究科 都市環境学専攻、修士（環境学）",
-      "zh": "名古屋大学 环境学研究科 都市环境学专业，硕士"
+      "zh": "名古屋大学 环境学研究科 都市环境学专业，硕士（环境学）"
     },
     {
       "period": "2006/09–2010/06",
@@ -108,6 +108,6 @@
       }
     ]
   },
-  "selectedProjects": [],
-  "selectedPublications": []
+  "selectedProjects": ["project-0001","project-0002","project-0003"],
+  "selectedPublications": ["14","12","31"]
 }
