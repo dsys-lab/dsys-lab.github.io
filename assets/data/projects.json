@@ -447,8 +447,8 @@
         "zh": "基于产品生命周期管理与创新拆解技术的综合循环生产系统构建"
       },
       "period": {
-        "start": "2014",
-        "end": "2016"
+        "start": "2019",
+        "end": "2023"
       },
       "summary": {
         "en": "Developing prospective life cycle assessment methods to evaluate the environmental benefits and resource recovery potential of high-voltage pulsed discharge technologies for recycling photovoltaic panels and lithium-ion batteries.",
@@ -493,6 +493,79 @@
       "relatedPublications": [],
       "links": [
         "https://projectdb.jst.go.jp/file/JST-PROJECT-19314941/JST_1150113_19314941_2023_%E6%89%80_PER.pdf"
+      ],
+            "role": "research_collaborator",
+       "team": [
+  {
+    "memberId": "member-001",
+    "name": {
+      "en": "Yi DOU",
+      "ja": "竇 毅",
+      "zh": "窦 毅"
+    },
+    "role": "research_collaborator"
+  }
+       ]
+    },
+
+     {
+      "id": "project-0008",
+      "category": "circular-systems",
+      "type": "funded-project",
+      "status": "completed",
+      "priority": 1,
+      "title": {
+        "en": "A Study on Cost-Effective Energy and Resource Recovery Systems from Municipal Solid Wastes",
+        "ja": "都市廃棄物からの最も費用対効果の高い資源・エネルギー回収に関する研究",
+        "zh": "城市固体废弃物资源与能源高效回收系统的成本效益研究"
+      },
+      "period": {
+        "start": "2014",
+        "end": "2016"
+      },
+      "summary": {
+        "en": "Developing spatially explicit assessment models to evaluate the costs and benefits of industrial heat supply from waste incineration facilities and the utilization of separately collected waste as industrial feedstocks and fuels.",
+        "ja": "地域の地理的条件を踏まえ、廃棄物焼却施設から産業施設への熱供給と分別廃棄物の産業原燃料利用について、費用対効果を評価する空間モデルを開発する。",
+        "zh": "构建考虑区域地理条件的空间评价模型，分析垃圾焚烧设施向工业设施供热及分类废弃物作为工业原料和燃料利用的成本与效益。"
+      },
+      "methods": {
+        "en": [
+          "GIS",
+          "Spatial Analysis",
+          "Energy System Modeling",
+          "Cost-Benefit Analysis"          
+        ],
+        "ja": [
+          "GIS",
+          "空間分析",
+          "エネルギーシステムモデリング",
+          "費用便益分析"          
+        ],
+        "zh": [
+          "地理信息系统",
+          "空间分析",
+          "能源系统建模",
+          "成本效益分析"          
+        ]
+      },
+      "image": "",
+      "funding": {
+        "funder": {
+          "en": "Ministry of the Environment, Japan (MOEJ)",
+          "ja": "環境省",
+          "zh": "日本环境省"
+        },
+        "program": {
+          "en": "Environment Research and Technology Development Fund – Research Program for Establishing a Sound Material-Cycle Society",
+          "ja": "環境研究総合推進費（循環型社会形成推進研究事業）",
+          "zh": "环境研究综合推进费（循环型社会建设推进研究项目）"
+        },
+        "grantNumber": "3K143016"
+      },
+      "collaborators": [],
+      "relatedPublications": [],
+      "links": [
+        "https://www.env.go.jp/policy/kenkyu/special/houkoku/data_h28/3K143016.html"
       ],
             "role": "research_collaborator",
        "team": [
