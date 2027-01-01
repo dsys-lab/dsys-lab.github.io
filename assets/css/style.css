@@ -4301,3 +4301,41 @@ html[lang="zh-CN"] body {
   line-height: 1.5;
 }
 
+/* Fix excessive spacing inside expandable PI profile */
+
+.member-card-pi .pi-details-body {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0.3rem 0 0.6rem !important;
+}
+
+.member-card-pi .pi-details-body .pi-detail-section {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 0 0.85rem !important;
+  padding: 0 !important;
+}
+
+.member-card-pi .pi-details-body .pi-detail-section h4 {
+  margin: 0 0 0.25rem !important;
+  padding: 0 !important;
+}
+
+.member-card-pi .pi-details-body .pi-detail-section p,
+.member-card-pi .pi-details-body .pi-detail-list {
+  margin: 0 !important;
+}
+
+.member-card-pi .pi-details-body .pi-detail-list li {
+  margin: 0.15rem 0 !important;
+  line-height: 1.5;
+}
+
+.member-card-pi .pi-details {
+  height: auto !important;
+  min-height: 0 !important;
+  align-self: stretch;
+}
+
