@@ -6,13 +6,13 @@
       "period": "2016/04–2019/03",
       "en": "Ph.D. (Engineering), Graduate School of Environmental Studies, Department of Environmental Engineering and Architecture, Nagoya University",
       "ja": "名古屋大学大学院 環境学研究科 都市環境学専攻 博士後期課程修了、博士（工学）",
-      "zh": "名古屋大学环境学研究科都市环境学专业，博士（工学）"
+      "zh": "名古屋大学 环境学研究科 都市环境学专业，博士（工学）"
     },
     {
       "period": "2012/04–2014/03",
-      "en": "Master’s degree, Graduate School of Environmental Studies, Department of Environmental Engineering and Architecture, Nagoya University",
-      "ja": "名古屋大学大学院 環境学研究科 都市環境学専攻 修士課程修了",
-      "zh": "名古屋大学环境学研究科都市环境学专业，硕士"
+      "en": "Master’s degree (Environmental Studies), Graduate School of Environmental Studies, Department of Environmental Engineering and Architecture, Nagoya University",
+      "ja": "名古屋大学大学院 環境学研究科 都市環境学専攻 修士課程修了、修士（環境学）",
+      "zh": "名古屋大学 环境学研究科 都市环境学专业，硕士（环境学）"
     },
     {
       "period": "2006/09–2010/06",
@@ -24,65 +24,41 @@
   "appointments": [
     {
       "period": "2026/08–",
-      "en": "Associate Professor, Faculty of Transdisciplinary Sciences for Innovation, Kanazawa University",
+      "en": "Associate Professor, Institute of Transdisciplinary Sciences for Innovation, Kanazawa University",
       "ja": "講師、金沢大学 融合研究域 融合科学系",
-      "zh": "副教授，金泽大学融合研究域融合科学系"
+      "zh": "副教授，金泽大学 融合研究域 融合科学系"
     },
     {
       "period": "2022/04–2026/03",
       "en": "Project Assistant Professor, Institute for Future Initiatives, The University of Tokyo",
       "ja": "特任助教、東京大学 未来ビジョン研究センター",
-      "zh": "特任助教，东京大学未来愿景研究中心"
+      "zh": "特任助教，东京大学 未来愿景研究中心"
     },
     {
       "period": "2019/04–2022/03",
       "en": "Project Researcher, Presidential Endowed Chair for “Platinum Society”, The University of Tokyo",
       "ja": "特任研究員、東京大学 総長室 総括プロジェクト機構「プラチナ社会」総括寄付講座",
-      "zh": "特任研究员，东京大学“白金社会”总括捐赠讲座"
+      "zh": "特任研究员，东京大学 “铂金社会”综括寄付讲座"
     },
     {
       "period": "2016/04–2019/03",
       "en": "Research Assistant, Social Systems Division, National Institute for Environmental Studies, Japan",
-      "ja": "リサーチアシスタント、国立環境研究所 社会環境システム研究センター",
-      "zh": "研究助理，日本国立环境研究所社会环境系统研究中心"
+      "ja": "リサーチアシスタント、国立環境研究所 社会システム領域",
+      "zh": "研究助理，日本国立环境研究所 社会系统领域"
     },
     {
       "period": "2014/06–2016/03",
       "en": "Associate Special Researcher, Social Systems Division, National Institute for Environmental Studies, Japan",
-      "ja": "准特別研究員、国立環境研究所 社会環境システム研究センター",
-      "zh": "准特别研究员，日本国立环境研究所社会环境系统研究中心"
-    },
-    {
-      "period": "2011/10–2012/03",
-      "en": "Research Student, Department of Civil Engineering, School of Engineering, Nagoya University",
-      "ja": "研究生、名古屋大学工学部 社会環境工学科",
-      "zh": "研究生，名古屋大学工学部社会环境工学科"
+      "ja": "准特別研究員、国立環境研究所 社会システム領域",
+      "zh": "准特别研究员，日本国立环境研究所 社会系统领域"
     }
   ],
   "awards": [
-    {
-      "period": "2026/12",
-      "en": "Confucius Education Award (孔子教育賞), World Confucius Foundation",
-      "ja": "孔子教育賞、世界孔子基金会",
-      "zh": "孔子教育奖，世界孔子基金会"
-    },
     {
       "period": "2020/03",
       "en": "2019 Chinese Government Award for Outstanding Self-financed Students Abroad, China Scholarship Council",
       "ja": "2019年度国家優秀自費留学生奨学金、中国国家留学基金管理委員会",
       "zh": "2019年度国家优秀自费留学生奖学金，国家留学基金管理委员会"
-    },
-    {
-      "period": "2017/12",
-      "en": "Best Creative Research, Graduate Student Forum on Sustainable Use of Natural Resources",
-      "ja": "Best Creative Research、Graduate Student Forum on Sustainable Use of Natural Resources",
-      "zh": "Best Creative Research，Graduate Student Forum on Sustainable Use of Natural Resources"
-    },
-    {
-      "period": "2017/10",
-      "en": "Outstanding Presentation Award, International Conference on Materials and Systems for Sustainability 2017",
-      "ja": "Outstanding Presentation Award、International Conference on Materials and Systems for Sustainability 2017",
-      "zh": "Outstanding Presentation Award，International Conference on Materials and Systems for Sustainability 2017"
     }
   ],
   "teaching": {
