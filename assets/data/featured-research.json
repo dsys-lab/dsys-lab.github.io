@@ -71,7 +71,7 @@
 
       "detail": null,
 
-      "relatedPublications": [],
+      "relatedPublications": ["1","3","4","7","10","12","18","26","30"],
 
       "relatedProjects": ["project-0001"]
     },
@@ -130,7 +130,7 @@
 
       "detail": null,
 
-      "relatedPublications": [],
+      "relatedPublications": ["11","22","32"],
 
       "relatedProjects": ["project-0001","project-0002"]
     },
@@ -192,7 +192,7 @@
 
       "detail": null,
 
-      "relatedPublications": [],
+      "relatedPublications": ["8","11","14"],
 
       "relatedProjects": ["project-0006"]
     },
@@ -260,7 +260,7 @@
 
       "detail": null,
 
-      "relatedPublications": [],
+      "relatedPublications": ["8","12","14","15","22","32"],
 
       "relatedProjects": ["project-0003","project-0008"]
     },
@@ -316,7 +316,7 @@
 
       "detail": null,
 
-      "relatedPublications": [],
+      "relatedPublications": ["15","20","24","31"],
 
       "relatedProjects": ["project-0004","project-0005"]
     },
@@ -375,7 +375,7 @@
 
       "detail": null,
 
-      "relatedPublications": [],
+      "relatedPublications": ["35","2","20","24","31"],
 
       "relatedProjects": ["project-0007"]
     }
